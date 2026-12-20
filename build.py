@@ -3015,7 +3015,7 @@ def build_verify_page(verify_cfg, lang, src_html, i18n):
 
 # ============================================================
 # PRESALE:搶先登記・意向調查頁(/presale/)
-#   即將開賣(限量首批・預計 2026 年底)。首頁 hero 只放吸引連結 → 本頁填意向 →
+#   即將開賣(限量首批・預計 2027 上半年;原訂 2026 年底,開發延後)。首頁 hero 只放吸引連結 → 本頁填意向 →
 #   送出後回首頁。靜態站無後端 → JSONP 打 GAS(gas/waitlist_standalone.gs)。
 #   欄位:email(必填)+ 購買意願 + 版本 + 期望價格(自由填含幣別)+ 所在國家
 #   (時區/語系離線偵測、Intl.DisplayNames 在地化、可改)。
@@ -3026,14 +3026,14 @@ PRESALE = {
     "i18n": {
         "zh": {
             "title": "意向調查・限量首批 | MotorLab 馬達磨合機",
-            "description": "MotorLab 精密馬達磨合/檢測機預計 2026 年底限量首批發售。留下 email 與購買意向,開賣第一時間通知你,也協助我們把首批數量備得剛剛好。",
+            "description": "MotorLab 精密馬達磨合/檢測機預計 2027 上半年限量首批發售。留下 email 與購買意向,開賣第一時間通知你,也協助我們把首批數量備得剛剛好。",
             "keywords": "MotorLab 預購, 馬達磨合機 預購, 限量首批, 意向調查, mini 四驅車 馬達磨合機",
             "breadcrumb": "意向調查",
             "h1_for_ld": "MotorLab 意向調查・限量首批",
             "eyebrow": "Pre-launch · 意向調查",
             "hero_title": "意向調查・限量首批",
-            "badge": "2026 年底限量首批・意向調查",
-            "hero_p": "MotorLab 精密馬達磨合/檢測機預計 <b>2026 年底</b>限量首批發售。留個資料、告訴我你的購買意向。",
+            "badge": "2027 上半年限量首批・意向調查",
+            "hero_p": "MotorLab 精密馬達磨合/檢測機預計 <b>2027 上半年</b>限量首批發售。留個資料、告訴我你的購買意向。<br>原訂 2026 年底發售,因開發時程延後而調整;開賣時間確定後,會第一時間通知已登記的朋友。",
             "photos_title": "首批開發測試版・實機實拍",
             "photos_note": "此為首批開發測試版實機,已可通電運作;非最終量產版本,最終外觀與規格以量產版為準。",
             "photos_alt": ["MotorLab 馬達磨合機開發測試版實機外觀", "MotorLab 馬達磨合機通電運作,藍色電源指示燈亮起", "MotorLab 開發測試版實機多台實拍"],
@@ -3068,14 +3068,14 @@ PRESALE = {
         },
         "en": {
             "title": "Interest Survey · Limited First Batch | MotorLab",
-            "description": "MotorLab's precision motor break-in / test machine ships in a limited first batch in late 2026. Leave your email and buying intent and we will notify you the moment it launches.",
+            "description": "MotorLab's precision motor break-in / test machine ships in a limited first batch in the first half of 2027. Leave your email and buying intent and we will notify you the moment it launches.",
             "keywords": "MotorLab pre-order, motor break-in machine pre-order, limited first batch, intent survey, mini 4wd motor break-in machine",
             "breadcrumb": "Interest Survey",
             "h1_for_ld": "MotorLab Interest Survey · Limited First Batch",
             "eyebrow": "Pre-launch · Interest survey",
             "hero_title": "Interest Survey · Limited First Batch",
-            "badge": "Late 2026 · Limited first batch · Interest survey",
-            "hero_p": "MotorLab's precision motor break-in / test machine ships in a limited first batch in <b>late 2026</b>. Leave your details and tell us your buying intent.",
+            "badge": "H1 2027 · Limited first batch · Interest survey",
+            "hero_p": "MotorLab's precision motor break-in / test machine ships in a limited first batch in the <b>first half of 2027</b>. Leave your details and tell us your buying intent.<br>The launch was originally planned for late 2026 and has moved because development is taking longer; everyone who has signed up will be notified first once the date is set.",
             "photos_title": "First-batch dev / test units · real photos",
             "photos_note": "These are first-batch development / test units, shown powered on — not the final production version. Final appearance and specs follow the production release.",
             "photos_alt": ["MotorLab motor break-in machine, first-batch development / test unit", "MotorLab motor break-in machine powered on, blue indicator LED lit", "MotorLab first-batch development / test units"],
@@ -3110,14 +3110,14 @@ PRESALE = {
         },
         "ja": {
             "title": "意向調査・限定初回ロット | MotorLab",
-            "description": "MotorLab 精密モーター慣らし/検査機は 2026 年末に限定初回ロットで発売予定。メールと購入意向をご登録いただくと、発売時に一番にお知らせします。",
+            "description": "MotorLab 精密モーター慣らし/検査機は 2027 年上半期に限定初回ロットで発売予定。メールと購入意向をご登録いただくと、発売時に一番にお知らせします。",
             "keywords": "MotorLab 予約, モーター慣らし機 予約, 限定初回ロット, 意向調査, ミニ四駆 モーター慣らし機",
             "breadcrumb": "意向調査",
             "h1_for_ld": "MotorLab 意向調査・限定初回ロット",
             "eyebrow": "Pre-launch · 意向調査",
             "hero_title": "意向調査・限定初回ロット",
-            "badge": "2026 年末限定初回ロット・意向調査",
-            "hero_p": "MotorLab 精密モーター慣らし/検査機は <b>2026 年末</b>に限定初回ロットで発売予定です。ご連絡先と購入意向をお知らせください。",
+            "badge": "2027 年上半期限定初回ロット・意向調査",
+            "hero_p": "MotorLab 精密モーター慣らし/検査機は <b>2027 年上半期</b>に限定初回ロットで発売予定です。ご連絡先と購入意向をお知らせください。<br>当初は 2026 年末の発売を予定していましたが、開発スケジュールの遅れにより変更しました。発売時期が確定しましたら、ご登録いただいた方へ最初にお知らせします。",
             "photos_title": "初回ロット開発・テスト版・実機写真",
             "photos_note": "初回ロットの開発・テスト版実機です(通電動作中)。最終量産版ではなく、最終的な外観・仕様は量産版に準じます。",
             "photos_alt": ["MotorLab モーター慣らし機 開発・テスト版の実機", "MotorLab モーター慣らし機 通電動作、青色の電源LED点灯", "MotorLab 初回ロット開発・テスト版の実機(複数台)"],
