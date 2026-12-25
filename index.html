@@ -2119,6 +2119,11 @@
     font-family: ui-monospace, "SF Mono", "Consolas", monospace; font-size: 0.88em;
     background: var(--bg-tertiary); color: var(--accent-cyan); padding: 1px 6px; border-radius: 4px;
   }
+  .manual-body figure { margin: 18px 0; }
+  .manual-body figure img {
+    display: block; width: 100%; max-width: 820px; height: auto;
+    border-radius: 10px; border: 1px solid var(--border);
+  }
   .manual-intro {
     border-left: 3px solid var(--accent-cyan); padding: 4px 0 4px 14px;
     color: var(--text-primary) !important; font-size: 15.5px !important;
@@ -2239,13 +2244,15 @@
 <div class="hero-grid">
 <div>
 <div class="hero-badge">
-<span data-i18n="hero.badge">系統運作中 · v3.12.2</span>
+<span data-i18n="hero.badge">系統運作中 · v3.12.4</span>
 </div>
 <h1 data-i18n="hero.title">為每一顆<br/>Mini 4WD<sup>®</sup> 馬達<br/>建立<span class="accent">健康指紋</span></h1>
 <p class="lead" data-i18n="hero.lead">MotorLab 是為 Mini 4WD<sup>®</sup> 玩家打造的精密馬達磨合與測試系統。從磨合三模式(電壓／轉速 Beta／AI 智慧)、軸承衰減量測、電刷接觸穩定診斷,到 AI 馬達健康管理 — 讓每一次調校都可量化、可重複、可比較。</p>
 <div class="hero-cta">
 <a class="btn btn-primary" data-i18n="hero.cta1" href="#features">瀏覽功能</a>
 <a class="btn btn-secondary" data-i18n="hero.cta2" href="#versions">M1 vs PRO</a>
+<!-- 線上試玩(工單 #26):/demo/ 為韌體側產出的單檔,build.py 依語言改 href -->
+<a class="btn btn-secondary" data-i18n="hero.demo" href="/demo/">線上試玩</a>
 <!-- Gumroad 購買連結 — 產品上線後將顯示 -->
 <a class="btn btn-purchase" data-i18n="hero.cta3" href="#" id="purchase-btn">立即購買</a>
 </div>
@@ -2353,7 +2360,7 @@
 <svg viewbox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path><circle cx="19" cy="8" r="1.5"></circle></svg>
 </div>
 <h3 data-i18n="f3b.title">AI 智慧扭力預測</h3>
-<p data-i18n="f3b.desc">選型號一鍵預測,全自動連續量測後出一張<b>扭力預測圖</b>:田宮官方標準線與本顆的推算線並列,一眼看出本顆落在標準線上或下;@2.4V／@3.0V 各出一個預測扭力值。同型號不同顆結果不同＝反映個體真實差異。結果附量測溫度區間。</p>
+<p data-i18n="f3b.desc">選型號一鍵預測,全自動連續量測後出一張<b>扭力預測圖</b>:田宮官方標準線與本顆實測推算線並列,一眼看出本顆落在標準線上或下;@2.4V／@3.0V 各出一個預測扭力值。有這顆的特性量測紀錄時,另列<b>額定點扭力</b>(對照官方標準)與<b>內部損耗</b>(佔額定扭力比例、每轉損耗)。同型號不同顆結果不同＝反映個體真實差異。結果附量測溫度區間。量測誤差 ±10%。</p>
 <div class="feature-meta">
 <span class="feature-tag" data-i18n="f3b.tag1">@2.4V / @3.0V</span>
 <span class="feature-tag" data-i18n="f3b.tag2">視覺對照圖</span>
@@ -2734,6 +2741,11 @@
 <p data-i18n="t18.desc">以本顆實測數據推算磨合後扭力,並把它與田宮官方標準畫在同一張圖上直接對照 —— 同型號不同顆位置不同,那正是個體差異。</p>
 </div>
 <div class="tech-card">
+<div class="tech-name">TORQUE_LOSS</div>
+<h4 data-i18n="t20.title">扭力預測損耗分析</h4>
+<p data-i18n="t20.desc">有該顆特性量測紀錄時,同時列出額定點扭力(對照官方標準)與內部損耗(佔額定扭力比例、每轉損耗),力氣與損耗分開看。</p>
+</div>
+<div class="tech-card">
 <div class="tech-name">STEADY_STATE</div>
 <h4 data-i18n="t19.title">單場到位自動判停</h4>
 <p data-i18n="t19.desc">AI 智慧磨合在一場內持續量測,自動磨到該顆的最佳狀態才停止:全新品完整整型、已磨合品直接告知不需再磨、嚴重耗損如實告知 —— 磨好了,機器告訴你。</p>
@@ -2963,10 +2975,30 @@
 <p class="section-subtitle" data-i18n="cl.subtitle">所有版本透過線上更新自動推送至已啟用裝置。</p>
 </div>
 <div class="changelog">
+<!-- v3.12.4 -->
+<div class="changelog-item">
+<div class="changelog-meta">
+<span class="version-badge latest">v3.12.4</span>
+<span class="changelog-date">2026-09-14</span>
+</div>
+<div class="changelog-content">
+<h4 data-i18n="cl.v3124.title">扭力預測結果頁文案修正</h4>
+</div>
+</div>
+<!-- v3.12.3 -->
+<div class="changelog-item">
+<div class="changelog-meta">
+<span class="version-badge">v3.12.3</span>
+<span class="changelog-date">2026-09-13</span>
+</div>
+<div class="changelog-content">
+<h4 data-i18n="cl.v3123.title">扭力預測量測程序優化 · 結果新增損耗分析 · 歷史紀錄摘要修正</h4>
+</div>
+</div>
 <!-- v3.12.2 -->
 <div class="changelog-item">
 <div class="changelog-meta">
-<span class="version-badge latest">v3.12.2</span>
+<span class="version-badge">v3.12.2</span>
 <span class="changelog-date">2026-09-13</span>
 </div>
 <div class="changelog-content">
@@ -3144,11 +3176,12 @@
       'nav.about': '關於',
       'nav.contact': '聯絡',
       'nav.verify': '正版查驗',
-      'hero.badge': '系統運作中 · v3.12.2',
+      'hero.badge': '系統運作中 · v3.12.4',
       'hero.title': '為每一顆<br>Mini 4WD<sup>®</sup> 馬達<br>建立<span class="accent">健康指紋</span>',
       'hero.lead': 'MotorLab 是為 Mini 4WD<sup>®</sup> 玩家打造的精密馬達磨合與測試系統。從磨合三模式(電壓／轉速 Beta／AI 智慧)、軸承衰減量測、電刷接觸穩定診斷,到 AI 馬達健康管理 — 讓每一次調校都可量化、可重複、可比較。',
       'hero.cta1': '瀏覽功能',
       'hero.cta2': 'M1 vs PRO',
+      'hero.demo': '線上試玩',
       'hero.cta3': '立即購買',
       'ps.badge': '2027 上半年限量首批・意向調查',
       'ps.cta': '登記購買意願 →',
@@ -3175,7 +3208,7 @@
       'f3.tag2': '誤差帶判讀',
       'f3.tag3': '不評分',
       'f3b.title': 'AI 智慧扭力預測',
-      'f3b.desc': '選型號一鍵預測,全自動連續量測後出一張<b>扭力預測圖</b>:田宮官方標準線與本顆的推算線並列,一眼看出本顆落在標準線上或下;@2.4V／@3.0V 各出一個預測扭力值。同型號不同顆結果不同＝反映個體真實差異。結果附量測溫度區間。',
+      'f3b.desc': '選型號一鍵預測,全自動連續量測後出一張<b>扭力預測圖</b>:田宮官方標準線與本顆實測推算線並列,一眼看出本顆落在標準線上或下;@2.4V／@3.0V 各出一個預測扭力值。有這顆的特性量測紀錄時,另列<b>額定點扭力</b>(對照官方標準)與<b>內部損耗</b>(佔額定扭力比例、每轉損耗)。同型號不同顆結果不同＝反映個體真實差異。結果附量測溫度區間。量測誤差 ±10%。',
       'f3b.tag1': '@2.4V / @3.0V',
       'f3b.tag2': '視覺對照圖',
       'f3b.tag3': '數學模型',
@@ -3305,6 +3338,8 @@
       't17.desc': '把電刷與整流子的接觸穩定程度化為 0~100 評分,逐輪落點呈現「從毛躁磨到順」的完整過程,固定刻度跨場可比。',
       't18.title': '扭力預測對照圖',
       't18.desc': '以本顆實測數據推算磨合後扭力,並把它與田宮官方標準畫在同一張圖上直接對照 —— 同型號不同顆位置不同,那正是個體差異。',
+      't20.title': '扭力預測損耗分析',
+      't20.desc': '有該顆特性量測紀錄時,同時列出額定點扭力(對照官方標準)與內部損耗(佔額定扭力比例、每轉損耗),力氣與損耗分開看。',
       't19.title': '單場到位自動判停',
       't19.desc': 'AI 智慧磨合在一場內持續量測,自動磨到該顆的最佳狀態才停止:全新品完整整型、已磨合品直接告知不需再磨、嚴重耗損如實告知 —— 磨好了,機器告訴你。',
 
@@ -4049,6 +4084,8 @@
 
       'cl.tag': 'CHANGELOG',
       'cl.title': '韌體更新日誌',
+      'cl.v3124.title': '扭力預測結果頁文案修正',
+      'cl.v3123.title': '扭力預測量測程序優化 · 結果新增損耗分析 · 歷史紀錄摘要修正',
       'cl.v3122.title': '歷史紀錄平均轉速一律記錄',
       'cl.v3121.title': '軟體更新檢查結果保留 · 檢查期間連線自動接回',
       'cl.v3120.title': '磨合階段排程暫停 · 歷史紀錄補記模式與暫停 · 多趟紀錄逐趟檢視',
@@ -4084,11 +4121,12 @@
       'nav.about': 'About',
       'nav.contact': 'Contact',
       'nav.verify': 'Verify',
-      'hero.badge': 'System running · v3.12.2',
+      'hero.badge': 'System running · v3.12.4',
       'hero.title': 'Build a <span class="accent">health fingerprint</span><br>for every<br>Mini 4WD<sup>®</sup> motor',
       'hero.lead': 'MotorLab is a precision motor break-in and diagnostic system built for Mini 4WD<sup>®</sup> enthusiasts. From three break-in modes (voltage / speed Beta / AI smart) to bearing decay analysis, brush contact diagnostics, and AI motor health management — make every tune measurable, repeatable, and comparable.',
       'hero.cta1': 'Browse Features',
       'hero.cta2': 'M1 vs PRO',
+      'hero.demo': 'Try the Demo',
       'hero.cta3': 'Buy Now',
       'ps.badge': 'H1 2027 · Limited first batch · Interest survey',
       'ps.cta': 'Register your interest →',
@@ -4115,7 +4153,7 @@
       'f3.tag2': 'Error-band reading',
       'f3.tag3': 'No scoring',
       'f3b.title': 'AI Torque Prediction',
-      'f3b.desc': 'Pick the model, tap once: after a fully automatic measurement run it produces a single <b>torque prediction chart</b> — Tamiya\'s official reference line alongside this unit\'s estimated line, so you see at a glance whether it sits above or below standard; one predicted torque value each at @2.4V and @3.0V. Different units of the same model giving different results = real unit-to-unit variation. The result includes the measurement temperature range.',
+      'f3b.desc': 'Pick the model, tap once: after a fully automatic measurement run it produces a single <b>torque prediction chart</b> — Tamiya\'s official reference line alongside this unit\'s estimated line, so you see at a glance whether it sits above or below standard; one predicted torque value each at @2.4V and @3.0V. When this unit has a Motor Characterization record, it also lists <b>torque at rated speed</b> (against the official standard) and <b>internal loss</b> (share of rated torque, loss per revolution). Different units of the same model giving different results = real unit-to-unit variation. The result includes the measurement temperature range. Measurement error ±10%.',
       'f3b.tag1': '@2.4V / @3.0V',
       'f3b.tag2': 'Comparison chart',
       'f3b.tag3': 'Math model',
@@ -4250,6 +4288,8 @@
       't17.desc': 'Turns brush-commutator contact stability into a 0–100 score, plotting round-by-round points that show the whole arc from rough to smooth — on a fixed scale, so sessions compare directly.',
       't18.title': 'Torque Prediction Chart',
       't18.desc': 'Predicts post-break-in torque from measurements taken on this very unit, plotted against the Tamiya official standard on one chart — units of the same model land in different places, and that is genuine individual variation.',
+      't20.title': 'Torque Prediction Loss Analysis',
+      't20.desc': 'When the unit has a Motor Characterization record, the result also lists torque at rated speed (against the official standard) and internal loss (share of rated torque, loss per revolution) — strength and loss, read separately.',
       't19.title': 'Single-Session Auto-Stop',
       't19.desc': 'AI Smart Break-in keeps measuring within one session and stops only once the motor has reached its best state: a brand-new motor gets fully shaped, an already broken-in one is told so directly, and severe wear is reported straight &#8212; when it is done, the machine tells you.',
 
@@ -5200,6 +5240,8 @@
 
       'cl.tag': 'CHANGELOG',
       'cl.title': 'Firmware Release Notes',
+      'cl.v3124.title': 'Torque prediction result page wording fixes',
+      'cl.v3123.title': 'Torque prediction measurement refined · Loss analysis added to results · History summary fixes',
       'cl.v3122.title': 'History always records the average RPM',
       'cl.v3121.title': 'Update-check result is kept &middot; Connection reconnects automatically during the check',
       'cl.v3120.title': 'Scheduled stage pause for break-in &middot; History now records mode and pauses &middot; Multi-pass records viewed pass by pass',
@@ -5235,11 +5277,12 @@
       'nav.about': '概要',
       'nav.contact': 'お問い合わせ',
       'nav.verify': '正規品認証',
-      'hero.badge': 'システム稼働中 · v3.12.2',
+      'hero.badge': 'システム稼働中 · v3.12.4',
       'hero.title': 'すべての<br>Mini 4WD<sup>®</sup> モーターに<br><span class="accent">健康指紋</span>を',
       'hero.lead': 'MotorLab は Mini 4WD<sup>®</sup> プレイヤーのために設計された精密モーター慣らし・測定システムです。慣らし 3 モード(電圧／回転数 Beta／AI スマート)、ベアリング減衰測定、ブラシ接触安定診断、AI モーター健康管理まで — すべての調整を定量化・再現・比較できます。',
       'hero.cta1': '機能を見る',
       'hero.cta2': 'M1 vs PRO',
+      'hero.demo': 'オンライン体験',
       'hero.cta3': '今すぐ購入',
       'ps.badge': '2027 年上半期限定初回ロット・意向調査',
       'ps.cta': '購入意向を登録 →',
@@ -5266,7 +5309,7 @@
       'f3.tag2': '誤差帯で判読',
       'f3.tag3': '採点なし',
       'f3b.title': 'AI スマートトルク予測',
-      'f3b.desc': '型番を選んでワンタップ、全自動の連続測定のあと<b>トルク予測グラフ</b>を 1 枚出力:タミヤ公式標準線とこの個体の推算線を並べ、標準線の上か下かが一目で分かります;@2.4V／@3.0V それぞれに予測トルク値。同型番でも個体ごとに結果が違う＝個体差の反映です。結果には測定温度帯が付きます。',
+      'f3b.desc': '型番を選んでワンタップ、全自動の連続測定のあと<b>トルク予測グラフ</b>を 1 枚出力:タミヤ公式標準線とこの個体の推算線を並べ、標準線の上か下かが一目で分かります;@2.4V／@3.0V それぞれに予測トルク値。この個体のモーター特性測定の記録がある場合は、<b>定格点トルク</b>(公式標準と対照)と<b>内部損失</b>(定格トルクに対する割合、1 回転あたりの損失)も表示します。同型番でも個体ごとに結果が違う＝個体差の反映です。結果には測定温度帯が付きます。測定誤差 ±10%。',
       'f3b.tag1': '@2.4V / @3.0V',
       'f3b.tag2': '視覚比較図',
       'f3b.tag3': '数学モデル',
@@ -5401,6 +5444,8 @@
       't17.desc': 'ブラシと整流子の接触安定度を 0~100 のスコア化し、ラウンドごとの落点で「毛羽立ちから滑らかへ」の全過程を可視化 —— 固定目盛りなので回をまたいで比較できます。',
       't18.title': 'トルク予測対照図',
       't18.desc': '実測データからこの個体の慣らし後トルクを推算し、タミヤ公式標準と同じ図上で直接対照 —— 同機種でも個体ごとに位置が違い、それが個体差そのものです。',
+      't20.title': 'トルク予測の損失分析',
+      't20.desc': 'その個体のモーター特性測定の記録がある場合、定格点トルク(公式標準と対照)と内部損失(定格トルクに対する割合、1 回転あたりの損失)も併せて表示 —— 力と損失を分けて見られます。',
       't19.title': '1 回で完了する自動停止',
       't19.desc': 'AI スマート慣らしは 1 セッション内で測定を続け、その個体の最良状態に達してはじめて自動停止します:新品は完全に整形し、すでに仕上がった個体にはその旨を直接伝え、重度の消耗も正直に伝えます——仕上がったら、機械が教えてくれます。',
       'specs.tag': 'SPECIFICATIONS',
@@ -5484,6 +5529,8 @@
       'g.subtitle': '原理から実践まで、ミニ四駆モーター慣らしでよくある疑問と回答をまとめました。',
       'cl.tag': 'CHANGELOG',
       'cl.title': 'ファームウェア更新履歴',
+      'cl.v3124.title': 'トルク予測結果ページの文言修正',
+      'cl.v3123.title': 'トルク予測の測定手順を最適化 · 結果に損失分析を追加 · 履歴サマリーの修正',
       'cl.v3122.title': '履歴に平均回転数を常に記録',
       'cl.v3121.title': 'ソフトウェア更新の確認結果を保持 &middot; 確認中の接続を自動で復帰',
       'cl.v3120.title': '慣らしの段階スケジュール一時停止 &middot; 履歴にモードと一時停止を追記 &middot; 複数回の記録を回ごとに閲覧',
