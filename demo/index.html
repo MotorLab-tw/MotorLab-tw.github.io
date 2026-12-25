@@ -39,7 +39,7 @@ body {
 }
 #dx-desc { margin-top: 4px; font-size: 13px; line-height: 1.5; color: var(--tx2); }
 #dx-actions { flex: none; display: flex; gap: 8px; }
-#dx-actions > * {
+#dx-actions > *, #dx-home {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 44px; padding: 0 16px;
   font-family: inherit; font-size: 14px; font-weight: 600; letter-spacing: .04em; line-height: 1.2;
@@ -48,10 +48,13 @@ body {
   border: 1px solid var(--line2); border-radius: 2px;
   -webkit-tap-highlight-color: transparent;
 }
-#dx-actions > *:hover { border-color: var(--ac); }
+#dx-actions > *:hover, #dx-home:hover { border-color: var(--ac); }
+#dx-home { flex: none; }
 #dx-open { background: var(--pri); color: var(--tx); border-color: var(--ac); }
-@media (max-width: 600px) {
-  #dx-actions { flex: 1 1 100%; }
+@media (max-width: 760px) {
+  #dx-intro { flex: 1 1 0; }
+  #dx-home { order: 2; align-self: flex-start; padding: 0 12px; }
+  #dx-actions { order: 3; flex: 1 1 100%; }
   #dx-actions > * { flex: 1 1 0; padding: 0 8px; }
 }
 #dx-stage {
@@ -78,6 +81,7 @@ body {
     <button type="button" id="dx-rotate">切換為直放</button>
     <a id="dx-open" href="app.html">全螢幕開啟</a>
   </div>
+  <a id="dx-home" href="../">回官網首頁</a>
 </header>
 <main id="dx-stage">
   <div id="dx-fit">
@@ -90,10 +94,11 @@ body {
 <script>
 (function () {
   'use strict';
-  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"pageTitle":"MotorLab 線上體驗","title":"線上體驗","desc":"在 iPad 畫面裡直接點選操作。資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","frameTitle":"MotorLab 操作介面（示範）"},"en":{"pageTitle":"MotorLab Live Demo","title":"Live Demo","desc":"Operate the interface directly on the iPad screen. Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","frameTitle":"MotorLab interface (demo)"},"ja":{"pageTitle":"MotorLab オンラインデモ","title":"オンラインデモ","desc":"iPad の画面上で直接操作できます。データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","frameTitle":"MotorLab 操作画面（デモ）"}}};
+  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"pageTitle":"MotorLab 線上體驗","title":"線上體驗","desc":"在 iPad 畫面裡直接點選操作。資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）"},"en":{"pageTitle":"MotorLab Live Demo","title":"Live Demo","desc":"Operate the interface directly on the iPad screen. Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)"},"ja":{"pageTitle":"MotorLab オンラインデモ","title":"オンラインデモ","desc":"iPad の画面上で直接操作できます。データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）"}}};
   var byId = function (id) { return document.getElementById(id); };
   var stage = byId('dx-stage'), fitBox = byId('dx-fit'), device = byId('dx-device'), cam = byId('dx-cam');
-  var frame = byId('dx-frame'), rotate = byId('dx-rotate'), openLink = byId('dx-open');
+  var frame = byId('dx-frame'), rotate = byId('dx-rotate'), openLink = byId('dx-open'), homeLink = byId('dx-home');
+  var HOME = { 'zh-TW': '../', 'en': '../en/', 'ja': '../ja/' };
   var asked = /[?&]lang=(zh-TW|en|ja)\b/.exec(String(location.search || ''));
   var lang = asked ? asked[1] : 'zh-TW';
   var land = false, manual = false, fitted = '';
@@ -129,6 +134,8 @@ body {
     byId('dx-desc').textContent = T.desc;
     openLink.textContent = T.open;
     openLink.setAttribute('href', 'app.html?lang=' + l);
+    homeLink.textContent = T.home;
+    homeLink.setAttribute('href', HOME[l]);
     frame.title = T.frameTitle;
     fit();
   }

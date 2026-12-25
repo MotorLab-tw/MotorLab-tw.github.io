@@ -687,6 +687,7 @@
 #demo-ribbon-text { flex: 1; min-width: 0; padding-left: 9px; border-left: 2px solid var(--warn); }
 #demo-edition { display: flex; flex: none; gap: 4px; }
 #demo-ribbon .mode-btn { padding: 4px 10px; font-size: 12px; }
+#demo-home { flex: none; text-decoration: none; white-space: nowrap; }
 @media (min-width: 1240px) {
   #demo-ribbon {
     border-image: linear-gradient(to bottom, var(--s1) calc(100% - 1px), var(--line2) calc(100% - 1px)) fill 0 / 0 / 0 100vmax;
@@ -701,6 +702,7 @@
     <button class="mode-btn" id="demo-ed-m1" onclick="demoSetEdition(false)">M1</button>
     <button class="mode-btn" id="demo-ed-pro" onclick="demoSetEdition(true)">PRO</button>
   </span>
+  <a class="mode-btn" id="demo-home" href="../" target="_top" data-i18n="demo.home">回官網首頁</a>
 </div>
 <div id="supply-warn-banner"
      style="display:none; position:fixed; top:0; left:0; right:0; z-index:9998;
@@ -4235,7 +4237,7 @@ function keyMsg(msgKey, prefix, fallbackKey) {
   return (I18N['zh-TW'] && I18N['zh-TW'][k] != null) ? t(k) : msgKey;
 }
 const I18N = {
-  'zh-TW': {"demo.set.termv":'端子電壓校正',"toast.proOnly":'PRO 版專屬功能',"demo.ribbon":"示範模式：資料為示意，非實測","demo.na":"體驗版不提供這項功能","demo.setTitle":"以下設定體驗版不提供",
+  'zh-TW': {"demo.set.termv":'端子電壓校正',"toast.proOnly":'PRO 版專屬功能',"demo.ribbon":"示範模式：資料為示意，非實測","demo.home":"回官網首頁","demo.na":"體驗版不提供這項功能","demo.setTitle":"以下設定體驗版不提供",
     'j.langSavedReboot':'已儲存，系統重新啟動中，頁面將自動重新載入 (約 10 秒)…','j.langSame':'已是目前使用的語言，無需切換',
     'j.recCardSummary':'最高 {max} RPM • 平均 {avg} RPM • 穩定電流 {sc}','j.dirFwd':'正','j.dirRev':'反',
     'j.view':'檢視','j.export':'匯出',
@@ -4319,7 +4321,7 @@ const I18N = {
     'settings.lang.title':'語言 / Language','settings.motor.title':'馬達與底盤','settings.motor.hint':'型號與底盤為全機共用設定：各功能頁的型號下拉會同步；底盤決定馬達的正轉方向，讓正轉等於實車前進。','settings.lang.label':'語言','settings.lang.save':'確定',
     'settings.lang.hint':'選擇介面語言。按「確定」儲存後系統會重新啟動以乾淨載入 (約 10 秒, 頁面自動重新載入)。',
   },
-  'en': {"demo.set.termv":'Terminal Voltage Calibration',"toast.proOnly":'PRO-only feature',"demo.ribbon":"Demo mode: sample data, not real measurements","demo.na":"Not available in this demo","demo.setTitle":"Settings not available in this demo",
+  'en': {"demo.set.termv":'Terminal Voltage Calibration',"toast.proOnly":'PRO-only feature',"demo.ribbon":"Demo mode: sample data, not real measurements","demo.home":"Back to website","demo.na":"Not available in this demo","demo.setTitle":"Settings not available in this demo",
     'j.langSavedReboot':'Saved. Restarting the system; the page will reload automatically (~10 s)…','j.langSame':'Already the current language; nothing to switch',
     'j.recCardSummary':'Max {max} RPM • Avg {avg} RPM • Stable {sc}','j.dirFwd':'Fwd','j.dirRev':'Rev',
     'j.view':'View','j.export':'Export',
@@ -4403,7 +4405,7 @@ const I18N = {
     'settings.lang.title':'Language','settings.motor.title':'Motor and Chassis','settings.motor.hint':'Motor model and chassis are shared by the whole device: every page keeps the same model, and the chassis sets forward rotation so that forward means the car moving ahead.','settings.lang.label':'Language','settings.lang.save':'Confirm',
     'settings.lang.hint':'Choose the interface language. After tapping Confirm, the system restarts for a clean load (~10 s; the page reloads automatically).',
   },
-  'ja': {"demo.set.termv":'端子電圧校正',"toast.proOnly":'PRO版限定機能',"demo.ribbon":"デモモード：データは見本で、実測値ではありません","demo.na":"このデモでは利用できません","demo.setTitle":"このデモでは利用できない設定",
+  'ja': {"demo.set.termv":'端子電圧校正',"toast.proOnly":'PRO版限定機能',"demo.ribbon":"デモモード：データは見本で、実測値ではありません","demo.home":"公式サイトへ戻る","demo.na":"このデモでは利用できません","demo.setTitle":"このデモでは利用できない設定",
     'j.langSavedReboot':'保存しました。システム再起動中、ページは自動的に再読み込みされます (約 10 秒)…','j.langSame':'すでに現在の言語です。切り替え不要です',
     'j.recCardSummary':'最高 {max} RPM • 平均 {avg} RPM • 安定電流 {sc}','j.dirFwd':'正','j.dirRev':'逆',
     'j.view':'表示','j.export':'エクスポート',
@@ -4591,9 +4593,17 @@ function demoSetEdition(pro) {
   goHome();
 }
 var demoShownPro = null, demoToldLang = null;
+var DEMO_HOME = { 'zh-TW': '../', 'en': '../en/', 'ja': '../ja/' };
+function demoHomeSync() {
+  var dh = document.getElementById('demo-home'), dhTo = DEMO_HOME[currentLang] || '../';
+  if (dh && window.parent !== window) { dh.style.display = 'none'; return; }
+  if (dh && dh.getAttribute('href') !== dhTo) dh.setAttribute('href', dhTo);
+}
+demoHomeSync();
 setInterval(function () {
   var pro = !!(lastStatus && lastStatus.isPro), lock = demoMachine.busy();
   if (lastStatus && pro !== demoShownPro) { demoShownPro = pro; applyHomeTitle(); }
+  demoHomeSync();
   var cs = document.getElementById('conn-status');
   if (cs && lastStatus && cs.textContent !== t('j.connected')) setConnStatus(true);
   if (window.parent !== window && lastStatus && currentLang !== demoToldLang) {
