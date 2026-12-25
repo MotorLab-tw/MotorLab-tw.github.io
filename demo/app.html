@@ -1490,13 +1490,14 @@
   function loadKeep() {
     var k = {};
     try { if (String(window.name).indexOf(KEEP) === 0) k = JSON.parse(String(window.name).slice(KEEP.length)) || {}; } catch (e) {}
-    if (!k.lang) {
+    if (!(k.lang && k.at === String(location.search || ''))) {
       var m = /[?&]lang=(zh-TW|en|ja)\b/.exec(String(location.search || ''));
-      if (m) k.lang = m[1];
+      k.lang = m ? m[1] : '';
     }
     return k;
   }
-  function saveKeep() { try { window.name = KEEP + JSON.stringify({ lang: S.uiLang, pro: S.isPro }); } catch (e) {} }
+  function saveKeep() { try { window.name = KEEP + JSON.stringify({ lang: S.uiLang, pro: S.isPro, at: String(location.search || '') }); } catch (e) {} }
+  function setUrlLang(l) { try { history.replaceState(null, '', location.pathname + '?lang=' + l); } catch (e) {} }
   var keep = loadKeep();
   S.uiLang = keep.lang || 'zh-TW';
   if (keep.pro === false) S.isPro = false;
@@ -1798,7 +1799,7 @@
       if (i < 0 || busy()) { push({ type: 'record_apply_result', ok: false, err: busy() ? 'runningApply' : 'recNotFound' }); return; }
       applyRecord(records[i]); push({ type: 'record_apply_result', ok: true });
     },
-    set_ui_lang: function (c) { S.uiLang = c.lang; saveKeep(); push({ type: 'ui_lang_result', ok: true, lang: c.lang, reboot: false }); }
+    set_ui_lang: function (c) { S.uiLang = c.lang; setUrlLang(c.lang); saveKeep(); push({ type: 'ui_lang_result', ok: true, lang: c.lang, reboot: false }); }
   };
   setInterval(function () {
     var now = Date.now(), dt = Math.min(1, (now - lastAt) / 1000); lastAt = now; tickNo++;

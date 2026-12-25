@@ -147,7 +147,10 @@ body {
   window.addEventListener('message', function (e) {
     var d = e.data;
     if (e.source !== frame.contentWindow || !d || d.mldemo !== 'lang') return;
-    if (d.lang !== lang) setLang(String(d.lang));
+    if (d.lang !== lang) {
+      setLang(String(d.lang));
+      try { history.replaceState(null, '', location.pathname + '?lang=' + lang); } catch (err) {}
+    }
   });
   setLang(lang);
   var query = asked ? '?lang=' + lang : '';
