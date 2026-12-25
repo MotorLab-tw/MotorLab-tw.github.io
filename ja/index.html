@@ -2244,15 +2244,15 @@
 <div class="hero-grid">
 <div>
 <div class="hero-badge">
-<span data-i18n="hero.badge">システム稼働中 · v3.12.4</span>
+<span data-i18n="hero.badge">システム稼働中 · v3.13.0</span>
 </div>
 <h1 data-i18n="hero.title">すべての<br/>Mini 4WD<sup>®</sup> モーターに<br/><span class="accent">健康指紋</span>を</h1>
 <p class="lead" data-i18n="hero.lead">MotorLab は Mini 4WD<sup>®</sup> プレイヤーのために設計された精密モーター慣らし・測定システムです。慣らし 3 モード(電圧／回転数 Beta／AI スマート)、ベアリング減衰測定、ブラシ接触安定診断、AI モーター健康管理まで — すべての調整を定量化・再現・比較できます。</p>
 <div class="hero-cta">
 <a class="btn btn-primary" data-i18n="hero.cta1" href="#features">機能を見る</a>
 <a class="btn btn-secondary" data-i18n="hero.cta2" href="#versions">M1 vs PRO</a>
-<!-- 線上試玩(工單 #26):/demo/ 為韌體側產出的單檔,build.py 依語言改 href -->
-<a class="btn btn-secondary" data-i18n="hero.demo" href="/demo/?lang=ja">オンライン体験</a>
+<!-- 線上體驗(工單 #26/#27):/demo/ 為韌體側產出的兩個檔(index.html 外框頁 + app.html 互動頁),build.py 依語言改 href -->
+<a class="btn btn-secondary" data-i18n="hero.demo" href="/demo/?lang=ja">オンラインデモ</a>
 <!-- Gumroad 購買連結 — 產品上線後將顯示 -->
 <a class="btn btn-purchase" data-i18n="hero.cta3" href="#" id="purchase-btn">今すぐ購入</a>
 </div>
@@ -2424,7 +2424,7 @@
 <svg viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="3"></rect><path d="M8 21h8M12 17v4"></path></svg>
 </div>
 <h3 data-i18n="f7.title">内蔵 Web 操作インターフェース</h3>
-<p data-i18n="f7.desc">端末は WiFi ホットスポットと Web 操作インターフェースを内蔵。スマホ・タブレット・ノート PC で利用でき、アプリのインストール不要。リアルタイムデータ配信。インターフェースは繁体中国語・English・日本語の 3 言語をワンタップ切替で内蔵し、世界中のプレイヤーが母国語で使えます。</p>
+<p data-i18n="f7.desc">端末は WiFi ホットスポットと Web 操作インターフェースを内蔵。スマホ・タブレット・ノート PC で利用でき、アプリのインストール不要。リアルタイムデータ配信。インターフェースは繁体中国語・English・日本語の 3 言語をワンタップ切替で内蔵し、世界中のプレイヤーが母国語で使えます。スマートフォンとタブレットを優先したレイアウト。ホーム画面にショートカットとして追加できます。</p>
 <div class="feature-meta">
 <span class="feature-tag" data-i18n="f7.tag1">インストール不要</span>
 <span class="feature-tag" data-i18n="f7.tag2">クロスプラットフォーム</span>
@@ -2462,7 +2462,7 @@
 <svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9 9l6 6M15 9l-6 6"></path></svg>
 </div>
 <h3 data-i18n="f15.title">モーター運転保護</h3>
-<p data-i18n="f15.desc">モーターを駆動する全プロセスを常時監視:モーター未検出・固着・回転信号なし・出力短絡 —— 異常時は即時停止して理由を表示、ハードウェア保護を補完します。</p>
+<p data-i18n="f15.desc">モーターを駆動する全プロセスを常時監視:モーター未検出・固着・回転信号なし・出力短絡 —— 異常時は即時停止して理由を表示、ハードウェア保護を補完します。本体内部のプログラムが応答しなくなった場合、モーター出力を自動的に遮断します。</p>
 <div class="feature-meta">
 <span class="feature-tag" data-i18n="f15.tag1">即時停止</span>
 <span class="feature-tag" data-i18n="f15.tag2">4 種検出</span>
@@ -2738,7 +2738,7 @@
 <div class="tech-card">
 <div class="tech-name">TORQUE_CHART</div>
 <h4 data-i18n="t18.title">トルク予測対照図</h4>
-<p data-i18n="t18.desc">実測データからこの個体の慣らし後トルクを推算し、タミヤ公式標準と同じ図上で直接対照 —— 同機種でも個体ごとに位置が違い、それが個体差そのものです。</p>
+<p data-i18n="t18.desc">この個体の実測データをタミヤ公式標準と対照してトルクを推算し、両者を 1 枚の図に描いて直接比較;同型番でも個体ごとに結果が違う＝個体差の反映です。</p>
 </div>
 <div class="tech-card">
 <div class="tech-name">TORQUE_LOSS</div>
@@ -2909,6 +2909,19 @@
 </table>
 </div>
 <div class="spec-note" data-i18n="specs.range.g1snote">ワンタップ自動慣らし:型番を選ぶとシステムが対応する方式を自動採用し、1 セッションで最良状態まで慣らして自動停止、1 ラウンドごとの電流散布図で全過程を表示します。</div>
+<!-- 3.1d AI 扭力預測系統(PRO)(工單 #28)-->
+<div class="spec-subgroup" data-i18n="specs.range.gtp">AI トルク予測システム(PRO)</div>
+<div class="spec-table-wrap">
+<table class="spec-table">
+<thead>
+<tr>
+<th data-i18n="specs.th.item">項目</th>
+<th data-i18n="specs.th.spec">仕様</th>
+</tr>
+</thead>
+<tbody data-i18n="specs.range.gtptbl"><tr><td>操作</td><td>型番を選んでワンタップ、全自動の連続測定</td></tr><tr><td>出力</td><td><b>トルク予測グラフ</b>(タミヤ公式標準線 vs この個体の実測推算線);予測トルク @2.4V／@3.0V;測定温度帯;その個体のモーター特性測定の記録がある場合は、定格点トルク @2.4V／@3.0V(公式標準付き)、定格トルクに対する内部損失の割合、1 回転あたりの損失 @2.4V／@3.0V も表示</td></tr><tr><td>型番</td><td>タミヤ全 15 モデル</td></tr></tbody>
+</table>
+</div>
 <!-- 3.2 馬達測試程式 -->
 <div class="spec-subgroup" data-i18n="specs.range.g2">モーターテストプログラム（単一ステージ）</div>
 <div class="spec-table-wrap">
@@ -2975,10 +2988,20 @@
 <p class="section-subtitle" data-i18n="cl.subtitle">すべてのバージョンはオンライン更新で有効化済み端末へ自動配信されます。</p>
 </div>
 <div class="changelog">
+<!-- v3.13.0 -->
+<div class="changelog-item">
+<div class="changelog-meta">
+<span class="version-badge latest">v3.13.0</span>
+<span class="changelog-date">2026-12-25</span>
+</div>
+<div class="changelog-content">
+<h4 data-i18n="cl.v3130.title">レイアウト最適化 · 不具合修正</h4>
+</div>
+</div>
 <!-- v3.12.4 -->
 <div class="changelog-item">
 <div class="changelog-meta">
-<span class="version-badge latest">v3.12.4</span>
+<span class="version-badge">v3.12.4</span>
 <span class="changelog-date">2026-09-14</span>
 </div>
 <div class="changelog-content">
@@ -3176,12 +3199,12 @@
       'nav.about': '關於',
       'nav.contact': '聯絡',
       'nav.verify': '正版查驗',
-      'hero.badge': '系統運作中 · v3.12.4',
+      'hero.badge': '系統運作中 · v3.13.0',
       'hero.title': '為每一顆<br>Mini 4WD<sup>®</sup> 馬達<br>建立<span class="accent">健康指紋</span>',
       'hero.lead': 'MotorLab 是為 Mini 4WD<sup>®</sup> 玩家打造的精密馬達磨合與測試系統。從磨合三模式(電壓／轉速 Beta／AI 智慧)、軸承衰減量測、電刷接觸穩定診斷,到 AI 馬達健康管理 — 讓每一次調校都可量化、可重複、可比較。',
       'hero.cta1': '瀏覽功能',
       'hero.cta2': 'M1 vs PRO',
-      'hero.demo': '線上試玩',
+      'hero.demo': '線上體驗',
       'hero.cta3': '立即購買',
       'ps.badge': '2027 上半年限量首批・意向調查',
       'ps.cta': '登記購買意願 →',
@@ -3231,7 +3254,7 @@
       'f6.tag1': '50 筆紀錄',
       'f6.tag3': '模式一併還原',
       'f7.title': '內建 Web 操作介面',
-      'f7.desc': '裝置自帶 WiFi 熱點與網頁操作介面,手機、平板、筆電皆可使用,無需安裝任何 App。即時數據推送。介面內建繁體中文、English、日本語三語,一鍵切換,全球玩家無語言隔閡。',
+      'f7.desc': '裝置自帶 WiFi 熱點與網頁操作介面,手機、平板、筆電皆可使用,無需安裝任何 App。即時數據推送。介面內建繁體中文、English、日本語三語,一鍵切換,全球玩家無語言隔閡。版面以手機與平板為主,可加到主畫面當捷徑。',
       'f7.tag1': '免安裝',
       'f7.tag2': '跨平台',
       'f7.tag3': '繁中・EN・日本語',
@@ -3246,7 +3269,7 @@
       'f9.tag2': '< 100 ms 急停',
       'f9.tag3': '自動恢復',
       'f15.title': '馬達運轉防護',
-      'f15.desc': '驅動馬達的每一道程序全程自動監測:未偵測到馬達、馬達卡住、讀不到轉速訊號、輸出短路 —— 任一異常立即停機並顯示原因,與硬體保護互補。',
+      'f15.desc': '驅動馬達的每一道程序全程自動監測:未偵測到馬達、馬達卡住、讀不到轉速訊號、輸出短路 —— 任一異常立即停機並顯示原因,與硬體保護互補。機器內部程式沒有回應時自動切斷馬達輸出。',
       'f15.tag1': '即時停機',
       'f15.tag2': '四種偵測',
       'f15.tag3': '顯示原因',
@@ -3337,7 +3360,7 @@
       't17.title': '運轉穩定度指標',
       't17.desc': '把電刷與整流子的接觸穩定程度化為 0~100 評分,逐輪落點呈現「從毛躁磨到順」的完整過程,固定刻度跨場可比。',
       't18.title': '扭力預測對照圖',
-      't18.desc': '以本顆實測數據推算磨合後扭力,並把它與田宮官方標準畫在同一張圖上直接對照 —— 同型號不同顆位置不同,那正是個體差異。',
+      't18.desc': '以本顆實測數據對照田宮官方標準推算扭力,並把兩者畫成同一張圖直接比高低;同型號不同顆結果不同＝反映個體真實差異。',
       't20.title': '扭力預測損耗分析',
       't20.desc': '有該顆特性量測紀錄時,同時列出額定點扭力(對照官方標準)與內部損耗(佔額定扭力比例、每轉損耗),力氣與損耗分開看。',
       't19.title': '單場到位自動判停',
@@ -3385,6 +3408,8 @@
       'specs.sw.r6': '電刷接觸穩定測試', 'specs.sw.v6': '單一階段',
       'specs.sw.r7': '馬達特性量測', 'specs.sw.v7': '單一程序(全自動)',
       'specs.range.g1': '馬達磨合程式 · 電壓模式（1~6 趟 × 10 階段）',
+      'specs.range.gtp': 'AI 扭力預測系統(PRO)',
+      'specs.range.gtptbl': '<tr><td>操作</td><td>選型號一鍵預測,全自動連續量測</td></tr><tr><td>輸出</td><td><b>扭力預測圖</b>(田宮官方標準線 vs 本顆實測推算線);預測扭力 @2.4V／@3.0V;量測溫度區間;有該顆特性量測紀錄時另列額定點扭力 @2.4V／@3.0V(附官方標準)、內部損耗佔額定扭力比例、每轉損耗 @2.4V／@3.0V</td></tr><tr><td>型號</td><td>田宮全 15 款</td></tr>',
       'specs.range.g2': '馬達測試程式（單一階段）',
       'specs.range.g3': 'AI 智慧馬達健康管理（PRO）',
       'specs.range.g1note': '電壓輸入 0 = 跳過該階段。',
@@ -4084,6 +4109,7 @@
 
       'cl.tag': 'CHANGELOG',
       'cl.title': '韌體更新日誌',
+      'cl.v3130.title': '版面優化 · 程式錯誤修正',
       'cl.v3124.title': '扭力預測結果頁文案修正',
       'cl.v3123.title': '扭力預測量測程序優化 · 結果新增損耗分析 · 歷史紀錄摘要修正',
       'cl.v3122.title': '歷史紀錄平均轉速一律記錄',
@@ -4121,12 +4147,12 @@
       'nav.about': 'About',
       'nav.contact': 'Contact',
       'nav.verify': 'Verify',
-      'hero.badge': 'System running · v3.12.4',
+      'hero.badge': 'System running · v3.13.0',
       'hero.title': 'Build a <span class="accent">health fingerprint</span><br>for every<br>Mini 4WD<sup>®</sup> motor',
       'hero.lead': 'MotorLab is a precision motor break-in and diagnostic system built for Mini 4WD<sup>®</sup> enthusiasts. From three break-in modes (voltage / speed Beta / AI smart) to bearing decay analysis, brush contact diagnostics, and AI motor health management — make every tune measurable, repeatable, and comparable.',
       'hero.cta1': 'Browse Features',
       'hero.cta2': 'M1 vs PRO',
-      'hero.demo': 'Try the Demo',
+      'hero.demo': 'Live Demo',
       'hero.cta3': 'Buy Now',
       'ps.badge': 'H1 2027 · Limited first batch · Interest survey',
       'ps.cta': 'Register your interest →',
@@ -4176,7 +4202,7 @@
       'f6.tag1': '50 records',
       'f6.tag3': 'Mode restored too',
       'f7.title': 'Built-in Web Interface',
-      'f7.desc': 'Device hosts its own WiFi hotspot and web UI — phone, tablet, laptop all work without installing any app. Live data push. The interface ships in Traditional Chinese, English and Japanese with one-tap switching, so racers worldwide use it in their own language.',
+      'f7.desc': 'Device hosts its own WiFi hotspot and web UI — phone, tablet, laptop all work without installing any app. Live data push. The interface ships in Traditional Chinese, English and Japanese with one-tap switching, so racers worldwide use it in their own language. Layout designed for phones and tablets first; can be added to the home screen as a shortcut.',
       'f7.tag1': 'No install',
       'f7.tag2': 'Cross-platform',
       'f7.tag3': '繁中・EN・日本語',
@@ -4189,7 +4215,7 @@
       'f9.tag2': '< 100 ms cutoff',
       'f9.tag3': 'Auto recovery',
       'f15.title': 'Motor-Run Protection',
-      'f15.desc': 'Every motor-driving routine is monitored continuously: motor not detected, stalled, no speed signal, or output short — any anomaly stops immediately and shows the reason, complementing the hardware protection.',
+      'f15.desc': 'Every motor-driving routine is monitored continuously: motor not detected, stalled, no speed signal, or output short — any anomaly stops immediately and shows the reason, complementing the hardware protection. Motor output is cut automatically if the controller stops responding.',
       'f15.tag1': 'Instant stop',
       'f15.tag2': '4 detections',
       'f15.tag3': 'Shows reason',
@@ -4287,7 +4313,7 @@
       't17.title': 'Running Stability Metric',
       't17.desc': 'Turns brush-commutator contact stability into a 0–100 score, plotting round-by-round points that show the whole arc from rough to smooth — on a fixed scale, so sessions compare directly.',
       't18.title': 'Torque Prediction Chart',
-      't18.desc': 'Predicts post-break-in torque from measurements taken on this very unit, plotted against the Tamiya official standard on one chart — units of the same model land in different places, and that is genuine individual variation.',
+      't18.desc': 'Estimates torque from measurements on this unit against the Tamiya official standard, and plots both on one chart for a direct comparison; different units of the same model give different results = real unit-to-unit variation.',
       't20.title': 'Torque Prediction Loss Analysis',
       't20.desc': 'When the unit has a Motor Characterization record, the result also lists torque at rated speed (against the official standard) and internal loss (share of rated torque, loss per revolution) — strength and loss, read separately.',
       't19.title': 'Single-Session Auto-Stop',
@@ -4335,6 +4361,8 @@
       'specs.sw.r6': 'Brush Contact Stability Test', 'specs.sw.v6': 'Single stage',
       'specs.sw.r7': 'Motor Characterization', 'specs.sw.v7': 'Single procedure (automatic)',
       'specs.range.g1': 'Break-in Program · Voltage mode (1–6 passes × 10 stages)',
+      'specs.range.gtp': 'AI Torque Prediction (PRO)',
+      'specs.range.gtptbl': '<tr><td>Operation</td><td>Pick the model and tap once; fully automatic continuous measurement</td></tr><tr><td>Output</td><td><b>Torque prediction chart</b> (Tamiya official reference line vs the estimated line for this unit); predicted torque @2.4V／@3.0V; measurement temperature range; when the unit has a Motor Characterization record, also torque at rated speed @2.4V／@3.0V (with the official standard), internal loss as a share of rated torque, and loss per revolution @2.4V／@3.0V</td></tr><tr><td>Models</td><td>All 15 Tamiya models</td></tr>',
       'specs.range.g2': 'Motor Test Program (single stage)',
       'specs.range.g3': 'AI Motor Health Manager (PRO)',
       'specs.range.g1note': 'Voltage input of 0 = skip that stage.',
@@ -5240,6 +5268,7 @@
 
       'cl.tag': 'CHANGELOG',
       'cl.title': 'Firmware Release Notes',
+      'cl.v3130.title': 'Layout refinements · Bug fixes',
       'cl.v3124.title': 'Torque prediction result page wording fixes',
       'cl.v3123.title': 'Torque prediction measurement refined · Loss analysis added to results · History summary fixes',
       'cl.v3122.title': 'History always records the average RPM',
@@ -5277,12 +5306,12 @@
       'nav.about': '概要',
       'nav.contact': 'お問い合わせ',
       'nav.verify': '正規品認証',
-      'hero.badge': 'システム稼働中 · v3.12.4',
+      'hero.badge': 'システム稼働中 · v3.13.0',
       'hero.title': 'すべての<br>Mini 4WD<sup>®</sup> モーターに<br><span class="accent">健康指紋</span>を',
       'hero.lead': 'MotorLab は Mini 4WD<sup>®</sup> プレイヤーのために設計された精密モーター慣らし・測定システムです。慣らし 3 モード(電圧／回転数 Beta／AI スマート)、ベアリング減衰測定、ブラシ接触安定診断、AI モーター健康管理まで — すべての調整を定量化・再現・比較できます。',
       'hero.cta1': '機能を見る',
       'hero.cta2': 'M1 vs PRO',
-      'hero.demo': 'オンライン体験',
+      'hero.demo': 'オンラインデモ',
       'hero.cta3': '今すぐ購入',
       'ps.badge': '2027 年上半期限定初回ロット・意向調査',
       'ps.cta': '購入意向を登録 →',
@@ -5332,7 +5361,7 @@
       'f6.tag1': '50 件の記録',
       'f6.tag3': 'モードごと復元',
       'f7.title': '内蔵 Web 操作インターフェース',
-      'f7.desc': '端末は WiFi ホットスポットと Web 操作インターフェースを内蔵。スマホ・タブレット・ノート PC で利用でき、アプリのインストール不要。リアルタイムデータ配信。インターフェースは繁体中国語・English・日本語の 3 言語をワンタップ切替で内蔵し、世界中のプレイヤーが母国語で使えます。',
+      'f7.desc': '端末は WiFi ホットスポットと Web 操作インターフェースを内蔵。スマホ・タブレット・ノート PC で利用でき、アプリのインストール不要。リアルタイムデータ配信。インターフェースは繁体中国語・English・日本語の 3 言語をワンタップ切替で内蔵し、世界中のプレイヤーが母国語で使えます。スマートフォンとタブレットを優先したレイアウト。ホーム画面にショートカットとして追加できます。',
       'f7.tag1': 'インストール不要',
       'f7.tag2': 'クロスプラットフォーム',
       'f7.tag3': '繁中・EN・日本語',
@@ -5347,7 +5376,7 @@
       'f9.tag2': '< 100 ms 緊急停止',
       'f9.tag3': '自動復旧',
       'f15.title': 'モーター運転保護',
-      'f15.desc': 'モーターを駆動する全プロセスを常時監視:モーター未検出・固着・回転信号なし・出力短絡 —— 異常時は即時停止して理由を表示、ハードウェア保護を補完します。',
+      'f15.desc': 'モーターを駆動する全プロセスを常時監視:モーター未検出・固着・回転信号なし・出力短絡 —— 異常時は即時停止して理由を表示、ハードウェア保護を補完します。本体内部のプログラムが応答しなくなった場合、モーター出力を自動的に遮断します。',
       'f15.tag1': '即時停止',
       'f15.tag2': '4 種検出',
       'f15.tag3': '理由表示',
@@ -5443,7 +5472,7 @@
       't17.title': '運転安定度の指標',
       't17.desc': 'ブラシと整流子の接触安定度を 0~100 のスコア化し、ラウンドごとの落点で「毛羽立ちから滑らかへ」の全過程を可視化 —— 固定目盛りなので回をまたいで比較できます。',
       't18.title': 'トルク予測対照図',
-      't18.desc': '実測データからこの個体の慣らし後トルクを推算し、タミヤ公式標準と同じ図上で直接対照 —— 同機種でも個体ごとに位置が違い、それが個体差そのものです。',
+      't18.desc': 'この個体の実測データをタミヤ公式標準と対照してトルクを推算し、両者を 1 枚の図に描いて直接比較;同型番でも個体ごとに結果が違う＝個体差の反映です。',
       't20.title': 'トルク予測の損失分析',
       't20.desc': 'その個体のモーター特性測定の記録がある場合、定格点トルク(公式標準と対照)と内部損失(定格トルクに対する割合、1 回転あたりの損失)も併せて表示 —— 力と損失を分けて見られます。',
       't19.title': '1 回で完了する自動停止',
@@ -5489,6 +5518,8 @@
       'specs.sw.r6': 'ブラシ接触安定テスト', 'specs.sw.v6': '単一ステージ',
       'specs.sw.r7': 'モーター特性測定', 'specs.sw.v7': '単一プログラム(全自動)',
       'specs.range.g1': '慣らしプログラム · 電圧モード（1〜6 パス × 10 ステージ）',
+      'specs.range.gtp': 'AI トルク予測システム(PRO)',
+      'specs.range.gtptbl': '<tr><td>操作</td><td>型番を選んでワンタップ、全自動の連続測定</td></tr><tr><td>出力</td><td><b>トルク予測グラフ</b>(タミヤ公式標準線 vs この個体の実測推算線);予測トルク @2.4V／@3.0V;測定温度帯;その個体のモーター特性測定の記録がある場合は、定格点トルク @2.4V／@3.0V(公式標準付き)、定格トルクに対する内部損失の割合、1 回転あたりの損失 @2.4V／@3.0V も表示</td></tr><tr><td>型番</td><td>タミヤ全 15 モデル</td></tr>',
       'specs.range.g2': 'モーターテストプログラム（単一ステージ）',
       'specs.range.g3': 'AI スマートモーター健康管理（PRO）',
       'specs.range.g1note': '電圧入力 0 = そのステージをスキップ。',
@@ -5529,6 +5560,7 @@
       'g.subtitle': '原理から実践まで、ミニ四駆モーター慣らしでよくある疑問と回答をまとめました。',
       'cl.tag': 'CHANGELOG',
       'cl.title': 'ファームウェア更新履歴',
+      'cl.v3130.title': 'レイアウト最適化 · 不具合修正',
       'cl.v3124.title': 'トルク予測結果ページの文言修正',
       'cl.v3123.title': 'トルク予測の測定手順を最適化 · 結果に損失分析を追加 · 履歴サマリーの修正',
       'cl.v3122.title': '履歴に平均回転数を常に記録',

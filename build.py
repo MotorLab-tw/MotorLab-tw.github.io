@@ -1535,8 +1535,8 @@ def build_lang(src_html, lang, i18n):
         a["href"] = presale_href
         del a["data-presalelink"]
 
-    # --- 7h. hero 的 data-demolink:線上試玩 /demo/(工單 #26)---
-    # /demo/index.html 是韌體側建置腳本產出的單檔(三語同檔,以 ?lang= 切換),本腳本不產生也不改寫它。
+    # --- 7h. hero 的 data-demolink:線上體驗 /demo/(工單 #26/#27)---
+    # /demo/ 的 index.html(外框頁)與 app.html(互動頁)是韌體側建置腳本產出的(三語同檔,以 ?lang= 切換),本腳本不產生也不改寫它。
     demo_href = "/demo/" if lang == "zh" else f"/demo/?lang={lang}"
     for a in soup.select("a[data-demolink]"):
         a["href"] = demo_href
@@ -3463,40 +3463,40 @@ def build_presale_page(presale_cfg, lang, src_html, i18n):
 MANUAL = {
     "slug": "user-manual",
     "type": "docs",
-    "fw": "v3.12.4",
+    "fw": "v3.13.0",
     "i18n": {
         "zh": {
             "title": "MotorLab 使用者手冊:馬達磨合機操作說明 | MotorLab",
-            "description": "MotorLab Mini 4WD® 馬達磨合機完整使用手冊 — 連線、馬達特性量測、磨合兩種模式、AI 智慧磨合、馬達測試、歷史紀錄、全球磨合資料庫、AI 健康管理、軸承/電刷測試、田宮馬達規格、系統設定、安全保護、WiFi 重設與常見問題。對應韌體 v3.12.4。",
+            "description": "MotorLab Mini 4WD® 馬達磨合機完整使用手冊 — 連線、馬達特性量測、磨合兩種模式、AI 智慧磨合、馬達測試、歷史紀錄、全球磨合資料庫、AI 健康管理、軸承/電刷測試、田宮馬達規格、系統設定、安全保護、WiFi 重設與常見問題。對應韌體 v3.13.0。",
             "keywords": "MotorLab 使用手冊, 馬達磨合機操作, 馬達磨合機說明書, MotorLab 教學, 馬達磨合機設定",
             "breadcrumb": "使用者手冊",
             "eyebrow": "Docs · 使用者手冊",
             "h1": "MotorLab 使用者手冊",
-            "lead": "Mini 4WD® 馬達磨合機完整操作說明。對應韌體 v3.12.4。功能隨版本更新,新版可能多出未列選項。圖中畫面可能與你機器上的版本略有不同，操作方式大致相同。圖中的馬達型號、數值與紀錄內容為示意，請以你機器上的設定為準。",
+            "lead": "Mini 4WD® 馬達磨合機完整操作說明。對應韌體 v3.13.0。功能隨版本更新,新版可能多出未列選項。圖中畫面可能與你機器上的版本略有不同，操作方式大致相同。圖中的馬達型號、數值與紀錄內容為示意，請以你機器上的設定為準。",
             "toc_label": "目錄",
-            "fw_note": "本手冊適用 MotorLab v3.12.4 韌體(2026-09-14)。",
+            "fw_note": "本手冊適用 MotorLab v3.13.0 韌體(2026-12-25)。",
         },
         "en": {
             "title": "MotorLab User Manual: Motor Break-in Machine Guide | MotorLab",
-            "description": "Complete user manual for the MotorLab Mini 4WD® motor break-in machine — connection, motor characterization, two-mode break-in, AI smart break-in, testing, history records, global database, AI health management, bearing/brush tests, Tamiya motor specs, system settings, safety, WiFi reset and FAQ. For firmware v3.12.4.",
+            "description": "Complete user manual for the MotorLab Mini 4WD® motor break-in machine — connection, motor characterization, two-mode break-in, AI smart break-in, testing, history records, global database, AI health management, bearing/brush tests, Tamiya motor specs, system settings, safety, WiFi reset and FAQ. For firmware v3.13.0.",
             "keywords": "MotorLab user manual, motor break-in machine guide, MotorLab instructions, motor tester manual, Mini 4WD break-in machine",
             "breadcrumb": "User Manual",
             "eyebrow": "Docs · User Manual",
             "h1": "MotorLab User Manual",
-            "lead": "Complete operating guide for the Mini 4WD® motor break-in machine. For firmware v3.12.4. Features evolve with each release; newer firmware may add options not listed here. Screens may look slightly different from the version on your machine; operation is largely the same. The motor models, values, and record contents shown in the figures are examples only; refer to the settings on your own machine.",
+            "lead": "Complete operating guide for the Mini 4WD® motor break-in machine. For firmware v3.13.0. Features evolve with each release; newer firmware may add options not listed here. Screens may look slightly different from the version on your machine; operation is largely the same. The motor models, values, and record contents shown in the figures are examples only; refer to the settings on your own machine.",
             "toc_label": "Contents",
-            "fw_note": "This manual applies to MotorLab firmware v3.12.4 (2026-09-14).",
+            "fw_note": "This manual applies to MotorLab firmware v3.13.0 (2026-12-25).",
         },
         "ja": {
             "title": "MotorLab ユーザーマニュアル:モーター慣らし機操作ガイド | MotorLab",
-            "description": "MotorLab Mini 4WD® モーター慣らし機の完全ユーザーマニュアル — 接続、モーター特性測定、慣らし 2 モード、AI スマート慣らし、テスト、履歴記録、グローバルデータ庫、AI 健康管理、ベアリング/ブラシ測定、タミヤモーター規格、システム設定、安全保護、WiFi リセット、FAQ。ファームウェア v3.12.4 対応。",
+            "description": "MotorLab Mini 4WD® モーター慣らし機の完全ユーザーマニュアル — 接続、モーター特性測定、慣らし 2 モード、AI スマート慣らし、テスト、履歴記録、グローバルデータ庫、AI 健康管理、ベアリング/ブラシ測定、タミヤモーター規格、システム設定、安全保護、WiFi リセット、FAQ。ファームウェア v3.13.0 対応。",
             "keywords": "MotorLab マニュアル, モーター慣らし機 操作, MotorLab 使い方, モーターテスター 説明書, ミニ四駆 慣らし機",
             "breadcrumb": "ユーザーマニュアル",
             "eyebrow": "Docs · ユーザーマニュアル",
             "h1": "MotorLab ユーザーマニュアル",
-            "lead": "Mini 4WD® モーター慣らし機の完全操作ガイド。ファームウェア v3.12.4 対応。機能はバージョンごとに更新され、新版では未記載の項目が増える場合があります。お使いのバージョンによって画面の見た目が一部異なる場合がありますが、操作方法はほぼ同じです。図中のモーター型番、数値、記録内容は一例です。実際の内容は、お使いの本機の設定を基準としてください。",
+            "lead": "Mini 4WD® モーター慣らし機の完全操作ガイド。ファームウェア v3.13.0 対応。機能はバージョンごとに更新され、新版では未記載の項目が増える場合があります。お使いのバージョンによって画面の見た目が一部異なる場合がありますが、操作方法はほぼ同じです。図中のモーター型番、数値、記録内容は一例です。実際の内容は、お使いの本機の設定を基準としてください。",
             "toc_label": "目次",
-            "fw_note": "本マニュアルは MotorLab ファームウェア v3.12.4（2026-09-14）に対応します。",
+            "fw_note": "本マニュアルは MotorLab ファームウェア v3.13.0（2026-12-25）に対応します。",
         },
     },
     "sections": {
