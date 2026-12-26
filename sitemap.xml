@@ -54,7 +54,7 @@
   <!-- Hub pages (D27 curation: /guides/, /benchmarks/, /methodology/) -->
   <url>
     <loc>https://motorlab-tw.github.io/guides/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/guides/"/>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/en/guides/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/guides/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/ja/guides/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/guides/"/>
@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/benchmarks/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-08-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/en/benchmarks/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-08-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/"/>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/ja/benchmarks/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-08-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/"/>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/methodology/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/methodology/"/>
@@ -124,7 +124,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/en/methodology/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/methodology/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/ja/methodology/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-07-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/methodology/"/>
@@ -805,6 +805,38 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <!-- 線上體驗(工單 #32;/demo/app.html 不收錄,不列) -->
+  <url>
+    <loc>https://motorlab-tw.github.io/demo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://motorlab-tw.github.io/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://motorlab-tw.github.io/ja/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://motorlab-tw.github.io/en/demo/"/>
+  </url>
+  <url>
+    <loc>https://motorlab-tw.github.io/en/demo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://motorlab-tw.github.io/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://motorlab-tw.github.io/ja/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://motorlab-tw.github.io/en/demo/"/>
+  </url>
+  <url>
+    <loc>https://motorlab-tw.github.io/ja/demo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://motorlab-tw.github.io/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://motorlab-tw.github.io/ja/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://motorlab-tw.github.io/en/demo/"/>
+  </url>
+
   <url>
     <loc>https://motorlab-tw.github.io/docs/user-manual/</loc>
     <lastmod>2026-12-25</lastmod>
@@ -1277,7 +1309,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/"/>
@@ -1287,7 +1319,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/en/benchmarks/ai-smart-break-in-before-after/</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/"/>
@@ -1297,7 +1329,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/ja/benchmarks/ai-smart-break-in-before-after/</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/"/>

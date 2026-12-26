@@ -38,6 +38,13 @@ on:
       - 'benchmarks/index.html'
       - 'en/benchmarks/index.html'
       - 'ja/benchmarks/index.html'
+      # 線上體驗與意向調查頁(工單 #34-1 補充:'*.html' 只比對根目錄)
+      - 'demo/**'
+      - 'en/demo/**'
+      - 'ja/demo/**'
+      - 'presale/**'
+      - 'en/presale/**'
+      - 'ja/presale/**'
       - 'sitemap.xml'
       - '*.html'
       - '*.css'
@@ -53,102 +60,120 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Notify Bing IndexNow
+      # 取出 repo(含歷史,才能比對這次推送改了哪些頁)
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 提交清單不再手寫(工單 #34-1):
+      #   - 網址一律來自 sitemap.xml 的 <loc>。
+      #   - 一般推送只送「這次推送有差異」的頁;sitemap.xml 本身有變動、手動觸發、
+      #     或無法比對時,送 sitemap.xml 的全部網址。
+      - name: Build URL list
+        env:
+          HOST: motorlab-tw.github.io
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          KEY="${{ secrets.INDEXNOW_KEY }}"
-          HOST="motorlab-tw.github.io"
-          KEY_LOCATION="https://${HOST}/${KEY}.txt"
-          
-          echo "→ Sending IndexNow notification to Bing..."
-          echo "→ Host: ${HOST}"
-          echo "→ Key (first 8 chars): ${KEY:0:8}..."
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          host = os.environ["HOST"]
+          key = os.environ["INDEXNOW_KEY"]
+          base = "https://" + host + "/"
+          sm = open("sitemap.xml", encoding="utf-8").read()
+          all_urls = list(dict.fromkeys(
+              u for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", sm) if u.startswith(base)))
+
+          def url_to_file(u):
+              path = u[len(base):]
+              return (path + "index.html") if (path == "" or path.endswith("/")) else path
+
+          changed = None
+          before = os.environ.get("BEFORE", "")
+          if os.environ.get("EVENT_NAME") == "push" and before and set(before) != {"0"}:
+              r = subprocess.run(["git", "diff", "--name-only", before, "HEAD"],
+                                 capture_output=True, text=True)
+              if r.returncode == 0:
+                  changed = set(r.stdout.split("\n"))
+
+          if changed is None:
+              urls, mode = all_urls, "all (manual run or no base commit to compare)"
+          elif "sitemap.xml" in changed:
+              urls, mode = all_urls, "all (sitemap.xml changed)"
+          else:
+              urls = [u for u in all_urls if url_to_file(u) in changed]
+              mode = "changed pages only"
+
+          json.dump({"host": host, "key": key, "keyLocation": base + key + ".txt",
+                     "urlList": urls}, open("payload.json", "w"))
+          # 等部署用:這次要送的頁對應的檔(最多 10 個)
+          with open("wait_files.txt", "w") as f:
+              f.write("\n".join(url_to_file(u) for u in urls[:10]))
+          print("sitemap.xml URLs:", len(all_urls))
+          print("mode:", mode)
+          print("URLs to submit:", len(urls))
+          PY
+
+      # 等 GitHub Pages 部署完成再通知:線上內容與 repo 相同才送出。
+      # (這支流程原本比 Pages 部署早 14~45 秒結束,搜尋引擎來抓會抓到舊版。)
+      - name: Wait for GitHub Pages to serve the new content
+        env:
+          HOST: motorlab-tw.github.io
+        run: |
+          if [[ ! -s wait_files.txt ]]; then
+            echo "沒有要提交的網址,不必等待。"
+            exit 0
+          fi
+          for i in $(seq 1 40); do
+            PENDING=0
+            while IFS= read -r FILE; do
+              [[ -z "$FILE" ]] && continue
+              URL_PATH="${FILE%index.html}"
+              LOCAL=$(sha256sum "$FILE" | cut -d' ' -f1)
+              LIVE=$(curl -s -m 20 "https://${HOST}/${URL_PATH}?indexnow_wait=${GITHUB_SHA}-${i}" | sha256sum | cut -d' ' -f1)
+              if [[ "$LOCAL" != "$LIVE" ]]; then PENDING=$((PENDING+1)); fi
+            done < wait_files.txt
+            if [[ "$PENDING" -eq 0 ]]; then
+              echo "✅ 線上內容已是新版(第 ${i} 次檢查)。"
+              exit 0
+            fi
+            echo "… 第 ${i} 次檢查:還有 ${PENDING} 個檔與 repo 不同,15 秒後再查。"
+            sleep 15
+          done
+          echo "❌ 等了 10 分鐘,線上內容仍不是新版;不送出通知。"
+          exit 1
+
+      - name: Notify Bing IndexNow
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          COUNT=$(python3 -c "import json; print(len(json.load(open('payload.json'))['urlList']))")
+          echo "→ Sending IndexNow notification..."
+          echo "→ Key (first 8 chars): ${INDEXNOW_KEY:0:8}..."
+          echo "→ URLs: ${COUNT}"
           echo ""
-          
-          # POST JSON 方式提交三語 URL (Option 2 完整規範)
+
+          if [[ "${COUNT}" -lt 1 ]]; then
+            echo "這次推送沒有改到 sitemap.xml 裡的任何頁,不提交。"
+            exit 0
+          fi
+
           RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "https://api.indexnow.org/IndexNow" \
             -H "Content-Type: application/json; charset=utf-8" \
             -H "Host: api.indexnow.org" \
-            -d "{
-              \"host\": \"${HOST}\",
-              \"key\": \"${KEY}\",
-              \"keyLocation\": \"${KEY_LOCATION}\",
-              \"urlList\": [
-                \"https://${HOST}/\",
-                \"https://${HOST}/en/\",
-                \"https://${HOST}/ja/\",
-                \"https://${HOST}/guides/\",
-                \"https://${HOST}/en/guides/\",
-                \"https://${HOST}/ja/guides/\",
-                \"https://${HOST}/benchmarks/\",
-                \"https://${HOST}/en/benchmarks/\",
-                \"https://${HOST}/ja/benchmarks/\",
-                \"https://${HOST}/methodology/\",
-                \"https://${HOST}/en/methodology/\",
-                \"https://${HOST}/ja/methodology/\",
-                \"https://${HOST}/guides/motor-break-in-guide/\",
-                \"https://${HOST}/guides/motor-break-in-mistakes/\",
-                \"https://${HOST}/guides/tamiya-motor-specs/\",
-                \"https://${HOST}/guides/motor-wash-vs-break-in/\",
-                \"https://${HOST}/guides/racing-motor-break-in/\",
-                \"https://${HOST}/guides/racing-prep-techniques/\",
-                \"https://${HOST}/guides/motor-analysis-methodology/\",
-                \"https://${HOST}/guides/motor-degradation-signs/\",
-                \"https://${HOST}/guides/track-analysis-motor-selection/\",
-                \"https://${HOST}/guides/crash-risk-trigger-model/\",
-                \"https://${HOST}/benchmarks/tamiya-mini-4wd-motor-specs-list/\",
-                \"https://${HOST}/guides/motor-selection-before-break-in/\",
-                \"https://${HOST}/en/guides/motor-selection-before-break-in/\",
-                \"https://${HOST}/ja/guides/motor-selection-before-break-in/\",
-                \"https://${HOST}/guides/motor-break-in-resistance-curve/\",
-                \"https://${HOST}/en/guides/motor-break-in-resistance-curve/\",
-                \"https://${HOST}/ja/guides/motor-break-in-resistance-curve/\",
-                \"https://${HOST}/guides/motor-break-in-speed-vs-voltage/\",
-                \"https://${HOST}/en/guides/motor-break-in-speed-vs-voltage/\",
-                \"https://${HOST}/ja/guides/motor-break-in-speed-vs-voltage/\",
-                \"https://${HOST}/en/guides/motor-break-in-guide/\",
-                \"https://${HOST}/en/guides/motor-break-in-mistakes/\",
-                \"https://${HOST}/en/guides/tamiya-motor-specs/\",
-                \"https://${HOST}/en/guides/motor-wash-vs-break-in/\",
-                \"https://${HOST}/en/guides/racing-motor-break-in/\",
-                \"https://${HOST}/en/guides/racing-prep-techniques/\",
-                \"https://${HOST}/en/guides/motor-analysis-methodology/\",
-                \"https://${HOST}/en/guides/motor-degradation-signs/\",
-                \"https://${HOST}/en/guides/track-analysis-motor-selection/\",
-                \"https://${HOST}/en/guides/crash-risk-trigger-model/\",
-                \"https://${HOST}/en/benchmarks/tamiya-mini-4wd-motor-specs-list/\",
-                \"https://${HOST}/ja/guides/motor-break-in-guide/\",
-                \"https://${HOST}/ja/guides/motor-break-in-mistakes/\",
-                \"https://${HOST}/ja/guides/tamiya-motor-specs/\",
-                \"https://${HOST}/ja/guides/motor-wash-vs-break-in/\",
-                \"https://${HOST}/ja/guides/racing-motor-break-in/\",
-                \"https://${HOST}/ja/guides/racing-prep-techniques/\",
-                \"https://${HOST}/ja/guides/motor-analysis-methodology/\",
-                \"https://${HOST}/ja/guides/motor-degradation-signs/\",
-                \"https://${HOST}/ja/guides/track-analysis-motor-selection/\",
-                \"https://${HOST}/ja/guides/crash-risk-trigger-model/\",
-                \"https://${HOST}/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/\",
-                \"https://${HOST}/system/product-design/\",
-                \"https://${HOST}/en/system/product-design/\",
-                \"https://${HOST}/ja/system/product-design/\",
-                \"https://${HOST}/lab/\",
-                \"https://${HOST}/en/lab/\",
-                \"https://${HOST}/ja/lab/\",
-                \"https://${HOST}/docs/user-manual/\",
-                \"https://${HOST}/en/docs/user-manual/\",
-                \"https://${HOST}/ja/docs/user-manual/\"
-              ]
-            }")
-          
+            --data-binary @payload.json)
+
           HTTP_CODE=$(echo "$RESPONSE" | tail -n 1)
           BODY=$(echo "$RESPONSE" | sed '$d')
-          
+
           echo "← HTTP Status: ${HTTP_CODE}"
           echo "← Response Body: ${BODY:-<empty>}"
-          
+
           if [[ "$HTTP_CODE" == "200" || "$HTTP_CODE" == "202" ]]; then
             echo ""
-            echo "✅ IndexNow notification sent successfully!"
-            echo "✅ Bing will re-crawl all 3 language versions within minutes."
+            echo "✅ IndexNow notification sent successfully (${COUNT} URLs)."
             exit 0
           else
             echo ""

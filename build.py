@@ -808,29 +808,29 @@ GUIDES = [
         "slug": "ai-smart-break-in-before-after",
         "key": "g20",
         "published": "2026-08-05",
-        "updated": "2026-09-04",
+        "updated": "2026-12-26",
         "type": "benchmarks",
         "i18n": {
             "zh": {
                 "title": "AI 智慧磨合前後實測:轉速+2.7%、扭力持平不傷磁鐵 | MotorLab",
-                "description": "AI 智慧磨合到底有沒有效?一顆全新 Mach-Dash PRO,磨前量一次 → AI 自動磨到停 → 等到溫度回到磨前再量(同溫對照)。結果:同電壓轉速 +2.7%、帶動更省力、扭力持平(不傷磁鐵)。全新品內耗微升是正常,判讀看轉速上升與磨合曲線下降。",
-                "keywords": "AI 智慧磨合, 馬達磨合 前後, 磨合有效嗎, 磨合實測, 磨馬達 效果, 同溫對照, Mach-Dash PRO, 迷你四驅車 馬達磨合, MotorLab",
+                "description": "AI 智慧磨合到底有沒有效?一顆全新 Mach-Dash PRO,磨前量一次 → AI 自動磨到停 → 降溫後再量一次。結果:同電壓轉速 +2.7%、帶動更省力、扭力持平(不傷磁鐵)。全新品內耗微升是正常,判讀看轉速上升。",
+                "keywords": "AI 智慧磨合, 馬達磨合 前後, 磨合有效嗎, 磨合實測, 磨馬達 效果, Mach-Dash PRO, 迷你四驅車 馬達磨合, MotorLab",
                 "breadcrumb": "AI 磨合前後實測",
-                "h1_for_ld": "AI 智慧磨合前後,數據變了什麼?一顆全新馬達的同溫對照實測",
+                "h1_for_ld": "AI 智慧磨合前後,數據變了什麼?一顆全新馬達的前後對照實測",
             },
             "en": {
                 "title": "AI Smart Break-in Before & After: +2.7% RPM, Torque Held | MotorLab",
-                "description": "Does AI smart break-in work? A brand-new Mach-Dash PRO, measured before and after at the same temperature: +2.7% RPM, less drive voltage, torque held.",
-                "keywords": "AI smart break-in, motor break-in before after, does break-in work, break-in test, Mini 4WD motor break-in, same-temperature comparison, Mach-Dash PRO, MotorLab",
+                "description": "Does AI smart break-in work? A brand-new Mach-Dash PRO, measured before and after one automatic break-in run: +2.7% RPM, less drive voltage, torque held.",
+                "keywords": "AI smart break-in, motor break-in before after, does break-in work, break-in test, Mini 4WD motor break-in, Mach-Dash PRO, MotorLab",
                 "breadcrumb": "Break-in Before/After",
-                "h1_for_ld": "AI Smart Break-in, Before & After: A Same-Temperature Test on One Brand-New Motor",
+                "h1_for_ld": "AI Smart Break-in, Before & After: A Back-to-Back Test on One Brand-New Motor",
             },
             "ja": {
                 "title": "AI スマート慣らし前後の実測:回転+2.7%、トルク維持で磁石無害 | MotorLab",
-                "description": "AI スマート慣らしは本当に効くのか?新品 Mach-Dash PRO を慣らし前に測定 → 自動で慣らして停止 → 同じ温度に戻してから再測定(同温対照)。結果:同電圧で回転 +2.7%、駆動がより省力、トルク維持(磁石無害)。新品の内耗微増は正常で、判読は回転上昇と慣らし曲線の低下を見る。",
-                "keywords": "AI スマート慣らし, モーター慣らし 前後, 慣らし 効果, 慣らし 実測, ミニ四駆 モーター慣らし, 同温対照, マッハダッシュ PRO, MotorLab",
+                "description": "AI スマート慣らしは本当に効くのか?新品 Mach-Dash PRO を慣らし前に測定 → 自動で慣らして停止 → 冷ましてから再測定。結果:同電圧で回転 +2.7%、駆動がより省力、トルク維持(磁石無害)。新品の内耗微増は正常で、判読は回転上昇を見る。",
+                "keywords": "AI スマート慣らし, モーター慣らし 前後, 慣らし 効果, 慣らし 実測, ミニ四駆 モーター慣らし, マッハダッシュ PRO, MotorLab",
                 "breadcrumb": "慣らし前後の実測",
-                "h1_for_ld": "AI スマート慣らしの前後で何が変わった?新品モーター 1 個の同温対照実測",
+                "h1_for_ld": "AI スマート慣らしの前後で何が変わった?新品モーター 1 個の前後比較実測",
             },
         },
     },
@@ -1536,8 +1536,9 @@ def build_lang(src_html, lang, i18n):
         del a["data-presalelink"]
 
     # --- 7h. hero 的 data-demolink:線上體驗 /demo/(工單 #26/#27)---
-    # /demo/ 的 index.html(外框頁)與 app.html(互動頁)是韌體側建置腳本產出的(三語同檔,以 ?lang= 切換),本腳本不產生也不改寫它。
-    demo_href = "/demo/" if lang == "zh" else f"/demo/?lang={lang}"
+    # /demo/index.html、/en/demo/index.html、/ja/demo/index.html(外框頁)與 /demo/app.html(互動頁)是韌體側建置腳本產出的,本腳本不產生也不改寫它。
+    # 工單 #32:三語外框頁各一個靜態檔(/demo/、/en/demo/、/ja/demo/),可被收錄;入口不再連 ?lang= 網址。
+    demo_href = f"{lab_prefix}/demo/"
     for a in soup.select("a[data-demolink]"):
         a["href"] = demo_href
         del a["data-demolink"]
@@ -3850,6 +3851,83 @@ def build_manual_page(man_cfg, lang, src_html, i18n):
 
 
 # ============================================================
+# 舊網址轉址頁(工單 #34-3)
+#   GitHub Pages 無法設 301,舊路徑放「立即 meta refresh + canonical」的轉址頁。
+#   不加 noindex / hreflang / JavaScript,不進 sitemap.xml。新網址的頁面完全不動。
+# ============================================================
+REDIRECTS = [
+    {
+        "from": "benchmarks/tamiya-motor-full-lineup",
+        "to": "benchmarks/tamiya-mini-4wd-motor-specs-list",
+        "i18n": {
+            "zh": {"title": "頁面已搬移 ｜ MotorLab", "body": "這個頁面已搬移。",
+                   "link": "田宮 Mini 4WD® 全 15 款馬達規格對照表(含 PRO 系列)"},
+            "en": {"title": "Page moved | MotorLab", "body": "This page has moved. ",
+                   "link": "Tamiya Mini 4WD Motor Chart — All 15 Motors"},
+            "ja": {"title": "ページを移動しました ｜ MotorLab", "body": "このページは移動しました。",
+                   "link": "タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)"},
+        },
+    },
+]
+
+
+def build_redirect_pages():
+    print()
+    print("=== 舊網址轉址頁 ===")
+    for r in REDIRECTS:
+        for lang, t in r["i18n"].items():
+            lang_prefix = "" if lang == "zh" else f"{lang}/"
+            target = f"{SITE}/{lang_prefix}{r['to']}/"
+            out_dir = f"{lang_prefix}{r['from']}"
+            os.makedirs(out_dir, exist_ok=True)
+            page = (
+                "<!DOCTYPE html>\n"
+                f'<html lang="{LANGS[lang]["html_lang"]}">\n'
+                "<head>\n"
+                '<meta charset="UTF-8">\n'
+                '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+                f"<title>{t['title']}</title>\n"
+                f'<link rel="canonical" href="{target}">\n'
+                f'<meta http-equiv="refresh" content="0; url={target}">\n'
+                "</head>\n"
+                "<body>\n"
+                f'<p>{t["body"]}<a href="{target}">{t["link"]}</a></p>\n'
+                "</body>\n"
+                "</html>\n"
+            )
+            out_path = f"{out_dir}/index.html"
+            with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(page)
+            print(f"  ✅ {out_path:<45} → {target}")
+
+
+# ============================================================
+# sitemap.xml:分類索引頁的 lastmod(工單 #34-2)
+#   sitemap.xml 仍是手寫檔(含圖片／影片項目);這裡只維護 9 個分類索引頁的 lastmod
+#   = 該索引所列文章中最新一篇的發表日(published)。其他項目的 lastmod 不動。
+# ============================================================
+def sync_sitemap_hub_lastmod(path="sitemap.xml"):
+    with open(path, "r", encoding="utf-8", newline="") as f:
+        sm = f.read()
+    pub = {g["key"]: g["published"] for g in GUIDES}
+    print()
+    print("=== sitemap.xml:分類索引頁 lastmod ===")
+    for h in HUBS:
+        newest = max(pub[k] for k in h["include"])
+        for lang in LANGS:
+            lang_prefix = "" if lang == "zh" else f"{lang}/"
+            loc = f"{SITE}/{lang_prefix}{h['slug']}/"
+            pat = re.compile(r"(<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]+")
+            sm, n = pat.subn(lambda m: m.group(1) + newest, sm)
+            if n != 1:
+                print(f"  ⚠ sitemap.xml 找不到(或重複){loc}")
+            else:
+                print(f"  ✅ {loc:<55} {newest}")
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(sm)
+
+
+# ============================================================
 # 主程式
 # ============================================================
 def main():
@@ -4027,6 +4105,9 @@ def main():
             f.write(html_out)
         size = len(html_out.encode("utf-8"))
         print(f"  ✅ {out_path:<45} {size:>9,} bytes  ({lang})")
+
+    build_redirect_pages()
+    sync_sitemap_hub_lastmod()
 
     print()
     print("完成!3 個語言版本 + 教學分頁 + 3 個 hub 索引頁 + 商品外觀頁 + /lab/ + /verify/ + 使用者手冊已產生。")

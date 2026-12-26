@@ -89,16 +89,29 @@
     border-color: #88c0d0;
     color: #1a1d23;
   }
+  section + section { border-top: 1px solid #4c566a; padding-top: 28px; }
+  section p { margin-bottom: 28px; }
+  section:last-child p { margin-bottom: 0; }
+  section .btn { margin: 4px; }
 </style>
 </head>
 <body>
   <div class="box">
     <div class="code">ERROR · 404</div>
     <h1>404</h1>
-    <h2>找不到這個頁面</h2>
     <div class="status">● status: page_not_found · route does not exist</div>
-    <p>你輸入的網址可能拼錯了，或這個頁面已被移除。<br>請回到首頁繼續瀏覽 MotorLab 的內容。</p>
-    <a href="/" class="btn">← 回到首頁</a>
+    <section lang="zh-TW">
+      <h2>找不到這個頁面</h2>
+      <p><a href="/" class="btn">回首頁</a> <a href="/guides/" class="btn">教學文章</a></p>
+    </section>
+    <section lang="en">
+      <h2>Page not found</h2>
+      <p><a href="/en/" class="btn">Home</a> <a href="/en/guides/" class="btn">Guides</a></p>
+    </section>
+    <section lang="ja">
+      <h2>ページが見つかりません</h2>
+      <p><a href="/ja/" class="btn">ホーム</a> <a href="/ja/guides/" class="btn">ガイド一覧</a></p>
+    </section>
   </div>
 </body>
 </html>

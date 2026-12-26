@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; frame-src 'self'; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="index, follow">
+<meta name="description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
+<meta name="keywords" content="モーター慣らし機 デモ, MotorLab オンラインデモ, ミニ四駆 モーター慣らし機 操作画面, モーター慣らし機 体験, モーターテスター シミュレーター">
+<link rel="canonical" href="https://motorlab-tw.github.io/ja/demo/">
+<link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/">
+<link rel="alternate" hreflang="en" href="https://motorlab-tw.github.io/en/demo/">
+<link rel="alternate" hreflang="ja" href="https://motorlab-tw.github.io/ja/demo/">
+<link rel="alternate" hreflang="x-default" href="https://motorlab-tw.github.io/en/demo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MotorLab.tw">
+<meta property="og:url" content="https://motorlab-tw.github.io/ja/demo/">
+<meta property="og:title" content="MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab">
+<meta property="og:description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
+<meta property="og:image" content="https://motorlab-tw.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab">
+<meta name="twitter:description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
+<meta name="twitter:image" content="https://motorlab-tw.github.io/og-image.png">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google" content="notranslate">
+<title translate="no">MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab</title>
+<style>
+:root {
+  --bg: #1a1d23;
+  --s1: #2e3440;
+  --s2: #3b4252;
+  --line2: #4c566a;
+  --tx: #eceff4;
+  --tx2: #d8dee9;
+  --ac: #88c0d0;
+  --pri: #5e81ac;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Roboto Mono", "Noto Sans Mono", monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--bg); color: var(--tx);
+  font-family: "Segoe UI", -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 14px; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+}
+#dx-head {
+  flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+  padding: 10px 14px; border-bottom: 1px solid var(--line2);
+}
+#dx-intro { flex: 1 1 260px; min-width: 0; }
+#dx-title {
+  font-family: var(--mono); font-size: 16px; font-weight: 600; letter-spacing: .16em; line-height: 1.4;
+  padding-left: 9px; border-left: 2px solid var(--ac);
+}
+#dx-desc { margin-top: 4px; font-size: 13px; line-height: 1.5; color: var(--tx2); }
+#dx-actions { flex: none; display: flex; gap: 8px; }
+#dx-actions > *, #dx-home {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 16px;
+  font-family: inherit; font-size: 14px; font-weight: 600; letter-spacing: .04em; line-height: 1.2;
+  white-space: nowrap; text-decoration: none; cursor: pointer;
+  background: var(--s2); color: var(--tx2);
+  border: 1px solid var(--line2); border-radius: 2px;
+  -webkit-tap-highlight-color: transparent;
+}
+#dx-actions > *:hover, #dx-home:hover { border-color: var(--ac); }
+#dx-home { flex: none; }
+#dx-open { background: var(--pri); color: var(--tx); border-color: var(--ac); }
+@media (max-width: 760px) {
+  #dx-intro { flex: 1 1 0; }
+  #dx-home { order: 2; align-self: flex-start; padding: 0 12px; }
+  #dx-actions { order: 3; flex: 1 1 100%; }
+  #dx-actions > * { flex: 1 1 0; padding: 0 8px; }
+}
+#dx-stage {
+  flex: 1 1 0; min-height: 0; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+}
+#dx-fit { position: relative; flex: none; }
+#dx-device {
+  position: absolute; left: 0; top: 0; transform-origin: 0 0;
+  background: var(--s1);
+  box-shadow: inset 0 0 0 3px var(--line2), 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+#dx-cam { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+#dx-frame { position: absolute; display: block; border: 0; background: var(--bg); }
+</style>
+</head>
+<body>
+<header id="dx-head">
+  <div id="dx-intro">
+    <h1 id="dx-title">オンラインデモ</h1>
+    <p id="dx-desc">iPad の画面上で直接操作できます。データは見本で、実測値ではありません。</p>
+  </div>
+  <div id="dx-actions">
+    <button type="button" id="dx-rotate">縦向きに切替</button>
+    <a id="dx-open" href="../../demo/app.html?lang=ja">全画面で開く</a>
+  </div>
+  <a id="dx-home" href="../../ja/">公式サイトへ戻る</a>
+</header>
+<main id="dx-stage">
+  <div id="dx-fit">
+    <div id="dx-device">
+      <div id="dx-cam"></div>
+      <iframe id="dx-frame" title="MotorLab 操作画面（デモ）"></iframe>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  'use strict';
+  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"title":"線上體驗","desc":"在 iPad 畫面裡直接點選操作。資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）","pageTitle":"MotorLab 線上體驗:在瀏覽器試用馬達磨合機操作介面 | MotorLab"},"en":{"title":"Live Demo","desc":"Operate the interface directly on the iPad screen. Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)","pageTitle":"MotorLab Live Demo: Try the Motor Break-in Machine Interface in Your Browser"},"ja":{"title":"オンラインデモ","desc":"iPad の画面上で直接操作できます。データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）","pageTitle":"MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab"}},"nav":{"self":"ja","app":"../../demo/app.html","home":{"zh-TW":"../../","en":"../../en/","ja":"../../ja/"}}};
+  var byId = function (id) { return document.getElementById(id); };
+  var stage = byId('dx-stage'), fitBox = byId('dx-fit'), device = byId('dx-device'), cam = byId('dx-cam');
+  var frame = byId('dx-frame'), rotate = byId('dx-rotate'), openLink = byId('dx-open'), homeLink = byId('dx-home');
+  var asked = /[?&]lang=(zh-TW|en|ja)\b/.exec(String(location.search || ''));
+  var lang = asked ? asked[1] : C.nav.self;
+  var land = false, manual = false, fitted = '';
+  var sizeNow = function () { return window.innerWidth + 'x' + window.innerHeight + '/' + stage.clientWidth + 'x' + stage.clientHeight; };
+  var px = function (n) { return n + 'px'; };
+  function fit() {
+    if (!manual) land = window.innerWidth > window.innerHeight;
+    var w = land ? C.screen.h : C.screen.w, h = land ? C.screen.w : C.screen.h, b = C.bezel;
+    var ow = w + 2 * b, oh = h + 2 * b;
+    var sw = stage.clientWidth, sh = stage.clientHeight;
+    var pad = Math.max(8, Math.min(24, Math.round(Math.min(sw, sh) * 0.03)));
+    var s = Math.min((sw - 2 * pad) / ow, (sh - 2 * pad) / oh, C.maxScale);
+    if (!(s > 0.02)) s = 0.02;
+    device.style.width = px(ow); device.style.height = px(oh);
+    device.style.borderRadius = px(C.screenRadius + b);
+    device.style.transform = 'scale(' + s + ')';
+    fitBox.style.width = px(ow * s); fitBox.style.height = px(oh * s);
+    frame.style.left = px(b); frame.style.top = px(b);
+    frame.style.width = px(w); frame.style.height = px(h);
+    frame.style.borderRadius = px(C.screenRadius);
+    cam.style.left = px((land ? ow / 2 : ow - b / 2) - 5);
+    cam.style.top = px((land ? b / 2 : oh / 2) - 5);
+    rotate.textContent = land ? C.text[lang].toPortrait : C.text[lang].toLandscape;
+    fitted = sizeNow();
+  }
+  function setLang(l) {
+    if (!Object.prototype.hasOwnProperty.call(C.text, l)) return;
+    lang = l;
+    var T = C.text[l];
+    document.documentElement.lang = l;
+    document.title = T.pageTitle;
+    byId('dx-title').textContent = T.title;
+    byId('dx-desc').textContent = T.desc;
+    openLink.textContent = T.open;
+    openLink.setAttribute('href', C.nav.app + '?lang=' + l);
+    homeLink.textContent = T.home;
+    homeLink.setAttribute('href', C.nav.home[l]);
+    frame.title = T.frameTitle;
+    fit();
+  }
+  rotate.addEventListener('click', function () { manual = true; land = !land; fit(); });
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', fit);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(fit).observe(stage);
+  setInterval(function () { if (sizeNow() !== fitted) fit(); }, 400);
+  window.addEventListener('message', function (e) {
+    var d = e.data;
+    if (e.source !== frame.contentWindow || !d || d.mldemo !== 'lang') return;
+    if (d.lang !== lang) {
+      setLang(String(d.lang));
+      try { history.replaceState(null, '', location.pathname + '?lang=' + lang); } catch (err) {}
+    }
+  });
+  setLang(lang);
+  frame.src = C.nav.app + '?lang=' + lang;
+})();
+</script>
+</body>
+</html>
