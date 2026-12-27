@@ -45,6 +45,14 @@ on:
       - 'presale/**'
       - 'en/presale/**'
       - 'ja/presale/**'
+      # 關於頁與正版查驗頁(新增頂層資料夾時,這裡要一起加)
+      # 正版查驗頁是 noindex、不在 sitemap.xml 裡,所以只改它時流程會跑但不提交網址
+      - 'about/**'
+      - 'en/about/**'
+      - 'ja/about/**'
+      - 'verify/**'
+      - 'en/verify/**'
+      - 'ja/verify/**'
       - 'sitemap.xml'
       - '*.html'
       - '*.css'
