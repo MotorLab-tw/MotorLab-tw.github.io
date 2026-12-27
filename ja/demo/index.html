@@ -2,7 +2,7 @@
 <html lang="ja" translate="no">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; frame-src 'self'; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://gc.zgo.at; style-src 'unsafe-inline'; img-src data: https://motorlab-tw.goatcounter.com; frame-src 'self'; connect-src https://motorlab-tw.goatcounter.com; font-src 'none'; media-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="robots" content="index, follow">
 <meta name="description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
 <meta name="keywords" content="モーター慣らし機 操作体験, モーター慣らし機 デモ, MotorLab オンライン操作体験, MotorLab オンラインデモ, ミニ四駆 モーター慣らし機 操作画面, モーター慣らし機 体験, モーターテスター シミュレーター">
@@ -26,6 +26,8 @@
 <meta name="twitter:title" content="MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab">
 <meta name="twitter:description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
 <meta name="twitter:image" content="https://motorlab-tw.github.io/og-image.png">
+<meta name="theme-color" content="#1a1d23">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab","description":"インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。","url":"https://motorlab-tw.github.io/ja/demo/","inLanguage":"ja","isPartOf":{"@id":"https://motorlab-tw.github.io/#website"},"publisher":{"@id":"https://motorlab-tw.github.io/#organization"}}</script>
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
@@ -89,6 +91,13 @@ body {
   background: var(--s1);
   box-shadow: inset 0 0 0 3px var(--line2), 0 8px 32px rgba(0, 0, 0, 0.5);
 }
+#dx-foot { flex: none; padding: 5px 14px 6px; border-top: 1px solid var(--line2); }
+#dx-legal { max-width: 920px; font-size: 11px; line-height: 1.5; color: var(--tx2); opacity: .75; }
+#visit-count { margin-top: 3px; font-family: var(--mono); font-size: 11px; line-height: 1.4; letter-spacing: .02em; color: var(--tx2); opacity: .75; }
+@media (max-width: 599px), (max-height: 599px) {
+  html, body { height: auto; }
+  body { display: block; overflow: visible; }
+}
 #dx-cam { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
 #dx-frame { position: absolute; display: block; border: 0; background: var(--bg); }
 </style>
@@ -113,20 +122,28 @@ body {
     </div>
   </div>
 </main>
+<footer id="dx-foot">
+  <p id="dx-legal">「Mini 4WD」® および「ミニ四駆」® は株式会社タミヤ（TAMIYA, INC.）の登録商標です（日本商標登録番号 第 2168392 号）。MotorLab は独立系スタジオであり、株式会社タミヤとは一切の関連がなく、その許諾・協賛・推奨も受けていません。本サイトでの当該名称への言及は、製品の適用範囲を示す目的のみで行われており、すべての商標権は各権利者に帰属します。</p>
+  <div id="visit-count" hidden></div>
+</footer>
 <script>
 (function () {
   'use strict';
-  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"title":"線上操作體驗","desc":"資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）","pageTitle":"MotorLab 線上操作體驗:在瀏覽器試用馬達磨合機操作介面 | MotorLab"},"en":{"title":"Interactive Demo","desc":"Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)","pageTitle":"MotorLab Interactive Demo: Try the Motor Break-in Machine Interface in Your Browser"},"ja":{"title":"オンライン操作体験","desc":"データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）","pageTitle":"MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab"}},"nav":{"self":"ja","app":"../../demo/app.html","home":{"zh-TW":"../../","en":"../../en/","ja":"../../ja/"}}};
+  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"title":"線上操作體驗","desc":"資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）","visitPage":"本頁","visitSite":"全站","visitUnit":"次","legal":"\"Mini 4WD\"® 與 \"ミニ四駆\"® 為株式会社タミヤ(TAMIYA, INC.)的註冊商標(日本商標登錄號 第 2168392 號)。MotorLab 為獨立工作室,與株式会社タミヤ無任何關聯,亦未受其授權、贊助或背書。本網站提及之相關名稱僅用於指涉產品適用範圍,所有商標權益歸原權利人所有。","pageTitle":"MotorLab 線上操作體驗:在瀏覽器試用馬達磨合機操作介面 | MotorLab"},"en":{"title":"Interactive Demo","desc":"Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)","visitPage":"This page","visitSite":"Site","visitUnit":"views","legal":"\"Mini 4WD\"® and \"ミニ四駆\"® are registered trademarks of TAMIYA, INC. (Japan Trademark Registration No. 2168392). MotorLab is an independent studio and has no affiliation with, authorization from, sponsorship by, or endorsement from TAMIYA, INC. References to these names on this site are made solely to indicate product compatibility. All trademark rights belong to their respective owners.","pageTitle":"MotorLab Interactive Demo: Try the Motor Break-in Machine Interface in Your Browser"},"ja":{"title":"オンライン操作体験","desc":"データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）","visitPage":"本頁","visitSite":"全体","visitUnit":"回","legal":"「Mini 4WD」® および「ミニ四駆」® は株式会社タミヤ（TAMIYA, INC.）の登録商標です（日本商標登録番号 第 2168392 号）。MotorLab は独立系スタジオであり、株式会社タミヤとは一切の関連がなく、その許諾・協賛・推奨も受けていません。本サイトでの当該名称への言及は、製品の適用範囲を示す目的のみで行われており、すべての商標権は各権利者に帰属します。","pageTitle":"MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab"}},"nav":{"self":"ja","app":"../../demo/app.html","home":{"zh-TW":"../../","en":"../../en/","ja":"../../ja/"}}};
   var byId = function (id) { return document.getElementById(id); };
   var stage = byId('dx-stage'), fitBox = byId('dx-fit'), device = byId('dx-device'), cam = byId('dx-cam');
   var frame = byId('dx-frame'), rotate = byId('dx-rotate'), openLink = byId('dx-open'), homeLink = byId('dx-home');
   var asked = /[?&]lang=(zh-TW|en|ja)\b/.exec(String(location.search || ''));
   var lang = asked ? asked[1] : C.nav.self;
   var land = false, manual = false, fitted = '';
+  var GC = 'https://motorlab-tw.goatcounter.com';
+  var visitBox = byId('visit-count'), visits = [null, null];
   var sizeNow = function () { return window.innerWidth + 'x' + window.innerHeight + '/' + stage.clientWidth + 'x' + stage.clientHeight; };
   var px = function (n) { return n + 'px'; };
+  var head = byId('dx-head'), SMALL = '(max-width: 599px), (max-height: 599px)';
   function fit() {
     if (!manual) land = window.innerWidth > window.innerHeight;
+    stage.style.height = window.matchMedia && window.matchMedia(SMALL).matches ? px(Math.max(160, window.innerHeight - head.offsetHeight)) : '';
     var w = land ? C.screen.h : C.screen.w, h = land ? C.screen.w : C.screen.h, b = C.bezel;
     var ow = w + 2 * b, oh = h + 2 * b;
     var sw = stage.clientWidth, sh = stage.clientHeight;
@@ -145,6 +162,24 @@ body {
     rotate.textContent = land ? C.text[lang].toPortrait : C.text[lang].toLandscape;
     fitted = sizeNow();
   }
+  function showVisits() {
+    var T = C.text[lang], parts = [];
+    if (visits[0] !== null) parts.push(T.visitPage + ' ' + visits[0]);
+    if (visits[1] !== null) parts.push(T.visitSite + ' ' + visits[1]);
+    if (!parts.length) return;
+    visitBox.textContent = parts.join(' \u00b7 ') + ' ' + T.visitUnit;
+    visitBox.hidden = false;
+    fit();
+  }
+  function readVisits(name, slot) {
+    if (typeof fetch !== 'function') return;
+    fetch(GC + '/counter/' + encodeURIComponent(name) + '.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var n = d && d.count != null ? parseInt(String(d.count).replace(/[^0-9]/g, ''), 10) : NaN;
+      if (!(n >= 0)) return;
+      visits[slot] = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      showVisits();
+    }).catch(function () {});
+  }
   function setLang(l) {
     if (!Object.prototype.hasOwnProperty.call(C.text, l)) return;
     lang = l;
@@ -158,6 +193,8 @@ body {
     homeLink.textContent = T.home;
     homeLink.setAttribute('href', C.nav.home[l]);
     frame.title = T.frameTitle;
+    byId('dx-legal').textContent = T.legal;
+    showVisits();
     fit();
   }
   rotate.addEventListener('click', function () { manual = true; land = !land; fit(); });
@@ -175,7 +212,14 @@ body {
   });
   setLang(lang);
   frame.src = C.nav.app + '?lang=' + lang;
+  window.goatcounter = window.goatcounter || {};
+  try { if (localStorage.getItem('skipgc') === 't') window.goatcounter.no_onload = true; } catch (err) {}
+  var visitPath = location.pathname || '/';
+  try { visitPath = new URL(document.querySelector('link[rel=canonical]').getAttribute('href')).pathname; } catch (err) {}
+  readVisits(visitPath, 0);
+  readVisits('TOTAL', 1);
 })();
 </script>
+<script async data-goatcounter="https://motorlab-tw.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
