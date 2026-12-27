@@ -1103,6 +1103,21 @@
     color: var(--text-primary);
     font-weight: 600;
   }
+  /* 文章正文裡沒有另外指定樣式的連結:用站上的強調青色(工單 #39)。
+     原本沒有設定,用的是瀏覽器預設藍,深色底上對比太低。已點過的也維持青色。
+     有自己 class 的連結(卡片的「閱讀全文」等)不受影響。 */
+  .guide-article a:not([class]),
+  .guide-article a:not([class]):visited {
+    color: var(--accent-cyan);
+  }
+  .guide-article a:not([class]):hover {
+    color: var(--text-primary);
+  }
+  .guide-article a:not([class]):focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
   /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
      只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
   .guide-body ol {
