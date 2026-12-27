@@ -6,7 +6,7 @@
 <meta content="zh-TW" http-equiv="Content-Language"/>
 <title>田宮主流馬達規格與磨合策略對照表 | 紅二/黑金剛/紫頭速查 | MotorLab</title>
 <meta content="田宮 8 款主流 Mini 4WD 馬達(紅二 Hyper Dash、黑金剛 Plasma Dash、紫頭 Rev Tuned、橘頭 Torque Tuned 等)的官方規格與建議磨合策略對照表。銅刷與碳刷馬達的磨合差異,以及田宮競賽合規規則。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="田宮馬達規格, 四驅車馬達規格, 田宮馬達, 紅二 Hyper Dash, 黑金剛 Plasma Dash, 紫頭 Rev Tuned, 橘頭 Torque Tuned, 灰頭 Atomic Tuned, 綠頭 Power Dash, 白頭 Sprint Dash, 銅刷碳刷差別, 田宮馬達磨合, 田宮競賽規則, which Tamiya motor to use, best Tamiya Mini 4WD motor, speed vs torque motor, Tamiya motor for technical course, Hyper Dash 2, Plasma Dash, Power Dash, Sprint Dash, Rev-Tuned, Torque-Tuned, Atomic-Tuned, Light Dash, which is faster sprint dash or power dash, copper vs carbon brush, Tamiya break-in strategy" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/guides/tamiya-motor-specs/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/guides/tamiya-motor-specs/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-06-12",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/">← 回首頁</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/">首頁</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/#guides">教學</a><span class="sep">/</span><span class="current">田宮馬達速查表</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g3.tag">REFERENCE · 馬達速查</span>
-<h1 data-i18n="g3.title">田宮主流馬達規格與磨合策略對照表</h1><p class="guide-byline">編輯者:MotorLab Team</p><p class="guide-dates">發表 2026-05-22　·　更新 2026-06-12</p>
+<h1 data-i18n="g3.title">田宮主流馬達規格與磨合策略對照表</h1><p class="guide-byline">編輯者:MotorLab Team</p><p class="guide-dates">發表 2026-05-22　·　更新 2026-12-27</p>
 <p class="guide-lead" data-i18n="g3.lead">不同馬達的設計用途、轉速、扭力特性都不同,磨合方式自然也該有差。整理田宮 8 款主流馬達的官方規格與建議磨合策略。</p>
 <figure data-i18n="g3.figstrat"><img alt="田宮主流 8 款馬達磨合策略對照:銅刷入門款 vs 碳刷進階款,各自的負載轉速、扭力與建議磨合方式" class="chart" loading="lazy" src="/images/tamiya-motor-break-in-strategy_c.png"/></figure>
 <div class="guide-tip">
@@ -2053,32 +2113,33 @@
 <h2 data-i18n="g3.h1">入門級馬達(適合新手起手)</h2>
 <table class="guide-table">
 <thead>
-<tr><th data-i18n="g3.t.name">型號</th><th data-i18n="g3.t.spec">負載轉速 / 扭力</th><th data-i18n="g3.t.brush">電刷類型</th><th data-i18n="g3.t.policy">磨合策略</th></tr>
+<tr><th data-i18n="g3.t.name">型號</th><th data-i18n="g3.t.spec">官方轉速 / 扭力(現行款)</th><th data-i18n="g3.t.brush">電刷類型</th><th data-i18n="g3.t.policy">磨合策略</th></tr>
 </thead>
 <tbody>
-<tr><td data-i18n="g3.m1.name">黃頭 Light Dash</td><td>9,800 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p1">低壓短時(1.5V × 5 階段)</td></tr>
-<tr><td data-i18n="g3.m2.name">紫頭 Rev Tuned</td><td>14,300 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p2">標準 10 階段</td></tr>
-<tr><td data-i18n="g3.m3.name">橘頭 Torque Tuned</td><td>12,000 RPM / 14.5 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p3">標準 + 加強扭力負載</td></tr>
-<tr><td data-i18n="g3.m4.name">灰頭 Atomic Tuned</td><td>13,700 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p4">標準 10 階段</td></tr>
+<tr><td data-i18n="g3.m1.name">黃頭 Light Dash</td><td>14,600–17,800 r/min / 1.3–1.9 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p1">低壓短時(1.5V × 5 階段)</td></tr>
+<tr><td data-i18n="g3.m2.name">紫頭 Rev Tuned</td><td>13,400–15,200 r/min / 1.2–1.5 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p2">標準 10 階段</td></tr>
+<tr><td data-i18n="g3.m3.name">橘頭 Torque Tuned</td><td>12,300–14,700 r/min / 1.6–2.0 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p3">標準 + 加強扭力負載</td></tr>
+<tr><td data-i18n="g3.m4.name">灰頭 Atomic Tuned</td><td>12,700–14,900 r/min / 1.5–1.8 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p4">標準 10 階段</td></tr>
 </tbody>
 </table>
 <h2 data-i18n="g3.h2">進階級馬達(碳刷,可深度磨合)</h2>
 <table class="guide-table">
 <thead>
-<tr><th data-i18n="g3.t.name2">型號</th><th data-i18n="g3.t.spec2">負載轉速 / 扭力</th><th data-i18n="g3.t.brush2">電刷類型</th><th data-i18n="g3.t.policy2">磨合策略</th></tr>
+<tr><th data-i18n="g3.t.name2">型號</th><th data-i18n="g3.t.spec2">官方轉速 / 扭力(現行款)</th><th data-i18n="g3.t.brush2">電刷類型</th><th data-i18n="g3.t.policy2">磨合策略</th></tr>
 </thead>
 <tbody>
-<tr><td data-i18n="g3.m5.name">紅頭 Hyper Dash 2</td><td>17,300 RPM / 10 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p5">完整 10 階段(必磨)</td></tr>
-<tr><td data-i18n="g3.m6.name">綠頭 Power Dash</td><td>18,100 RPM / 16 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p6">完整 10 階段 + 扭力測試</td></tr>
-<tr><td data-i18n="g3.m7.name">白頭 Sprint Dash</td><td>19,500 RPM / 17.5 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p7">漸進升壓,需特別控溫</td></tr>
-<tr><td data-i18n="g3.m8.name">黑金剛 Plasma Dash</td><td>23,500 RPM / 13 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p8">慢工出細活,2 倍冷卻時間</td></tr>
+<tr><td data-i18n="g3.m5.name">紅頭 Hyper Dash 2</td><td>17,200–21,200 r/min / 1.4–1.9 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p5">完整 10 階段(必磨)</td></tr>
+<tr><td data-i18n="g3.m6.name">綠頭 Power Dash</td><td>19,900–23,600 r/min / 1.5–2.0 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p6">完整 10 階段 + 扭力測試</td></tr>
+<tr><td data-i18n="g3.m7.name">白頭 Sprint Dash</td><td>20,700–27,200 r/min / 1.3–1.8 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p7">漸進升壓,需特別控溫</td></tr>
+<tr><td data-i18n="g3.m8.name">黑金剛 Plasma Dash</td><td>25,000–28,000 r/min / 1.4–1.9 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p8">慢工出細活,2 倍冷卻時間</td></tr>
 </tbody>
 </table>
+<p class="guide-note" data-i18n="g3.tnote">數值為田宮官方公布的推薦負載值(適正電壓 2.4–3.0V)。Rev Tuned、Torque Tuned、Atomic Tuned、Hyper Dash 2 四列列的是現行款(Rev-Tuned 2、Torque-Tuned 2、Atomic-Tuned 2、Hyper-Dash 3)的數值。完整 15 款見<a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">田宮馬達規格對照表</a>。</p>
 <h2 data-i18n="g3.h3">磨合策略差異說明</h2>
 <p data-i18n="g3.p1"><strong>銅刷馬達</strong>(黃頭、紫頭、橘頭、灰頭):碳刷較薄、強度低,不適合高電壓磨合。建議起始電壓 0.8V,最高不超過 2.0V。</p>
 <p data-i18n="g3.p2"><strong>碳刷馬達</strong>(紅、綠、白、黑金剛):可承受較高磨合電壓,但黑金剛因轉速最高、發熱最快,冷卻時間應延長至一般馬達的兩倍。</p>
 <div class="guide-warning">
-<p data-i18n="g3.w1">注意田宮官方競賽規則:禁止拆卸馬達蓋、嚴禁加壓磁力、嚴禁改變電刷導電片長度。磨合屬於合法調整(只是讓接觸面更好),但任何拆解或物理改造都會違規。</p>
+<p data-i18n="g3.w1">注意田宮公認競技會規則:不認可分解馬達改變線圈圈數之類的改造,馬達卡爪上有拆過端蓋的痕跡也視為不正當改造。規則沒有提到磨合;你參加的比賽如果另有規定,以主辦單位的公告為準。</p>
 </div>
 </article><div class="guide-pagination"><div class="left"><a href="/guides/motor-break-in-mistakes/"><span class="label">← 上一篇</span><span>5 個常見磨合錯誤</span></a></div><div class="center"><a href="https://motorlab-tw.github.io/#guides"><span class="label">︿</span><span>回教學首頁</span></a></div><div class="right"><a href="/guides/motor-wash-vs-break-in/"><span class="label">下一篇 →</span><span>洗馬達 vs 磨合馬達</span></a></div></div></div></main><footer>
 <div class="container">
@@ -2087,6 +2148,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/verify/">正版查驗</a>
+        · <a data-i18n="footer.about" href="/about/">關於 MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

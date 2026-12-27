@@ -6,7 +6,7 @@
 <meta content="ja" http-equiv="Content-Language"/>
 <title>Mini 4WD モーター慣らし完全ガイド:原理から実践まで | MotorLab</title>
 <meta content="Mini 4WD モーター慣らしの完全ガイド — ブラシと整流子の接触面形成の物理、4 つの重要制御変数、10 段階標準フロー、完了判定基準。新品モーターに慣らしが必須な理由と、アマチュア水慣らし手法の問題点。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="モーター慣らし, ミニ四駆 モーター慣らし, モーターブレークイン, タミヤ モーター慣らし, 10 段階慣らし, ハイパーダッシュ 慣らし, プラズマダッシュ 慣らし, カーボンブラシ 慣らし, MotorLab, how to break in a Mini 4WD motor, Mini 4WD motor break in, motor break-in guide, Tamiya motor break-in, Hyper Dash break-in, motor running-in, motor bedding, 10-stage break-in, break-in RPM gain before after, carbon brush seating, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/ja/guides/motor-break-in-guide/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/ja/guides/motor-break-in-guide/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-09-04",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/ja/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/ja/">← ホームへ戻る</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/ja/">ホーム</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/ja/#guides">ガイド</a><span class="sep">/</span><span class="current">モーター慣らし完全ガイド</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g1.tag">GUIDE · 完全ガイド</span>
-<h1 data-i18n="g1.title">Mini 4WD モーター慣らし完全ガイド:原理から実践まで</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-22　·　更新 2026-09-04</p>
+<h1 data-i18n="g1.title">Mini 4WD モーター慣らし完全ガイド:原理から実践まで</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-22　·　更新 2026-12-27</p>
 <p class="guide-lead" data-i18n="g1.lead">ミニ四駆(Mini 4WD)のモーター慣らしは、新品モーターの最大ポテンシャルを引き出すために必須の手順です。本記事ではタミヤ製モーター慣らしの科学的原理、実践ステップ、そしてプロレーサーがこの工程を欠かさない理由を解説します。</p>
 <h2 data-i18n="g1.h1">なぜ新品モーターに慣らしが必須なのか?</h2>
 <p data-i18n="g1.p1">タミヤ製新品モーター(ハイパーダッシュ 2、プラズマダッシュ、スプリントダッシュ、レブチューン、トルクチューンなど)は出荷時、<strong>カーボンブラシの接触面が平面</strong>です。しかしモーター内部の整流子(コミュテーター)は円柱形のため、平面ブラシは極小の弧線でしか接触できず、実効導電面積は非常に限られています。</p>
@@ -2083,7 +2143,7 @@
 <ul>
 <li data-i18n="g1.m2"><strong>電圧モード</strong> —— 各段階を固定電圧で運転(上記の 10 段階フロー)。自分のレシピがあり、完全に制御したい人向け。</li>
 <li data-i18n="g1.m3"><strong>回転数モード(Beta)</strong> —— 機器が電圧を自動調整し、モーターを設定回転数に固定して慣らします。回転数を固定=ブラシの滑り速度を固定で、機種をまたいで同一基準・再現可能;「電圧ではなく回転数を固定する」理由は <a href="../motor-break-in-speed-vs-voltage/">なぜ慣らしは回転数を固定し電圧を固定しないのか →</a> を参照。</li>
-<li data-i18n="g1.m4"><strong>AI スマート慣らし(Pro)</strong> —— ワンタップ全自動:機器が自分で回して自分で測り、<strong>1 回でこの個体の最良状態まで慣らして自動停止</strong>。複数回に分ける必要も自分で判断する必要もありません(タミヤ全 15 機種対応)。なぜ自動で止まれるのか?<a href="../../benchmarks/when-to-stop-motor-break-in/">12 時間慣らしすぎ実験 →</a>。</li>
+<li data-i18n="g1.m4"><strong>AI スマート慣らし(Pro)</strong> —— ワンタップ全自動:機器が自分で回して自分で測り、<strong>1 回でこの個体の最良状態まで慣らして自動停止</strong>。複数回に分ける必要も自分で判断する必要もありません(現在はカーボンブラシ 7 種に対応)。なぜ自動で止まれるのか?<a href="../../benchmarks/when-to-stop-motor-break-in/">12 時間慣らしすぎ実験 →</a>。</li>
 </ul>
 <div class="guide-tip">
 <p data-i18n="g1.m5"><strong>「導電慣らしオイル」で数値を稼がないこと。</strong>入れた瞬間の回転数上昇は、カーボン粉が一時的に導通する<strong>錯覚</strong>で真の慣らしではなく、洗い流すと元に戻ります。詳しい分解は <a href="../conductive-oil-motor-break-in/">導電オイルは本当にモーターを慣らせるのか →</a>。</p>
@@ -2104,6 +2164,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/ja/verify/">正規品認証</a>
+        · <a data-i18n="footer.about" href="/ja/about/">MotorLab とは</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

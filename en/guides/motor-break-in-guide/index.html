@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>How to Break In a Tamiya Mini 4WD Motor (10 Stages) | MotorLab</title>
 <meta content="How to break in a Tamiya Mini 4WD motor: the 10-stage stock steps, 4 control variables, brush seating physics, and the RPM gain before vs after break-in." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="how to break in a Mini 4WD motor, Mini 4WD motor break in, motor break-in guide, Tamiya motor break-in, Hyper Dash break-in, motor running-in, motor bedding, 10-stage break-in, break-in RPM gain before after, carbon brush seating, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/guides/motor-break-in-guide/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/en/guides/motor-break-in-guide/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-09-04",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Guides</a><span class="sep">/</span><span class="current">Motor Break-in Guide</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g1.tag">GUIDE · Complete Guide</span>
-<h1 data-i18n="g1.title">Complete Guide to Mini 4WD Motor Break-in: From Theory to Practice</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-22　·　Updated 2026-09-04</p>
+<h1 data-i18n="g1.title">Complete Guide to Mini 4WD Motor Break-in: From Theory to Practice</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-22　·　Updated 2026-12-27</p>
 <p class="guide-lead" data-i18n="g1.lead">Motor break-in is the essential procedure that lets a new Mini 4WD motor reach its full potential. This article covers the science, the practical steps, and why pros never skip this process.</p>
 <h2 data-i18n="g1.h1">Why does every new motor need break-in?</h2>
 <p data-i18n="g1.p1">New Tamiya motors (Hyper Dash, Plasma Dash, Sprint Dash, Rev Tuned, Torque Tuned and others) ship with <strong>flat brush contact surfaces</strong>. But the commutator inside is cylindrical — a flat brush only touches a thin arc, severely limiting effective conductive area.</p>
@@ -2083,7 +2143,7 @@
 <ul>
 <li data-i18n="g1.m2"><strong>Voltage mode</strong> — fixed voltage per stage (the 10-stage flow above), for players who have their own recipe and want full control.</li>
 <li data-i18n="g1.m3"><strong>Speed mode (Beta)</strong> — the machine adjusts voltage automatically to hold the motor at a target RPM. Locking RPM locks the brush sliding speed, giving a repeatable baseline across motors; for why "lock RPM, not voltage" suits break-in and measurement, see <a href="../motor-break-in-speed-vs-voltage/">Why break in at a locked RPM, not a fixed voltage →</a>.</li>
-<li data-i18n="g1.m4"><strong>AI Smart Break-In (Pro)</strong> — one-tap fully automatic: the machine grinds and measures itself and <strong>breaks the motor in to its best state in a single session, then stops</strong> — no splitting sessions, no guesswork (supports all 15 Tamiya motors). How can it dare to stop itself? See <a href="../../benchmarks/when-to-stop-motor-break-in/">the 12-hour over-break-in experiment →</a>.</li>
+<li data-i18n="g1.m4"><strong>AI Smart Break-In (Pro)</strong> — one-tap fully automatic: the machine grinds and measures itself and <strong>breaks the motor in to its best state in a single session, then stops</strong> — no splitting sessions, no guesswork (currently supports 7 carbon-brush models). How can it dare to stop itself? See <a href="../../benchmarks/when-to-stop-motor-break-in/">the 12-hour over-break-in experiment →</a>.</li>
 </ul>
 <div class="guide-tip">
 <p data-i18n="g1.m5"><strong>Don't chase numbers with "conductive break-in oil."</strong> The instant RPM jump is an <strong>illusion</strong> from carbon powder briefly conducting — not real break-in, and it reverts once washed off. Full breakdown: <a href="../conductive-oil-motor-break-in/">Does conductive oil really break in a motor? →</a></p>
@@ -2104,6 +2164,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

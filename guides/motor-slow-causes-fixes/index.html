@@ -6,7 +6,7 @@
 <meta content="zh-TW" http-equiv="Content-Language"/>
 <title>馬達變慢、沒力了?5 個原因與對策(先別急著換) | MotorLab</title>
 <meta content="馬達突然變慢、沒力,不一定是壽命到了。本文把「馬達變慢」拆成 5 個常見原因 —— 電池、髒污、潤滑、退磁、電刷磨損,分清可逆與不可逆,教你用一套快速流程判斷該清、該養、還是該退役,別急著花錢換新。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="馬達變慢, 馬達沒力, 馬達 轉速下降, 馬達 變慢 原因, 迷你四驅車 馬達 變慢, 馬達 退磁, 四驅車 馬達, MotorLab, Mini 4WD motor slow, motor lost power, motor RPM drop, why motor got slow, motor demagnetization, Mini 4WD motor, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/guides/motor-slow-causes-fixes/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2077,6 +2137,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/verify/">正版查驗</a>
+        · <a data-i18n="footer.about" href="/about/">關於 MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

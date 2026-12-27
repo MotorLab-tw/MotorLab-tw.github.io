@@ -6,7 +6,7 @@
 <meta content="ja" http-equiv="Content-Language"/>
 <title>タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)| MotorLab</title>
 <meta content="タミヤ(TAMIYA, INC.)Mini 4WD® 全 15 種モーターの公式スペック対照表 — 標準シリーズ 9 種(片軸)と Mini 4WD PRO シリーズ 6 種(両軸)。RPM、トルク(mN·m)、電流(A)、Speed/Torque 評価と公式競技ルールを網羅。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="タミヤ モーター, タミヤ 15 種 モーター, ミニ四駆 PRO モーター, 両軸モーター, 片軸モーター, タミヤ モーター 規格, ハイパーダッシュ PRO, マッハダッシュ PRO, プラズマダッシュ, ウルトラダッシュ, パワーダッシュ, スプリントダッシュ, タミヤ 公式競技ルール, ミニ四駆 モーター 対照表, Tamiya Mini 4WD motor chart, Tamiya motor specs table, Tamiya motor specifications, list of Tamiya motors, Tamiya 15 motors, Mini 4WD PRO motors, double-shaft motor, single-shaft motor, Hyper-Dash PRO, Mach-Dash PRO, Plasma-Dash, Ultra-Dash, Power-Dash, Sprint-Dash, fastest Tamiya motor, Tamiya race compliance" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/"
   },
   "datePublished": "2026-05-25",
-  "dateModified": "2026-07-22",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/ja/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/ja/">← ホームへ戻る</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/ja/">ホーム</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/ja/#guides">ベンチマーク</a><span class="sep">/</span><span class="current">全 15 種モーター規格</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g9.tag">REFERENCE · 全モーター速査</span>
-<h1 data-i18n="g9.title">タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-25　·　更新 2026-07-22</p>
+<h1 data-i18n="g9.title">タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-25　·　更新 2026-12-27</p>
 <p class="guide-lead" data-i18n="g9.lead">タミヤ(TAMIYA, INC.)が現在展開している Mini 4WD® モーターは合計 15 種、<strong>Mini 4WD 標準シリーズ 9 種(片軸)</strong>と <strong>Mini 4WD PRO シリーズ 6 種(両軸)</strong>を網羅します。本対照表は公式公表の RPM、トルク(mN·m)、電流(A)スペックを整理し、競技ルールでの使用制限を注記。シャーシタイプとコース特性に応じたモーター選びにご活用ください。</p>
 <figure data-i18n="g9.figchart"><img alt="タミヤ Mini 4WD 全 15 機種 規格早見表:PRO 両軸 6＋標準片軸 9、負荷 RPM・トルク(mN·m)・電流(A)・速度/トルク評価" class="chart" loading="lazy" src="/images/tamiya-15-motor-spec-chart_j.png"/></figure>
 <div class="guide-tip">
@@ -2068,7 +2128,7 @@
 </tr>
 </thead>
 <tbody>
-<tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.6–1.8</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">コーナー多めや上り坂、最高速より加速重視</td></tr>
+<tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.7–2.1</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">コーナー多めや上り坂、最高速より加速重視</td></tr>
 <tr><td>Light-Dash PRO</td><td>15402</td><td>★★</td><td>★★</td><td>2.4–3.0V</td><td>14,600–17,800</td><td>1.3–1.9</td><td>1.5–2.2</td><td data-i18n="g9.pro2.note">Torque PRO と Hyper-Dash PRO の中間(上級者向け)</td></tr>
 <tr><td>Atomic-Tuned 2 PRO</td><td>15489</td><td>★</td><td>★</td><td>2.4–3.0V</td><td>12,300–14,500</td><td>1.6–1.8</td><td>1.5–1.7</td><td data-i18n="g9.pro3.note">スピードとトルクのバランス、ミックスコース向け</td></tr>
 <tr><td>Hyper-Dash PRO</td><td>15375</td><td>★★★</td><td>★</td><td>2.4–3.0V</td><td>17,200–21,200</td><td>1.4–1.9</td><td>1.6–3.0</td><td data-i18n="g9.pro4.note">バランスの高性能、上級セッティングで真価を発揮</td></tr>
@@ -2107,7 +2167,7 @@
 <h2 data-i18n="g9.h4">公式競技ルールと使用範囲</h2>
 <p data-i18n="g9.p4">タミヤ公式競技(ジャパンカップ等)のモーター使用には 2 層の制限があります:<strong>(1)シャーシ対応</strong> — PRO シャーシは PRO モーターのみ、標準シャーシは標準モーターのみ。<strong>(2)型式禁止</strong> — 一部の超高回転モーターは日本公式戦で使用不可(下記注意参照)。海外大会のルールは地域により異なるため、現地の主催者の発表をご確認ください。</p>
 <div class="guide-warning">
-<p data-i18n="g9.w1"><strong>日本公式競技で使用不可</strong>:Ultra-Dash と Plasma-Dash は電流と回転数がジャパンカップ規定上限を超えるため、タミヤにより「not for use in official Tamiya races in Japan」とされています。トップスピード計時等の非公式の場面では使用可能ですが、日本公式競技にはエントリーできません。台湾等の海外大会のルールは異なるため、現地主催者の発表をご確認ください。</p>
+<p data-i18n="g9.w1"><strong>タミヤ公認レースでは使用不可</strong>:Ultra-Dash と Plasma-Dash は、タミヤ「ミニ四駆公認競技会規則」に挙げられた使用可能モーターに含まれておらず、タミヤ公式サイトの両製品ページにも「※タミヤの公認レースには使用できません。」と記載されています。規則にも製品ページにも理由は書かれていません。規則には「その他のタミヤ製モーターは、競技種目によって使用を認める場合があります。」ともあります。他の地域の大会やショップ・有志のレースは独自のルールを定めることがあるため、主催者の案内をご確認ください。</p>
 </div>
 <div class="guide-tip">
 <p data-i18n="g9.tip">慣らしの物理原理と 4 つの重要制御変数の解説は <a href="/ja/guides/motor-break-in-guide/">モーター慣らし完全ガイド</a>、銅ブラシ vs カーボンブラシの戦略差は <a href="/ja/guides/tamiya-motor-specs/">タミヤ主要モーター特性対照</a> を参照。本対照表は「規格速査」に特化、デスクサイドのリファレンスとしてご活用ください。</p>
@@ -2119,6 +2179,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/ja/verify/">正規品認証</a>
+        · <a data-i18n="footer.about" href="/ja/about/">MotorLab とは</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

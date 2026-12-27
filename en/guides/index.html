@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>Mini 4WD® Motor Tuning Guides | MotorLab</title>
 <meta content="Systematic Mini 4WD motor break-in guides: the physics, the 10-stage procedure, common mistakes and wash-vs-break-in. For new and returning racers." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="Mini 4WD motor tuning guides, motor break-in tutorial, how to break in Mini 4WD motors, Tamiya motor guides" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/guides/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -1997,12 +2056,13 @@
   "url": "https://motorlab-tw.github.io/en/guides/",
   "isPartOf": {
     "@type": "WebSite",
+    "@id": "https://motorlab-tw.github.io/#website",
     "name": "MotorLab.tw",
     "url": "https://motorlab-tw.github.io/"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 4,
+    "numberOfItems": 5,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2027,6 +2087,12 @@
         "position": 4,
         "url": "https://motorlab-tw.github.io/en/guides/motor-slow-causes-fixes/",
         "name": "Mini 4WD Motor Got Slow? 5 Causes and Fixes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://motorlab-tw.github.io/en/guides/plasma-dash-ultra-dash-official-race-rules/",
+        "name": "Why Is the Plasma-Dash Banned from Official Tamiya Races? What the Rules Actually Say"
       }
     ]
   }
@@ -2054,13 +2120,14 @@
     }
   ]
 }</script></head>
-<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Knowledge Base</a><span class="sep">/</span><span class="current">Guides</span></nav><div class="hub-header"><h1>Guides</h1><p class="hub-lead">How-to articles covering the physics, practical steps, common mistakes, and maintenance concepts behind Mini 4WD motor tuning. For new and returning racers.</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g1.tag">GUIDE · Complete Guide</span><h3 data-i18n="g1.title">Complete Guide to Mini 4WD Motor Break-in: From Theory to Practice</h3><p class="guide-lead" data-i18n="g1.lead">Motor break-in is the essential procedure that lets a new Mini 4WD motor reach its full potential. This article covers the science, the practical steps, and why pros never skip this process.</p><a class="guide-card-link" href="/en/guides/motor-break-in-guide/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g2.tag">GUIDE · Avoid Mistakes</span><h3 data-i18n="g2.title">Why Amateur Break-ins Fail: 5 Common Mistakes</h3><p class="guide-lead" data-i18n="g2.lead">Many returning hobbyists hear "break in your motor" and grab dry batteries — only to burn the motor or end up no faster. Here are the 5 most common mistakes and how to fix them.</p><a class="guide-card-link" href="/en/guides/motor-break-in-mistakes/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g4.tag">GUIDE · Clear Up Confusion</span><h3 data-i18n="g4.title">Motor Wash vs Motor Break-in: What's the Difference?</h3><p class="guide-lead" data-i18n="g4.lead">"Motor wash" and "motor break-in" are entirely different procedures, often confused. This article clarifies when, how, and why for each.</p><a class="guide-card-link" href="/en/guides/motor-wash-vs-break-in/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g16.tag">GUIDE · Troubleshooting</span><h3 data-i18n="g16.title">Motor Got Slow? First Tell Temporary from Worn Out</h3><p class="guide-lead" data-i18n="g16.lead">A motor that suddenly got slow — duller acceleration, a changed sound — is not always worn out. Causes split into two kinds: <strong>reversible</strong> (a clean or a fresh battery brings it back) and <strong>irreversible</strong> (contact-face or magnetic damage that cannot be undone). Before you spend on a new one, rule out these 5 causes in order.</p><a class="guide-card-link" href="/en/guides/motor-slow-causes-fixes/">Read full article →</a></article></div></div></main><footer>
+<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Knowledge Base</a><span class="sep">/</span><span class="current">Guides</span></nav><div class="hub-header"><h1>Guides</h1><p class="hub-lead">How-to articles covering the physics, practical steps, common mistakes, and maintenance concepts behind Mini 4WD motor tuning. For new and returning racers.</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g1.tag">GUIDE · Complete Guide</span><h3 data-i18n="g1.title">Complete Guide to Mini 4WD Motor Break-in: From Theory to Practice</h3><p class="guide-lead" data-i18n="g1.lead">Motor break-in is the essential procedure that lets a new Mini 4WD motor reach its full potential. This article covers the science, the practical steps, and why pros never skip this process.</p><a class="guide-card-link" href="/en/guides/motor-break-in-guide/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g2.tag">GUIDE · Avoid Mistakes</span><h3 data-i18n="g2.title">Why Amateur Break-ins Fail: 5 Common Mistakes</h3><p class="guide-lead" data-i18n="g2.lead">Many returning hobbyists hear "break in your motor" and grab dry batteries — only to burn the motor or end up no faster. Here are the 5 most common mistakes and how to fix them.</p><a class="guide-card-link" href="/en/guides/motor-break-in-mistakes/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g4.tag">GUIDE · Clear Up Confusion</span><h3 data-i18n="g4.title">Motor Wash vs Motor Break-in: What's the Difference?</h3><p class="guide-lead" data-i18n="g4.lead">"Motor wash" and "motor break-in" are entirely different procedures, often confused. This article clarifies when, how, and why for each.</p><a class="guide-card-link" href="/en/guides/motor-wash-vs-break-in/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g16.tag">GUIDE · Troubleshooting</span><h3 data-i18n="g16.title">Motor Got Slow? First Tell Temporary from Worn Out</h3><p class="guide-lead" data-i18n="g16.lead">A motor that suddenly got slow — duller acceleration, a changed sound — is not always worn out. Causes split into two kinds: <strong>reversible</strong> (a clean or a fresh battery brings it back) and <strong>irreversible</strong> (contact-face or magnetic damage that cannot be undone). Before you spend on a new one, rule out these 5 causes in order.</p><a class="guide-card-link" href="/en/guides/motor-slow-causes-fixes/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g23.tag">GUIDE · Official Race Rules</span><h3 data-i18n="g23.title">Why Is the Plasma-Dash Banned from Official Tamiya Races? What the Rules Actually Say</h3><p class="guide-lead" data-i18n="g23.lead">Tamiya's official Mini 4WD race regulations do not ban the Plasma-Dash by name. They list the motors a car may use, and the Plasma-Dash and Ultra-Dash are not on that list. Tamiya's own product pages for both motors say they cannot be used in Tamiya-sanctioned races. Neither the rule nor the product pages give a reason.</p><a class="guide-card-link" href="/en/guides/plasma-dash-ultra-dash-official-race-rules/">Read full article →</a></article></div></div></main><footer>
 <div class="container">
 <div class="footer-trademark" data-i18n="footer.trademark">"Mini 4WD"<sup>®</sup> and "ミニ四駆"<sup>®</sup> are registered trademarks of TAMIYA, INC. (Japan Trademark Registration No. 2168392). MotorLab is an independent studio and has no affiliation with, authorization from, sponsorship by, or endorsement from TAMIYA, INC. References to these names on this site are made solely to indicate product compatibility. All trademark rights belong to their respective owners. Measurement data and methodology are produced by the author through hands-on experience and instrument testing; the multilingual versions are translated with AI assistance.</div>
 <div class="footer-inner">
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

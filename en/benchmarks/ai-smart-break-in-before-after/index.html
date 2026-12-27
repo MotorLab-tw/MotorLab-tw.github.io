@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>AI Smart Break-in Before &amp; After: +2.7% RPM, Torque Held | MotorLab</title>
 <meta content="Does AI smart break-in work? A brand-new Mach-Dash PRO, measured before and after one automatic break-in run: +2.7% RPM, less drive voltage, torque held." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="AI smart break-in, motor break-in before after, does break-in work, break-in test, Mini 4WD motor break-in, Mach-Dash PRO, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/benchmarks/ai-smart-break-in-before-after/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2077,13 +2137,14 @@
 <p data-i18n="g20.flow2"><strong>2. Break in</strong>: let "AI Smart Break-in" run to auto-stop; or break in with your own recipe — the effect is measurable either way.</p>
 <p data-i18n="g20.flow3"><strong>3. Measure after</strong>: <strong>let the motor cool down, then measure again</strong> (it's hot right after, so measuring immediately underestimates the effect), and compare with the "before" data.</p>
 <div class="guide-related" data-i18n="g20.related"><div class="guide-related-label">Further reading</div><ul><li>why to stop right at the sweet spot (over-break-in harms the motor), see <a href="../when-to-stop-motor-break-in/">the 12-hour over-break-in test</a></li><li>how long to break in and how to read the R curve, see <a href="../../guides/motor-break-in-resistance-curve/">the 560-run break-in curve</a></li><li>why conductive oil's pretty numbers are an illusion, see <a href="../../guides/conductive-oil-motor-break-in/">does conductive oil really work</a></li><li>For the exact steps, see the <a href="/en/docs/user-manual/#standardflow">user manual "Standard Break-in Flow"</a></li></ul></div>
-</article><div class="guide-pagination"><div class="left"><a href="/en/benchmarks/revive-dead-motor-electric-shock/"><span class="label">← Previous</span><span>Shock Repair</span></a></div><div class="center"><a href="https://motorlab-tw.github.io/en/#guides"><span class="label">︿</span><span>Back to guides</span></a></div><div class="right"><span class="label">Next →</span><span class="disabled">—</span></div></div></div></main><footer>
+</article><div class="guide-pagination"><div class="left"><a href="/en/benchmarks/revive-dead-motor-electric-shock/"><span class="label">← Previous</span><span>Shock Repair</span></a></div><div class="center"><a href="https://motorlab-tw.github.io/en/#guides"><span class="label">︿</span><span>Back to guides</span></a></div><div class="right"><a href="/en/benchmarks/fastest-tamiya-mini-4wd-motor/"><span class="label">Next →</span><span>Fastest Motor</span></a></div></div></div></main><footer>
 <div class="container">
 <div class="footer-trademark" data-i18n="footer.trademark">"Mini 4WD"<sup>®</sup> and "ミニ四駆"<sup>®</sup> are registered trademarks of TAMIYA, INC. (Japan Trademark Registration No. 2168392). MotorLab is an independent studio and has no affiliation with, authorization from, sponsorship by, or endorsement from TAMIYA, INC. References to these names on this site are made solely to indicate product compatibility. All trademark rights belong to their respective owners. Measurement data and methodology are produced by the author through hands-on experience and instrument testing; the multilingual versions are translated with AI assistance.</div>
 <div class="footer-inner">
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>Why Motor Break-in Decides Mini 4WD Race Outcomes | MotorLab</title>
 <meta content="From a racing angle: why amateur break-in fails at sanctioned Mini 4WD events, and the competitive value of health fingerprints and motor pair matching." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="Mini 4WD race motor break-in, competition motor preparation, Japan Cup motor selection, motor pair matching, motor health fingerprint, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/guides/racing-motor-break-in/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/en/guides/racing-motor-break-in/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-07-14",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Guides</a><span class="sep">/</span><span class="current">Why Break-in Matters in Racing</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g5.tag">GUIDE · Race Context</span>
-<h1 data-i18n="g5.title">Why Break-in Decides Mini 4WD Race Outcomes: The Competitive Edge Most Racers Miss</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-22　·　Updated 2026-07-14</p>
+<h1 data-i18n="g5.title">Why Break-in Decides Mini 4WD Race Outcomes: The Competitive Edge Most Racers Miss</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-22　·　Updated 2026-12-27</p>
 <p class="guide-lead" data-i18n="g5.lead">Mini 4WD races are won in fractions of a second. In that micro-margin world, motor break-in — a step most racers underestimate — is often the difference between a podium and an early exit. This article approaches break-in from a competitive racing angle: why amateur methods fail when the stakes are real, and how serious racers actually treat motor preparation.</p>
 <h2 data-i18n="g5.h1">Why amateur break-in doesn't survive race day</h2>
 <p data-i18n="g5.p1">"Run it in water, alternate forward and reverse with a dry battery, give it 30 minutes" — that's the standard recipe. It works fine for practice runs, but the moment you bring it to a sanctioned event, the cracks show:</p>
@@ -2079,7 +2139,7 @@
 </ul>
 <p data-i18n="g5.p6">Top racers don't pick motors on race day — they build a "health history" for the entire inventory before the season even starts.</p>
 <h2 data-i18n="g5.h4">What competitive racers actually need</h2>
-<p data-i18n="g5.p7">Top racers build a <strong>Health Fingerprint</strong> for every motor — current curves, RPM, thermal rise, and vibration spectrum measured under controlled conditions. Any time later, they can compare new measurements against the fingerprint and tell exactly what changed, rather than relying on "it doesn't feel right."</p>
+<p data-i18n="g5.p7">Top racers build a <strong>Health Fingerprint</strong> for every motor — current curves, RPM, and thermal rise measured under controlled conditions. Any time later, they can compare new measurements against the fingerprint and tell exactly what changed, rather than relying on "it doesn't feel right."</p>
 <p data-i18n="g5.p8">A more advanced practice is <strong>pair matching</strong>: from a pool of motors, identifying the two with the closest characteristics to use as primary and backup in a race. That means a quick motor swap mid-event doesn't disrupt your strategy. This is common practice at major events like JCO, but only possible if you have measurement capability.</p>
 <h2 data-i18n="g5.h5">From amateur to competitor: the value of quantified testing</h2>
 <p data-i18n="g5.p9">The upgrade path isn't "buy more expensive motors" — it's "be able to verify motor state." Without measurement, you don't even know whether your own motor is properly broken in, let alone discuss race tactics.</p>
@@ -2094,6 +2154,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

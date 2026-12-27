@@ -6,7 +6,7 @@
 <meta content="zh-TW" http-equiv="Content-Language"/>
 <title>AI 智慧磨合前後實測:轉速+2.7%、扭力持平不傷磁鐵 | MotorLab</title>
 <meta content="AI 智慧磨合到底有沒有效?一顆全新 Mach-Dash PRO,磨前量一次 → AI 自動磨到停 → 降溫後再量一次。結果:同電壓轉速 +2.7%、帶動更省力、扭力持平(不傷磁鐵)。全新品內耗微升是正常,判讀看轉速上升。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="AI 智慧磨合, 馬達磨合 前後, 磨合有效嗎, 磨合實測, 磨馬達 效果, Mach-Dash PRO, 迷你四驅車 馬達磨合, MotorLab, AI smart break-in, motor break-in before after, does break-in work, break-in test, Mini 4WD motor break-in, Mach-Dash PRO, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2077,13 +2137,14 @@
 <p data-i18n="g20.flow2"><strong>② 磨合</strong>:用「AI 智慧磨合」讓它磨到自動停;或用你慣用的配方磨——效果一樣能被量出來。</p>
 <p data-i18n="g20.flow3"><strong>③ 磨後量測</strong>:<strong>等馬達降溫後再量一次</strong>(剛磨完是熱的,直接量會低估效果),再與磨前的數據對照。</p>
 <div class="guide-related" data-i18n="g20.related"><div class="guide-related-label">延伸閱讀</div><ul><li>為什麼磨到剛好就要停(過磨會傷馬達),見 <a href="../when-to-stop-motor-break-in/">12 小時過磨實驗</a></li><li>磨合要磨多久、R 曲線怎麼看,見 <a href="../../guides/motor-break-in-resistance-curve/">560 次磨合曲線</a></li><li>導電油讓數字漂亮是假象,見 <a href="../../guides/conductive-oil-motor-break-in/">導電油磨馬達真的有效嗎</a></li><li>詳細操作見 <a href="/docs/user-manual/#standardflow">使用者手冊「標準磨合流程」</a></li></ul></div>
-</article><div class="guide-pagination"><div class="left"><a href="/benchmarks/revive-dead-motor-electric-shock/"><span class="label">← 上一篇</span><span>電擊修復</span></a></div><div class="center"><a href="https://motorlab-tw.github.io/#guides"><span class="label">︿</span><span>回教學首頁</span></a></div><div class="right"><span class="label">下一篇 →</span><span class="disabled">—</span></div></div></div></main><footer>
+</article><div class="guide-pagination"><div class="left"><a href="/benchmarks/revive-dead-motor-electric-shock/"><span class="label">← 上一篇</span><span>電擊修復</span></a></div><div class="center"><a href="https://motorlab-tw.github.io/#guides"><span class="label">︿</span><span>回教學首頁</span></a></div><div class="right"><a href="/benchmarks/fastest-tamiya-mini-4wd-motor/"><span class="label">下一篇 →</span><span>哪一顆最快</span></a></div></div></div></main><footer>
 <div class="container">
 <div class="footer-trademark" data-i18n="footer.trademark">"Mini 4WD"<sup>®</sup> 與 "ミニ四駆"<sup>®</sup> 為株式会社タミヤ(TAMIYA, INC.)的註冊商標(日本商標登錄號 第 2168392 號)。MotorLab 為獨立工作室,與株式会社タミヤ無任何關聯,亦未受其授權、贊助或背書。本網站提及之相關名稱僅用於指涉產品適用範圍,所有商標權益歸原權利人所有。</div>
 <div class="footer-inner">
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/verify/">正版查驗</a>
+        · <a data-i18n="footer.about" href="/about/">關於 MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

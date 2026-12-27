@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Language" content="zh-TW">
 <title>MotorLab — Mini 4WD® 馬達磨合測試系統 | 精密馬達診斷工作室</title>
 <meta name="description" content="MotorLab — 專為 Mini 4WD® 玩家打造的精密馬達磨合測試系統。十八大專業功能:磨合三模式、馬達特性量測、AI 健康管理、AI 扭力預測、電刷接觸落點圖、三層安全保護、線上更新。讓馬達調校可量化。">
-<meta name="author" content="MotorLab.tw">
+<meta name="author" content="MotorLab">
 <meta name="keywords" content="馬達磨合, 馬達磨合機, 四驅車馬達磨合, 迷你四驅車馬達磨合, 馬達磨合教學, モーター慣らし, モーター慣らし機, ミニ四駆 モーター慣らし, ミニ四駆のモーター慣らし, モーターブレークイン, MotorLab, Mini 4WD, 田宮迷你四驅車, 迷你四驅車, ミニ四駆, 四驅車, 馬達測試, 馬達調校, 馬達健康診斷, 洗馬達, 紅二馬達, 黑金剛, Hyper Dash, Plasma Dash, 馬達保護, 抗 EMI, 過流保護, 電流急停, Watchdog 自動復原, 安全保護機制, 電磁干擾防護, 馬達燒毀防護, motor break-in, motor test, Tamiya mini 4WD, EMI shielding, overcurrent protection, watchdog recovery, motor safety">
 
 <!-- 正規網址 (避免重複內容問題) -->
@@ -61,8 +61,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "MotorLab.tw",
-  "alternateName": ["MotorLab", "Mini 4WD Motor Lab"],
+  "@id": "https://motorlab-tw.github.io/#organization",
+  "name": "MotorLab",
+  "alternateName": ["MotorLab.tw", "Mini 4WD Motor Lab"],
   "url": "https://motorlab-tw.github.io/",
   "logo": {
     "@type": "ImageObject",
@@ -74,13 +75,18 @@
   "description": "為 Mini 4WD 玩家打造的精密馬達磨合與測試系統研發工作室",
   "email": "motorlab.tw@gmail.com",
   "foundingDate": "2026",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "TW"
+  },
   "areaServed": {
     "@type": "Country",
     "name": "Taiwan"
   },
   "sameAs": [
     "https://www.instagram.com/motorlab.tw",
-    "https://www.threads.com/@motorlab.tw"
+    "https://www.threads.com/@motorlab.tw",
+    "https://www.reddit.com/user/Motorlab_tw"
   ],
   "contactPoint": {
     "@type": "ContactPoint",
@@ -96,13 +102,15 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "https://motorlab-tw.github.io/#website",
   "name": "MotorLab.tw",
   "url": "https://motorlab-tw.github.io/",
   "description": "Mini 4WD 馬達磨合與精密測試系統官方網站",
   "inLanguage": ["zh-TW", "en"],
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw"
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab"
   }
 }
 </script>
@@ -122,12 +130,14 @@
   "operatingSystem": "Cross-platform (WiFi + Web Browser)",
   "author": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "url": "https://motorlab-tw.github.io/"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw"
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab"
   },
   "featureList": [
     "全球馬達磨合資料庫(簽章驗證上傳/下載磨合配方)",
@@ -988,6 +998,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2984,7 +3053,7 @@
         <ul>
           <li data-i18n="g1.m2"><strong>電壓模式</strong> —— 各階段固定電壓(即上述十階段流程),適合有自己配方、想完全掌控的玩家。</li>
           <li data-i18n="g1.m3"><strong>轉速模式(Beta)</strong> —— 機器自動調電壓,把馬達鎖在你設定的轉速磨。鎖轉速 = 鎖住碳刷滑動速度,跨馬達同基準、可重現;為什麼「鎖轉速比鎖電壓更適合磨合與量測」,見 <a href="../motor-break-in-speed-vs-voltage/">為什麼磨馬達要鎖轉速、不鎖電壓 →</a>。</li>
-          <li data-i18n="g1.m4"><strong>AI 智慧磨合(Pro)</strong> —— 一鍵全自動:機器自己磨、自己量,<strong>一場磨到這顆的最佳狀態就自動停</strong>,不必分多場、不必自己判斷(支援田宮全 15 款)。憑什麼敢自動停?看 <a href="../../benchmarks/when-to-stop-motor-break-in/">12 小時過磨實驗:磨到剛剛好,然後停 →</a>。</li>
+          <li data-i18n="g1.m4"><strong>AI 智慧磨合(Pro)</strong> —— 一鍵全自動:機器自己磨、自己量,<strong>一場磨到這顆的最佳狀態就自動停</strong>,不必分多場、不必自己判斷(目前支援碳刷類 7 款)。憑什麼敢自動停?看 <a href="../../benchmarks/when-to-stop-motor-break-in/">12 小時過磨實驗:磨到剛剛好,然後停 →</a>。</li>
         </ul>
         <div class="guide-tip">
           <p data-i18n="g1.m5"><strong>別用「導電磨合油」衝數字。</strong>加了導電油轉速瞬間上升,是碳粉暫時導電的<strong>假象</strong>、不是真的磨好,油一洗掉就打回原形。完整拆解見 <a href="../conductive-oil-motor-break-in/">導電油磨馬達真的有效嗎 →</a>。</p>
@@ -3055,7 +3124,7 @@
           <li data-i18n="g2.l14">調校軌道時不知道是車的問題還是馬達的問題</li>
         </ul>
         <div class="guide-tip">
-          <p data-i18n="g2.t5">建議建立每顆馬達的<strong>健康指紋(Health Fingerprint)</strong>—記錄它在標準條件下的電流、轉速、溫升、振動頻譜。後續任何時間都可比對,精準判斷馬達狀態。這也是 MotorLab PRO 內建 AI 健康管理的核心功能。</p>
+          <p data-i18n="g2.t5">建議建立每顆馬達的<strong>健康指紋(Health Fingerprint)</strong>—記錄它在標準條件下的電流、轉速、溫升。後續任何時間都可比對,精準判斷馬達狀態。這也是 MotorLab PRO 內建 AI 健康管理的核心功能。</p>
         </div>
         <div class="guide-related" data-i18n="g2.related"><div class="guide-related-label">延伸閱讀</div><ul><li>先把磨合做對,見 <a href="../motor-break-in-guide/">馬達磨合完整指南</a></li><li>馬達已經磨壞了?看 <a href="../motor-degradation-signs/">馬達衰退的 8 個徵兆與退役判定</a></li><li>該洗還是該退,見 <a href="../motor-wash-vs-break-in/">洗馬達 vs 磨合</a></li></ul></div>
       </article>
@@ -3074,34 +3143,35 @@
         <h4 data-i18n="g3.h1">入門級馬達(適合新手起手)</h4>
         <table class="guide-table">
           <thead>
-            <tr><th data-i18n="g3.t.name">型號</th><th data-i18n="g3.t.spec">負載轉速 / 扭力</th><th data-i18n="g3.t.brush">電刷類型</th><th data-i18n="g3.t.policy">磨合策略</th></tr>
+            <tr><th data-i18n="g3.t.name">型號</th><th data-i18n="g3.t.spec">官方轉速 / 扭力(現行款)</th><th data-i18n="g3.t.brush">電刷類型</th><th data-i18n="g3.t.policy">磨合策略</th></tr>
           </thead>
           <tbody>
-            <tr><td data-i18n="g3.m1.name">黃頭 Light Dash</td><td>9,800 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p1">低壓短時(1.5V × 5 階段)</td></tr>
-            <tr><td data-i18n="g3.m2.name">紫頭 Rev Tuned</td><td>14,300 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p2">標準 10 階段</td></tr>
-            <tr><td data-i18n="g3.m3.name">橘頭 Torque Tuned</td><td>12,000 RPM / 14.5 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p3">標準 + 加強扭力負載</td></tr>
-            <tr><td data-i18n="g3.m4.name">灰頭 Atomic Tuned</td><td>13,700 RPM / 10 g·cm</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p4">標準 10 階段</td></tr>
+            <tr><td data-i18n="g3.m1.name">黃頭 Light Dash</td><td>14,600–17,800 r/min / 1.3–1.9 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p1">低壓短時(1.5V × 5 階段)</td></tr>
+            <tr><td data-i18n="g3.m2.name">紫頭 Rev Tuned</td><td>13,400–15,200 r/min / 1.2–1.5 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p2">標準 10 階段</td></tr>
+            <tr><td data-i18n="g3.m3.name">橘頭 Torque Tuned</td><td>12,300–14,700 r/min / 1.6–2.0 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p3">標準 + 加強扭力負載</td></tr>
+            <tr><td data-i18n="g3.m4.name">灰頭 Atomic Tuned</td><td>12,700–14,900 r/min / 1.5–1.8 mN·m</td><td data-i18n="g3.brush.copper">銅刷</td><td data-i18n="g3.t.p4">標準 10 階段</td></tr>
           </tbody>
         </table>
 
         <h4 data-i18n="g3.h2">進階級馬達(碳刷,可深度磨合)</h4>
         <table class="guide-table">
           <thead>
-            <tr><th data-i18n="g3.t.name2">型號</th><th data-i18n="g3.t.spec2">負載轉速 / 扭力</th><th data-i18n="g3.t.brush2">電刷類型</th><th data-i18n="g3.t.policy2">磨合策略</th></tr>
+            <tr><th data-i18n="g3.t.name2">型號</th><th data-i18n="g3.t.spec2">官方轉速 / 扭力(現行款)</th><th data-i18n="g3.t.brush2">電刷類型</th><th data-i18n="g3.t.policy2">磨合策略</th></tr>
           </thead>
           <tbody>
-            <tr><td data-i18n="g3.m5.name">紅頭 Hyper Dash 2</td><td>17,300 RPM / 10 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p5">完整 10 階段(必磨)</td></tr>
-            <tr><td data-i18n="g3.m6.name">綠頭 Power Dash</td><td>18,100 RPM / 16 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p6">完整 10 階段 + 扭力測試</td></tr>
-            <tr><td data-i18n="g3.m7.name">白頭 Sprint Dash</td><td>19,500 RPM / 17.5 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p7">漸進升壓,需特別控溫</td></tr>
-            <tr><td data-i18n="g3.m8.name">黑金剛 Plasma Dash</td><td>23,500 RPM / 13 g·cm</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p8">慢工出細活,2 倍冷卻時間</td></tr>
+            <tr><td data-i18n="g3.m5.name">紅頭 Hyper Dash 2</td><td>17,200–21,200 r/min / 1.4–1.9 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p5">完整 10 階段(必磨)</td></tr>
+            <tr><td data-i18n="g3.m6.name">綠頭 Power Dash</td><td>19,900–23,600 r/min / 1.5–2.0 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p6">完整 10 階段 + 扭力測試</td></tr>
+            <tr><td data-i18n="g3.m7.name">白頭 Sprint Dash</td><td>20,700–27,200 r/min / 1.3–1.8 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p7">漸進升壓,需特別控溫</td></tr>
+            <tr><td data-i18n="g3.m8.name">黑金剛 Plasma Dash</td><td>25,000–28,000 r/min / 1.4–1.9 mN·m</td><td data-i18n="g3.brush.carbon">碳刷</td><td data-i18n="g3.t.p8">慢工出細活,2 倍冷卻時間</td></tr>
           </tbody>
         </table>
+        <p class="guide-note" data-i18n="g3.tnote">數值為田宮官方公布的推薦負載值(適正電壓 2.4–3.0V)。Rev Tuned、Torque Tuned、Atomic Tuned、Hyper Dash 2 四列列的是現行款(Rev-Tuned 2、Torque-Tuned 2、Atomic-Tuned 2、Hyper-Dash 3)的數值。完整 15 款見<a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">田宮馬達規格對照表</a>。</p>
 
         <h4 data-i18n="g3.h3">磨合策略差異說明</h4>
         <p data-i18n="g3.p1"><strong>銅刷馬達</strong>(黃頭、紫頭、橘頭、灰頭):碳刷較薄、強度低,不適合高電壓磨合。建議起始電壓 0.8V,最高不超過 2.0V。</p>
         <p data-i18n="g3.p2"><strong>碳刷馬達</strong>(紅、綠、白、黑金剛):可承受較高磨合電壓,但黑金剛因轉速最高、發熱最快,冷卻時間應延長至一般馬達的兩倍。</p>
         <div class="guide-warning">
-          <p data-i18n="g3.w1">注意田宮官方競賽規則:禁止拆卸馬達蓋、嚴禁加壓磁力、嚴禁改變電刷導電片長度。磨合屬於合法調整(只是讓接觸面更好),但任何拆解或物理改造都會違規。</p>
+          <p data-i18n="g3.w1">注意田宮公認競技會規則:不認可分解馬達改變線圈圈數之類的改造,馬達卡爪上有拆過端蓋的痕跡也視為不正當改造。規則沒有提到磨合;你參加的比賽如果另有規定,以主辦單位的公告為準。</p>
         </div>
       </article>
 
@@ -3205,7 +3275,7 @@
         <p data-i18n="g5.p6">頂尖車手不會在賽事當天才挑馬達—他們在賽季開始前就建好整批馬達的「健康履歷」。</p>
 
         <h4 data-i18n="g5.h4">競賽車手對馬達的真正需求</h4>
-        <p data-i18n="g5.p7">頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升、振動頻譜。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。</p>
+        <p data-i18n="g5.p7">頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。</p>
         <p data-i18n="g5.p8">更進階的玩法是<strong>成對配對(Pair Matching)</strong>:從多顆馬達中找出特性最接近的兩顆做為主備車,讓比賽中可以隨時換車而不影響戰術。這在 JCO 等大型賽事是普遍做法,但只有具備量測能力才可能達成。</p>
 
         <h4 data-i18n="g5.h5">從業餘到競賽:量化測試的價值</h4>
@@ -3479,7 +3549,7 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.6–1.8</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">多彎賽道、上坡路段,加速優於極速</td></tr>
+            <tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.7–2.1</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">多彎賽道、上坡路段,加速優於極速</td></tr>
             <tr><td>Light-Dash PRO</td><td>15402</td><td>★★</td><td>★★</td><td>2.4–3.0V</td><td>14,600–17,800</td><td>1.3–1.9</td><td>1.5–2.2</td><td data-i18n="g9.pro2.note">Torque PRO 與 Hyper-Dash PRO 之間的中階,進階玩家</td></tr>
             <tr><td>Atomic-Tuned 2 PRO</td><td>15489</td><td>★</td><td>★</td><td>2.4–3.0V</td><td>12,300–14,500</td><td>1.6–1.8</td><td>1.5–1.7</td><td data-i18n="g9.pro3.note">速度與扭力平衡,適合混合賽道</td></tr>
             <tr><td>Hyper-Dash PRO</td><td>15375</td><td>★★★</td><td>★</td><td>2.4–3.0V</td><td>17,200–21,200</td><td>1.4–1.9</td><td>1.6–3.0</td><td data-i18n="g9.pro4.note">平衡高性能,進階車架設定可發揮全潛力</td></tr>
@@ -3521,7 +3591,7 @@
         <h4 data-i18n="g9.h4">官方比賽合規與適用情境</h4>
         <p data-i18n="g9.p4">田宮官方比賽(Japan Cup / Tamiya Tamiya 公式戰)對馬達使用有兩層限制:<strong>(1)車架配對</strong> — PRO 車架只能用 PRO 馬達,標準車架只能用標準馬達;<strong>(2)型號禁用</strong> — 部分極端高轉馬達在日本官方賽事禁用(見下警告)。海外賽事規則因地而異,請以當地賽事公告為準。</p>
         <div class="guide-warning">
-          <p data-i18n="g9.w1"><strong>日本官方比賽禁用</strong>:Ultra-Dash 與 Plasma-Dash 因電流與轉速超出田宮 Japan Cup 規則上限,被田宮認定為「not for use in official Tamiya races in Japan」。可用於極速時間挑戰(Top Speed Record)等非官方場合,但不可登錄於日本官方賽事。台灣等海外賽事規則不同,請查當地主辦單位公告。</p>
+          <p data-i18n="g9.w1"><strong>田宮公認賽不可使用</strong>:Ultra-Dash 與 Plasma-Dash 不在田宮〈ミニ四駆公認競技会規則〉列出的可用馬達名單內,田宮日本官網這兩款的商品頁也註明「※タミヤの公認レースには使用できません。」。規則與商品頁都沒有說明理由。規則另寫明,名單以外的田宮製馬達,有些競技項目會允許使用。其他地區的賽事與店家自辦的比賽可以有自己的規定,請以主辦單位的公告為準。</p>
         </div>
 
         <div class="guide-tip">
@@ -4220,6 +4290,8 @@
           <div class="stat-label" data-i18n="about.s3">資料離線儲存</div>
         </div>
       </div>
+      <!-- 「關於 MotorLab」頁入口(工單 #37-4:只加連結) -->
+      <a href="/about/" class="guide-card-link" data-aboutlink="1" data-i18n="about.more">MotorLab 是什麼？品牌與產品基本資料 →</a>
     </div>
   </div>
 </section>
@@ -4262,6 +4334,7 @@
       <div>
         <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a href="/verify/" data-verifylink="1" data-i18n="footer.verify">正版查驗</a>
+        · <a href="/about/" data-aboutlink="1" data-i18n="footer.about">關於 MotorLab</a>
       </div>
       <div class="mono">
         © 2026 MotorLab
@@ -4632,7 +4705,7 @@
       'g1.m1': '上面的十階段是<strong>電壓模式</strong>的手動配方。MotorLab 提供兩種手動模式,以及一鍵全自動的 AI 智慧磨合,依你想花多少心力挑一種:',
       'g1.m2': '<strong>電壓模式</strong> —— 各階段固定電壓(即上述十階段流程),適合有自己配方、想完全掌控的玩家。',
       'g1.m3': '<strong>轉速模式(Beta)</strong> —— 機器自動調電壓,把馬達鎖在你設定的轉速磨。鎖轉速 = 鎖住碳刷滑動速度,跨馬達同基準、可重現;為什麼「鎖轉速比鎖電壓更適合磨合與量測」,見 <a href="../motor-break-in-speed-vs-voltage/">為什麼磨馬達要鎖轉速、不鎖電壓 →</a>。',
-      'g1.m4': '<strong>AI 智慧磨合(Pro)</strong> —— 一鍵全自動:機器自己磨、自己量,<strong>一場磨到這顆的最佳狀態就自動停</strong>,不必分多場、不必自己判斷(支援田宮全 15 款)。憑什麼敢自動停?看 <a href="../../benchmarks/when-to-stop-motor-break-in/">12 小時過磨實驗:磨到剛剛好,然後停 →</a>。',
+      'g1.m4': '<strong>AI 智慧磨合(Pro)</strong> —— 一鍵全自動:機器自己磨、自己量,<strong>一場磨到這顆的最佳狀態就自動停</strong>,不必分多場、不必自己判斷(目前支援碳刷類 7 款)。憑什麼敢自動停?看 <a href="../../benchmarks/when-to-stop-motor-break-in/">12 小時過磨實驗:磨到剛剛好,然後停 →</a>。',
       'g1.m5': '<strong>別用「導電磨合油」衝數字。</strong>加了導電油轉速瞬間上升,是碳粉暫時導電的<strong>假象</strong>、不是真的磨好,油一洗掉就打回原形。完整拆解見 <a href="../conductive-oil-motor-break-in/">導電油磨馬達真的有效嗎 →</a>。',
       'g1.related': '<div class="guide-related-label">延伸閱讀</div><ul><li>挑馬達先看 <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">田宮全 15 款馬達規格對照表 →</a></li><li>想知道馬達何時該退役,看 <a href="../motor-degradation-signs/">馬達衰退的判定訊號 →</a></li></ul>',
       'g1.h5': '磨合完成的判定標準',
@@ -4675,7 +4748,7 @@
       'g2.l12': '分不清「這顆是磨好了還是退化了」',
       'g2.l13': '換馬達時無從比較哪顆狀況最佳',
       'g2.l14': '調校軌道時不知道是車的問題還是馬達的問題',
-      'g2.t5': '建議建立每顆馬達的<strong>健康指紋(Health Fingerprint)</strong>—記錄它在標準條件下的電流、轉速、溫升、振動頻譜。後續任何時間都可比對,精準判斷馬達狀態。這也是 MotorLab PRO 內建 AI 健康管理的核心功能。',
+      'g2.t5': '建議建立每顆馬達的<strong>健康指紋(Health Fingerprint)</strong>—記錄它在標準條件下的電流、轉速、溫升。後續任何時間都可比對,精準判斷馬達狀態。這也是 MotorLab PRO 內建 AI 健康管理的核心功能。',
       'g2.related': '<div class="guide-related-label">延伸閱讀</div><ul><li>先把磨合做對,見 <a href="../motor-break-in-guide/">馬達磨合完整指南</a></li><li>馬達已經磨壞了?看 <a href="../motor-degradation-signs/">馬達衰退的 8 個徵兆與退役判定</a></li><li>該洗還是該退,見 <a href="../motor-wash-vs-break-in/">洗馬達 vs 磨合</a></li></ul>',
 
       // Guide 3
@@ -4683,7 +4756,7 @@
       'g3.title': '田宮主流馬達規格與磨合策略對照表',
       'g3.lead': '不同馬達的設計用途、轉速、扭力特性都不同,磨合方式自然也該有差。整理田宮 8 款主流馬達的官方規格與建議磨合策略。',
       'g3.h1': '入門級馬達(適合新手起手)',
-      'g3.t.name': '型號', 'g3.t.spec': '負載轉速 / 扭力', 'g3.t.brush': '電刷類型', 'g3.t.policy': '磨合策略',
+      'g3.t.name': '型號', 'g3.t.spec': '官方轉速 / 扭力(現行款)', 'g3.t.brush': '電刷類型', 'g3.t.policy': '磨合策略',
       'g3.brush.copper': '銅刷',
       'g3.brush.carbon': '碳刷',
       'g3.m1.name': '黃頭 Light Dash',
@@ -4699,7 +4772,7 @@
       'g3.t.p3': '標準 + 加強扭力負載',
       'g3.t.p4': '標準 10 階段',
       'g3.h2': '進階級馬達(碳刷,可深度磨合)',
-      'g3.t.name2': '型號', 'g3.t.spec2': '負載轉速 / 扭力', 'g3.t.brush2': '電刷類型', 'g3.t.policy2': '磨合策略',
+      'g3.t.name2': '型號', 'g3.t.spec2': '官方轉速 / 扭力(現行款)', 'g3.t.brush2': '電刷類型', 'g3.t.policy2': '磨合策略',
       'g3.t.p5': '完整 10 階段(必磨)',
       'g3.t.p6': '完整 10 階段 + 扭力測試',
       'g3.t.p7': '漸進升壓,需特別控溫',
@@ -4707,7 +4780,8 @@
       'g3.h3': '磨合策略差異說明',
       'g3.p1': '<strong>銅刷馬達</strong>(黃頭、紫頭、橘頭、灰頭):碳刷較薄、強度低,不適合高電壓磨合。建議起始電壓 0.8V,最高不超過 2.0V。',
       'g3.p2': '<strong>碳刷馬達</strong>(紅、綠、白、黑金剛):可承受較高磨合電壓,但黑金剛因轉速最高、發熱最快,冷卻時間應延長至一般馬達的兩倍。',
-      'g3.w1': '注意田宮官方競賽規則:禁止拆卸馬達蓋、嚴禁加壓磁力、嚴禁改變電刷導電片長度。磨合屬於合法調整(只是讓接觸面更好),但任何拆解或物理改造都會違規。',
+      'g3.w1': '注意田宮公認競技會規則:不認可分解馬達改變線圈圈數之類的改造,馬達卡爪上有拆過端蓋的痕跡也視為不正當改造。規則沒有提到磨合;你參加的比賽如果另有規定,以主辦單位的公告為準。',
+      'g3.tnote': '數值為田宮官方公布的推薦負載值(適正電壓 2.4–3.0V)。Rev Tuned、Torque Tuned、Atomic Tuned、Hyper Dash 2 四列列的是現行款(Rev-Tuned 2、Torque-Tuned 2、Atomic-Tuned 2、Hyper-Dash 3)的數值。完整 15 款見<a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">田宮馬達規格對照表</a>。',
       'g3.related': '本表整理 8 款主流馬達。想看田宮 <strong>全 15 款</strong> Mini 4WD 馬達(含 PRO 雙軸系列 6 款)的完整規格對照表,請看 <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">全 15 款馬達規格對照表 →</a>。',
 
       // Guide 4
@@ -4769,7 +4843,7 @@
       'g5.l8': '<strong>跨賽季衰減</strong>—上一場決賽用過的「冠軍馬達」,下一場可能因為運送震動與溫差累積已降 3–5%,沒有比對資料就是賭運氣',
       'g5.p6': '頂尖車手不會在賽事當天才挑馬達—他們在賽季開始前就建好整批馬達的「健康履歷」。',
       'g5.h4': '競賽車手對馬達的真正需求',
-      'g5.p7': '頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升、振動頻譜。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。',
+      'g5.p7': '頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。',
       'g5.p8': '更進階的玩法是<strong>成對配對(Pair Matching)</strong>:從多顆馬達中找出特性最接近的兩顆做為主備車,讓比賽中可以隨時換車而不影響戰術。這在 JCO 等大型賽事是普遍做法,但只有具備量測能力才可能達成。',
       'g5.h5': '從業餘到競賽:量化測試的價值',
       'g5.p9': '升級的關鍵不是「換更貴的馬達」,而是「能驗證馬達狀態」。沒有量測,連自己的馬達是否磨好都不知道,遑論談戰術。',
@@ -4955,7 +5029,7 @@
       'g9.std9.note': '⚠ 最高轉速 + 高扭力,內建散熱端蓋,日本官方比賽<strong>禁用</strong>',
       'g9.h4': '官方比賽合規與適用情境',
       'g9.p4': '田宮官方比賽(Japan Cup / 田宮公式戰)對馬達使用有兩層限制:<strong>(1)車架配對</strong> — PRO 車架只能用 PRO 馬達,標準車架只能用標準馬達;<strong>(2)型號禁用</strong> — 部分極端高轉馬達在日本官方賽事禁用(見下警告)。海外賽事規則因地而異,請以當地賽事公告為準。',
-      'g9.w1': '<strong>日本官方比賽禁用</strong>:Ultra-Dash 與 Plasma-Dash 因電流與轉速超出田宮 Japan Cup 規則上限,被田宮認定為「not for use in official Tamiya races in Japan」。可用於極速時間挑戰(Top Speed Record)等非官方場合,但不可登錄於日本官方賽事。台灣等海外賽事規則不同,請查當地主辦單位公告。',
+      'g9.w1': '<strong>田宮公認賽不可使用</strong>:Ultra-Dash 與 Plasma-Dash 不在田宮〈ミニ四駆公認競技会規則〉列出的可用馬達名單內,田宮日本官網這兩款的商品頁也註明「※タミヤの公認レースには使用できません。」。規則與商品頁都沒有說明理由。規則另寫明,名單以外的田宮製馬達,有些競技項目會允許使用。其他地區的賽事與店家自辦的比賽可以有自己的規定,請以主辦單位的公告為準。',
       'g9.itemnote': '<strong>關於品番</strong>:表中「品番」為田宮官方商品編號(Item No,如 15433),日本、國際包裝共用此 5 位數編號。田宮日本另以「<strong>GP.後三碼</strong>」標示同一商品(例:15433 = GP.433),兩者指同一顆馬達。實際購買請以田宮官方或授權經銷標示為準;規格數值亦以田宮官方公布為準。',
       'g9.tip': '詳細磨合原理與 4 個關鍵變數的解說,請見 <a href="/guides/motor-break-in-guide/">馬達磨合完全指南</a>;銅刷 vs 碳刷的策略差異,請見 <a href="/guides/tamiya-motor-specs/">田宮主流馬達特性對照</a>。本對照表聚焦在「規格速查」,適合做為桌邊參考。',
       'g10.tag': 'GUIDE · 賽道戰略',
@@ -5284,6 +5358,8 @@
       'contact.desc': 'MotorLab 目前處於最後發行準備階段。歡迎透過下列管道與我們聯絡,或追蹤社群帳號取得最新進展。',
       'footer.tagline': 'Mini 4WD Performance Lab',
       'footer.verify': '正版查驗',
+      'footer.about': '關於 MotorLab',
+      'about.more': 'MotorLab 是什麼？品牌與產品基本資料 →',
       'footer.trademark': '"Mini 4WD"<sup>®</sup> 與 "ミニ四駆"<sup>®</sup> 為株式会社タミヤ(TAMIYA, INC.)的註冊商標(日本商標登錄號 第 2168392 號)。MotorLab 為獨立工作室,與株式会社タミヤ無任何關聯,亦未受其授權、贊助或背書。本網站提及之相關名稱僅用於指涉產品適用範圍,所有商標權益歸原權利人所有。'
     },
     en: {
@@ -5586,7 +5662,7 @@
       'g1.m1': 'The 10 stages above are a manual <strong>voltage-mode</strong> recipe. MotorLab offers two manual modes plus one-tap AI Smart Break-In — pick by how hands-on you want to be:',
       'g1.m2': '<strong>Voltage mode</strong> — fixed voltage per stage (the 10-stage flow above), for players who have their own recipe and want full control.',
       'g1.m3': '<strong>Speed mode (Beta)</strong> — the machine adjusts voltage automatically to hold the motor at a target RPM. Locking RPM locks the brush sliding speed, giving a repeatable baseline across motors; for why "lock RPM, not voltage" suits break-in and measurement, see <a href="../motor-break-in-speed-vs-voltage/">Why break in at a locked RPM, not a fixed voltage →</a>.',
-      'g1.m4': '<strong>AI Smart Break-In (Pro)</strong> — one-tap fully automatic: the machine grinds and measures itself and <strong>breaks the motor in to its best state in a single session, then stops</strong> — no splitting sessions, no guesswork (supports all 15 Tamiya motors). How can it dare to stop itself? See <a href="../../benchmarks/when-to-stop-motor-break-in/">the 12-hour over-break-in experiment →</a>.',
+      'g1.m4': '<strong>AI Smart Break-In (Pro)</strong> — one-tap fully automatic: the machine grinds and measures itself and <strong>breaks the motor in to its best state in a single session, then stops</strong> — no splitting sessions, no guesswork (currently supports 7 carbon-brush models). How can it dare to stop itself? See <a href="../../benchmarks/when-to-stop-motor-break-in/">the 12-hour over-break-in experiment →</a>.',
       'g1.m5': '<strong>Don\'t chase numbers with "conductive break-in oil."</strong> The instant RPM jump is an <strong>illusion</strong> from carbon powder briefly conducting — not real break-in, and it reverts once washed off. Full breakdown: <a href="../conductive-oil-motor-break-in/">Does conductive oil really break in a motor? →</a>',
       'g1.related': '<div class="guide-related-label">Further reading</div><ul><li>pick a motor with the <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">Tamiya Mini 4WD motor chart (all 15) →</a></li><li>to tell when a motor is worn out, see the <a href="../motor-degradation-signs/">signs of motor degradation →</a></li></ul>',
       'g1.h5': 'How to know when break-in is complete',
@@ -5629,7 +5705,7 @@
       'g2.l12': 'Can\'t tell if a motor is "broken-in well" vs "degraded"',
       'g2.l13': 'When swapping motors, no way to compare which one is in best shape',
       'g2.l14': 'When tuning the track, can\'t isolate if the issue is the car or the motor',
-      'g2.t5': 'Build a <strong>Health Fingerprint</strong> for every motor — record its current, RPM, temperature rise, and vibration spectrum under standard conditions. Compare anytime in the future for precise diagnosis. This is the core of MotorLab PRO\'s AI Health Manager.',
+      'g2.t5': 'Build a <strong>Health Fingerprint</strong> for every motor — record its current, RPM, and temperature rise under standard conditions. Compare anytime in the future for precise diagnosis. This is the core of MotorLab PRO\'s AI Health Manager.',
       'g2.related': '<div class="guide-related-label">Further reading</div><ul><li>get break-in right first — <a href="../motor-break-in-guide/">the complete break-in guide</a></li><li>already damaged the motor? See <a href="../motor-degradation-signs/">8 signs of motor degradation and when to retire</a></li><li>clean or retire? See <a href="../motor-wash-vs-break-in/">motor wash vs break-in</a></li></ul>',
 
       // Guide 3
@@ -5638,7 +5714,7 @@
       'g3.lead': 'Different motors have different designs, RPMs, and torque characteristics — so break-in strategies should differ too. Quick reference for 8 mainstream Tamiya motors.',
       'g3.figstrat': '<img class="chart" src="/images/tamiya-motor-break-in-strategy_e.png" alt="Break-in strategy for 8 mainstream Tamiya motors: copper-brush entry vs carbon-brush advanced, with load RPM, torque and recommended break-in" loading="lazy">',
       'g3.h1': 'Entry-level motors (beginner-friendly)',
-      'g3.t.name': 'Model', 'g3.t.spec': 'Load RPM / Torque', 'g3.t.brush': 'Brush Type', 'g3.t.policy': 'Break-in Strategy',
+      'g3.t.name': 'Model', 'g3.t.spec': 'Official RPM / Torque (current models)', 'g3.t.brush': 'Brush Type', 'g3.t.policy': 'Break-in Strategy',
       'g3.brush.copper': 'Copper brush',
       'g3.brush.carbon': 'Carbon brush',
       'g3.m1.name': 'Yellow · Light Dash',
@@ -5654,7 +5730,7 @@
       'g3.t.p3': 'Standard + torque load',
       'g3.t.p4': 'Standard 10-stage',
       'g3.h2': 'Advanced motors (carbon brush, deep break-in capable)',
-      'g3.t.name2': 'Model', 'g3.t.spec2': 'Load RPM / Torque', 'g3.t.brush2': 'Brush Type', 'g3.t.policy2': 'Break-in Strategy',
+      'g3.t.name2': 'Model', 'g3.t.spec2': 'Official RPM / Torque (current models)', 'g3.t.brush2': 'Brush Type', 'g3.t.policy2': 'Break-in Strategy',
       'g3.t.p5': 'Full 10-stage (mandatory)',
       'g3.t.p6': 'Full 10-stage + torque test',
       'g3.t.p7': 'Progressive ramp, careful temp control',
@@ -5662,7 +5738,8 @@
       'g3.h3': 'Strategy notes',
       'g3.p1': '<strong>Copper brush motors</strong> (yellow, purple, orange, gray): thin and fragile brushes — not suited for high break-in voltage. Start at 0.8V, max 2.0V.',
       'g3.p2': '<strong>Carbon brush motors</strong> (red, green, white, Plasma Dash): can take higher break-in voltage, but Plasma Dash runs hottest — double the cooling time.',
-      'g3.w1': 'Tamiya official competition rules: no opening motor case, no magnet boosting, no altering brush conductor length. Break-in is legal (just optimizing existing contact). Any teardown or physical modification disqualifies.',
+      'g3.w1': 'Note Tamiya\'s Official Mini 4WD Race Regulations: illegal modifications such as disassembling the motor to change the number of windings are not permitted, and marks on the motor tabs showing that the end bell was removed are treated as an illegal modification. The regulations do not mention break-in; if your race has additional rules, follow the organizer\'s notice.',
+      'g3.tnote': 'Figures are Tamiya\'s published values at the recommended load (rated voltage 2.4–3.0V). The Rev Tuned, Torque Tuned, Atomic Tuned and Hyper Dash 2 rows show the current models (Rev-Tuned 2, Torque-Tuned 2, Atomic-Tuned 2, Hyper-Dash 3). See the <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">Tamiya motor specs list</a> for all 15 models.',
       'g3.related': 'This table covers 8 mainstream motors. For the full spec chart of all <strong>15</strong> Tamiya Mini 4WD motors (including the 6 double-shaft PRO motors), see the <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">Tamiya Mini 4WD motor chart (all 15) →</a>.',
 
       // Guide 4
@@ -5724,7 +5801,7 @@
       'g5.l8': '<strong>Cross-season degradation</strong> — Last event\'s "champion motor" may already be 3–5% down by the next event, from transport vibration and temperature swings. No comparison data means betting blind',
       'g5.p6': 'Top racers don\'t pick motors on race day — they build a "health history" for the entire inventory before the season even starts.',
       'g5.h4': 'What competitive racers actually need',
-      'g5.p7': 'Top racers build a <strong>Health Fingerprint</strong> for every motor — current curves, RPM, thermal rise, and vibration spectrum measured under controlled conditions. Any time later, they can compare new measurements against the fingerprint and tell exactly what changed, rather than relying on "it doesn\'t feel right."',
+      'g5.p7': 'Top racers build a <strong>Health Fingerprint</strong> for every motor — current curves, RPM, and thermal rise measured under controlled conditions. Any time later, they can compare new measurements against the fingerprint and tell exactly what changed, rather than relying on "it doesn\'t feel right."',
       'g5.p8': 'A more advanced practice is <strong>pair matching</strong>: from a pool of motors, identifying the two with the closest characteristics to use as primary and backup in a race. That means a quick motor swap mid-event doesn\'t disrupt your strategy. This is common practice at major events like JCO, but only possible if you have measurement capability.',
       'g5.h5': 'From amateur to competitor: the value of quantified testing',
       'g5.p9': 'The upgrade path isn\'t "buy more expensive motors" — it\'s "be able to verify motor state." Without measurement, you don\'t even know whether your own motor is properly broken in, let alone discuss race tactics.',
@@ -5915,7 +5992,7 @@
       'g9.std9.note': '⚠ Top RPM + high torque, integrated heat sink. <strong>Not allowed</strong> in official Tamiya races in Japan',
       'g9.h4': 'Race Compliance and Use Cases',
       'g9.p4': 'Tamiya official races (Japan Cup / Tamiya official events) impose two layers of restriction: <strong>(1) chassis pairing</strong> — PRO chassis only takes PRO motors; standard chassis only takes standard motors. <strong>(2) Banned models</strong> — certain extreme-rev motors are banned in official Japanese events (see warning below). Overseas event rules vary; always consult the local race organizer.',
-      'g9.w1': '<strong>Banned in official Tamiya races in Japan</strong>: Ultra-Dash and Plasma-Dash exceed the Japan Cup current and RPM limits, and are labelled by Tamiya as "not for use in official Tamiya races in Japan". They remain suitable for top-speed time trials and non-official events but cannot be registered in Japan-official competitions. Rules in Taiwan and other overseas races differ — check the local organizer announcement.',
+      'g9.w1': '<strong>Not for use in official Tamiya races</strong>: Ultra-Dash and Plasma-Dash are not on the list of usable motors in Tamiya\'s Official Mini 4WD Race Regulations, and Tamiya\'s Japanese product pages for both carry the note "※タミヤの公認レースには使用できません。" (cannot be used in official Tamiya races). Neither the regulations nor the product pages give a reason. The regulations also state that other Tamiya motors may be permitted depending on the race category. Races run by regional distributors, shops, or clubs can set their own rules, so check with the organizer.',
       'g9.itemnote': '<strong>About the Item No</strong>: the "Item №" column is Tamiya\'s official product code (e.g. 15433), shared across Japanese and international packaging. Tamiya Japan also labels the same product as "<strong>GP. + last three digits</strong>" (e.g. 15433 = GP.433) — both refer to the same motor. For purchase, follow the code shown by Tamiya or an authorized dealer; specs likewise follow Tamiya\'s official figures.',
       'g9.tip': 'For break-in physics and the 4 key control variables, see the <a href="/en/guides/motor-break-in-guide/">Motor Break-in Complete Guide</a>; for copper-brush vs carbon-brush strategy differences, see <a href="/en/guides/tamiya-motor-specs/">which Tamiya motor to use</a>. This table focuses on quick spec lookup — keep it as a desk-side reference.',
       'g10.tag': 'GUIDE · Race Strategy',
@@ -6440,6 +6517,8 @@
       'contact.desc': 'MotorLab is currently in final pre-release. Get in touch through any of the channels below, or follow us on social media for the latest updates.',
       'footer.tagline': 'Mini 4WD Performance Lab',
       'footer.verify': 'Verify genuine product',
+      'footer.about': 'About MotorLab',
+      'about.more': 'What Is MotorLab? Brand and Product Facts →',
       'footer.trademark': '"Mini 4WD"<sup>®</sup> and "ミニ四駆"<sup>®</sup> are registered trademarks of TAMIYA, INC. (Japan Trademark Registration No. 2168392). MotorLab is an independent studio and has no affiliation with, authorization from, sponsorship by, or endorsement from TAMIYA, INC. References to these names on this site are made solely to indicate product compatibility. All trademark rights belong to their respective owners. Measurement data and methodology are produced by the author through hands-on experience and instrument testing; the multilingual versions are translated with AI assistance.'
     },
     ja: {
@@ -6732,6 +6811,8 @@
       'contact.desc': 'MotorLab は現在、最終リリース準備段階です。下記の窓口からお気軽にお問い合わせいただくか、SNS アカウントをフォローして最新情報をご確認ください。',
       'footer.tagline': 'Mini 4WD Performance Lab',
       'footer.verify': '正規品認証',
+      'footer.about': 'MotorLab とは',
+      'about.more': 'MotorLab とは？ブランドと製品の基本情報 →',
       'footer.trademark': '「Mini 4WD」<sup>®</sup> および「ミニ四駆」<sup>®</sup> は株式会社タミヤ（TAMIYA, INC.）の登録商標です（日本商標登録番号 第 2168392 号）。MotorLab は独立系スタジオであり、株式会社タミヤとは一切の関連がなく、その許諾・協賛・推奨も受けていません。本サイトでの当該名称への言及は、製品の適用範囲を示す目的のみで行われており、すべての商標権は各権利者に帰属します。測定データと方法論は、著者自身の経験と実機による実測に基づいて作成されています。多言語版は AI 支援による翻訳です。',
       'g1.tag': 'GUIDE · 完全ガイド',
       'g1.title': 'Mini 4WD モーター慣らし完全ガイド:原理から実践まで',
@@ -6772,7 +6853,7 @@
       'g1.m1': '上の 10 段階は<strong>電圧モード</strong>の手動レシピです。MotorLab は手動 2 モードとワンタップ全自動の AI スマート慣らしを用意——どれだけ手をかけるかで選べます:',
       'g1.m2': '<strong>電圧モード</strong> —— 各段階を固定電圧で運転(上記の 10 段階フロー)。自分のレシピがあり、完全に制御したい人向け。',
       'g1.m3': '<strong>回転数モード(Beta)</strong> —— 機器が電圧を自動調整し、モーターを設定回転数に固定して慣らします。回転数を固定=ブラシの滑り速度を固定で、機種をまたいで同一基準・再現可能;「電圧ではなく回転数を固定する」理由は <a href="../motor-break-in-speed-vs-voltage/">なぜ慣らしは回転数を固定し電圧を固定しないのか →</a> を参照。',
-      'g1.m4': '<strong>AI スマート慣らし(Pro)</strong> —— ワンタップ全自動:機器が自分で回して自分で測り、<strong>1 回でこの個体の最良状態まで慣らして自動停止</strong>。複数回に分ける必要も自分で判断する必要もありません(タミヤ全 15 機種対応)。なぜ自動で止まれるのか?<a href="../../benchmarks/when-to-stop-motor-break-in/">12 時間慣らしすぎ実験 →</a>。',
+      'g1.m4': '<strong>AI スマート慣らし(Pro)</strong> —— ワンタップ全自動:機器が自分で回して自分で測り、<strong>1 回でこの個体の最良状態まで慣らして自動停止</strong>。複数回に分ける必要も自分で判断する必要もありません(現在はカーボンブラシ 7 種に対応)。なぜ自動で止まれるのか?<a href="../../benchmarks/when-to-stop-motor-break-in/">12 時間慣らしすぎ実験 →</a>。',
       'g1.m5': '<strong>「導電慣らしオイル」で数値を稼がないこと。</strong>入れた瞬間の回転数上昇は、カーボン粉が一時的に導通する<strong>錯覚</strong>で真の慣らしではなく、洗い流すと元に戻ります。詳しい分解は <a href="../conductive-oil-motor-break-in/">導電オイルは本当にモーターを慣らせるのか →</a>。',
       'g1.related': '<div class="guide-related-label">関連記事</div><ul><li>モーター選びは <a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">タミヤ全 15 種モーター規格対照表 →</a></li><li>引退時期の見極めは <a href="../motor-degradation-signs/">モーター劣化のサイン →</a> を参照</li></ul>',
       'g1.h5': '慣らし完了の判定基準',
@@ -6813,7 +6894,7 @@
       'g2.l12': '「これは仕上がっているのか劣化しているのか」が判別不能',
       'g2.l13': 'モーター交換時にどれが最も状態が良いか比較できない',
       'g2.l14': 'コース調整時、車両の問題かモーターの問題か判別できない',
-      'g2.t5': '各モーターに対し<strong>健康指紋(Health Fingerprint)</strong>を構築することを推奨—標準条件下での電流、回転数、温度上昇、振動スペクトルを記録します。以降いつでも比較可能で、モーター状態を精密に判定できます。これは MotorLab PRO 内蔵の AI 健康管理の核心機能でもあります。',
+      'g2.t5': '各モーターに対し<strong>健康指紋(Health Fingerprint)</strong>を構築することを推奨—標準条件下での電流、回転数、温度上昇を記録します。以降いつでも比較可能で、モーター状態を精密に判定できます。これは MotorLab PRO 内蔵の AI 健康管理の核心機能でもあります。',
       'g2.related': '<div class="guide-related-label">関連記事</div><ul><li>まず慣らしを正しく —— <a href="../motor-break-in-guide/">モーター慣らし完全ガイド</a></li><li>もう傷めてしまった?—— <a href="../motor-degradation-signs/">劣化の 8 サインと引退判定</a></li><li>洗うか引退か —— <a href="../motor-wash-vs-break-in/">モーター洗浄 vs 慣らし</a></li></ul>',
       'g3.tag': 'REFERENCE · モーター速査',
       'g3.title': 'タミヤ主要モーター特性と慣らし戦略対照表',
@@ -6821,7 +6902,7 @@
       'g3.figstrat': '<img class="chart" src="/images/tamiya-motor-break-in-strategy_j.png" alt="タミヤ主流 8 機種の慣らし戦略対照:銅ブラシ入門 vs カーボンブラシ上級、負荷回転数・トルクと推奨慣らし方法" loading="lazy">',
       'g3.h1': '入門級モーター(初心者の最初の一本に最適)',
       'g3.t.name': '型式',
-      'g3.t.spec': '負荷回転数 / トルク',
+      'g3.t.spec': '公式回転数 / トルク(現行モデル)',
       'g3.t.brush': 'ブラシ種類',
       'g3.t.policy': '慣らし戦略',
       'g3.brush.copper': '銅ブラシ',
@@ -6836,7 +6917,7 @@
       'g3.t.p4': '標準 10 段階',
       'g3.h2': '上級モーター(カーボンブラシ、深い慣らし可能)',
       'g3.t.name2': '型式',
-      'g3.t.spec2': '負荷回転数 / トルク',
+      'g3.t.spec2': '公式回転数 / トルク(現行モデル)',
       'g3.t.brush2': 'ブラシ種類',
       'g3.t.policy2': '慣らし戦略',
       'g3.m5.name': 'レッド · ハイパーダッシュ 2',
@@ -6850,7 +6931,8 @@
       'g3.h3': '慣らし戦略の差異解説',
       'g3.p1': '<strong>銅ブラシモーター</strong>(イエロー、パープル、オレンジ、グレー):ブラシが薄く強度が低いため、高電圧慣らしには不向き。開始電圧 0.8V、最高 2.0V までを推奨。',
       'g3.p2': '<strong>カーボンブラシモーター</strong>(レッド、グリーン、ホワイト、ブラック):高めの慣らし電圧に耐えられますが、プラズマダッシュは回転数が最も高く発熱も最速のため、冷却時間は通常モーターの 2 倍に延ばすこと。',
-      'g3.w1': 'タミヤ公式競技ルール注意:モーターケースの分解禁止、磁力強化禁止、ブラシ導電板の長さ変更禁止。慣らしは合法調整(接触面を改善するだけ)ですが、いかなる分解や物理改造もルール違反となります。',
+      'g3.w1': 'タミヤ「ミニ四駆公認競技会規則」に注意:分解して巻線の数を変えるなどの不正改造は認められず、モーターのツメにカップを外した跡が見られた場合も不正改造と見なされます。規則は慣らしには触れていません。出場するレースに別の決まりがある場合は、主催者の案内に従ってください。',
+      'g3.tnote': '数値はタミヤ公表の推奨負荷時の値です(適正電圧 2.4–3.0V)。Rev Tuned、Torque Tuned、Atomic Tuned、Hyper Dash 2 の行は現行モデル(Rev-Tuned 2、Torque-Tuned 2、Atomic-Tuned 2、Hyper-Dash 3)の数値です。全 15 モデルは<a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">タミヤモーター規格対照表</a>をご覧ください。',
       'g3.related': '本表は主要 8 種類のモーターを整理。タミヤ Mini 4WD <strong>全 15 種</strong>(PRO 両軸シリーズ 6 種を含む)の完全規格対照表は、<a href="../../benchmarks/tamiya-mini-4wd-motor-specs-list/">全 15 種モーター規格対照表 →</a>をご覧ください。',
       'g4.tag': 'GUIDE · 概念整理',
       'g4.title': 'モーター洗浄 vs モーター慣らし:違いはどこ?いつやる?',
@@ -6922,7 +7004,7 @@
       'g5.l8': '<strong>シーズンをまたぐ劣化</strong>—前回決勝で使った「優勝モーター」も、次のイベント時には輸送振動と温度差で 3–5% 落ちていることが多い。比較データがなければ目隠しでの賭け',
       'g5.p6': 'トップレーサーは大会当日にモーターを選ばない—シーズン開始前に在庫全数の「健康履歴」を構築しておきます。',
       'g5.h4': '競技レーサーが本当に必要としているもの',
-      'g5.p7': 'トップレーサーは各モーターに<strong>ヘルスフィンガープリント(Health Fingerprint)</strong>を構築します—標準条件下での電流カーブ、RPM、温度上昇、振動スペクトルを記録。任意のタイミングで比較し、「なんとなく違和感がある」ではなく定量的に状態を判定できます。',
+      'g5.p7': 'トップレーサーは各モーターに<strong>ヘルスフィンガープリント(Health Fingerprint)</strong>を構築します—標準条件下での電流カーブ、RPM、温度上昇を記録。任意のタイミングで比較し、「なんとなく違和感がある」ではなく定量的に状態を判定できます。',
       'g5.p8': 'さらに進んだ手法が<strong>ペアマッチング(Pair Matching)</strong>:複数モーターから特性が最も近い 2 個を選び、メイン・サブとしてレースで使用。途中の交換でも戦略を崩しません。JCO などの主要大会では一般的ですが、測定能力がなければ実現できません。',
       'g5.h5': 'アマチュアから競技者へ:定量測定の価値',
       'g5.p9': 'ステップアップの鍵は「もっと高いモーターを買う」ではなく「モーターの状態を検証できる」こと。測定なしでは、自分のモーターが慣らし完了しているかすら判断できず、戦術を語る土台がありません。',
@@ -7113,7 +7195,7 @@
       'g9.std9.note': '⚠ 最高回転 + 高トルク、ヒートシンク内蔵、日本公式競技では<strong>使用不可</strong>',
       'g9.h4': '公式競技ルールと使用範囲',
       'g9.p4': 'タミヤ公式競技(ジャパンカップ等)のモーター使用には 2 層の制限があります:<strong>(1)シャーシ対応</strong> — PRO シャーシは PRO モーターのみ、標準シャーシは標準モーターのみ。<strong>(2)型式禁止</strong> — 一部の超高回転モーターは日本公式戦で使用不可(下記注意参照)。海外大会のルールは地域により異なるため、現地の主催者の発表をご確認ください。',
-      'g9.w1': '<strong>日本公式競技で使用不可</strong>:Ultra-Dash と Plasma-Dash は電流と回転数がジャパンカップ規定上限を超えるため、タミヤにより「not for use in official Tamiya races in Japan」とされています。トップスピード計時等の非公式の場面では使用可能ですが、日本公式競技にはエントリーできません。台湾等の海外大会のルールは異なるため、現地主催者の発表をご確認ください。',
+      'g9.w1': '<strong>タミヤ公認レースでは使用不可</strong>:Ultra-Dash と Plasma-Dash は、タミヤ「ミニ四駆公認競技会規則」に挙げられた使用可能モーターに含まれておらず、タミヤ公式サイトの両製品ページにも「※タミヤの公認レースには使用できません。」と記載されています。規則にも製品ページにも理由は書かれていません。規則には「その他のタミヤ製モーターは、競技種目によって使用を認める場合があります。」ともあります。他の地域の大会やショップ・有志のレースは独自のルールを定めることがあるため、主催者の案内をご確認ください。',
       'g9.itemnote': '<strong>品番について</strong>:表中の「品番」はタミヤ公式の商品番号(Item No、例:15433)で、日本・海外パッケージ共通の 5 桁番号です。タミヤ日本では同一商品を「<strong>GP.下3桁</strong>」でも表記します(例:15433 = GP.433)—— どちらも同じモーターを指します。購入時はタミヤ公式または正規販売店の表記を、スペックもタミヤ公式値をご確認ください。',
       'g9.tip': '慣らしの物理原理と 4 つの重要制御変数の解説は <a href="/ja/guides/motor-break-in-guide/">モーター慣らし完全ガイド</a>、銅ブラシ vs カーボンブラシの戦略差は <a href="/ja/guides/tamiya-motor-specs/">タミヤ主要モーター特性対照</a> を参照。本対照表は「規格速査」に特化、デスクサイドのリファレンスとしてご活用ください。',
       'g10.tag': 'GUIDE · レース戦略',

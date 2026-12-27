@@ -1,0 +1,69 @@
+# MotorLab
+
+> MotorLab は Mini 4WD®（ミニ四駆）プレイヤーのために設計された精密モーター慣らし・測定システムで、M1 と PRO の 2 エディションがあります。本ファイルは MotorLab 公式サイトの日本語版を対象とし、製品情報、ユーザーマニュアル、ミニ四駆モーター慣らしのガイド、実測記事、タミヤモーター規格対照表を掲載しています。
+
+MotorLab は独立系スタジオであり、株式会社タミヤ（TAMIYA, INC.）とは一切の関連がなく、その許諾・協賛・推奨も受けていません。「Mini 4WD」® および「ミニ四駆」® は株式会社タミヤ（TAMIYA, INC.）の登録商標です。
+
+本サイトで公開している主な事実：
+
+- 運営：MotorLab は台湾に拠点を置く独立系スタジオで、2026 年に設立されました。
+- 製品の種類：ミニ四駆モーターの慣らしと測定を行う卓上型のハードウェア（160 × 81 × 90 mm）です。タミヤ製品ではなく、互換性テスト機器です。
+- エディション：M1 と PRO は同一の本体で、ライセンスレベルが 2 つあります。モーター慣らしプログラム、モーター特性測定、単一ステージのモーターテスト、ベアリング抵抗テスト、ブラシ接触安定テストはどちらにも含まれます。AI スマート慣らし、AI スマートトルク予測、AI スマートモーター健康管理は PRO 限定です。
+- 操作方法：本体が WiFi ホットスポットと Web 操作インターフェースを内蔵しており、スマホ・タブレット・ノート PC のブラウザから操作します。アプリのインストールは不要です。インターフェースは繁体中国語・English・日本語の 3 言語に対応しています。
+- 現在の状況：最終リリース準備段階です。2027 年上半期に限定初回ロットで発売予定で、意向調査ページで購入意向を登録できます。
+- 本サイトに掲載しているタミヤモーターの数値はタミヤの公表値です。スペックはタミヤ公式値をご確認ください。
+
+本ファイルは /ja/ 以下の日本語ページを対象としています。同じ内容の繁体字中国語版（サイトルート）と英語版（/en/）があります。
+
+## 製品
+
+- [MotorLab ホーム](https://motorlab-tw.github.io/ja/): 製品の概要、18 の機能、M1 と PRO の比較、技術仕様、ファームウェア更新履歴、お問い合わせ
+- [MotorLab とは？ブランドと製品の基本情報](https://motorlab-tw.github.io/ja/about/): 公式のブランド・製品情報、エディション、発売予定、連絡先、公式アカウント
+- [ユーザーマニュアル](https://motorlab-tw.github.io/ja/docs/user-manual/): 図解の操作ガイド。安全上の注意、接続、慣らし、テスト、履歴、システム設定、安全と保護、よくある質問
+- [外観デザイン](https://motorlab-tw.github.io/ja/system/product-design/): 本体の外観と寸法
+- [オンライン操作体験](https://motorlab-tw.github.io/ja/demo/): ブラウザで操作画面を試せます（データは見本で、実測値ではありません）
+- [意向調査・限定初回ロット](https://motorlab-tw.github.io/ja/presale/): 発売予定時期と購入意向の登録
+- [グローバル モーター慣らしデータ庫](https://motorlab-tw.github.io/ja/lab/): ユーザーがアップロードした慣らし記録の閲覧とダウンロード
+
+## タミヤモーター規格
+
+- [タミヤ Mini 4WD® 全 15 種モーター規格対照表](https://motorlab-tw.github.io/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/): タミヤ公表の回転数・トルク・電流。PRO 両軸 6 種と片軸 9 種、公式競技での使用制限の注記つき
+- [タミヤ主要モーター特性と慣らし戦略対照表](https://motorlab-tw.github.io/ja/guides/tamiya-motor-specs/): 主要モデルの特性と向いている用途
+- [ミニ四駆モーターはどれが速い？](https://motorlab-tw.github.io/ja/benchmarks/fastest-tamiya-mini-4wd-motor/): 片軸 9 種・両軸 6 種をタミヤ公表の回転数が高い順に整理
+- [ミニ四駆モーター比較：よくある 7 組](https://motorlab-tw.github.io/ja/benchmarks/tamiya-motor-vs-comparison/): よく比べられる 7 組をタミヤの公表値で並べて比較
+
+## モーター慣らしガイド
+
+- [ガイド一覧](https://motorlab-tw.github.io/ja/guides/): モーター慣らし・調整ガイドの一覧
+- [Mini 4WD モーター慣らし完全ガイド](https://motorlab-tw.github.io/ja/guides/motor-break-in-guide/): 慣らしの原理と実践手順
+- [モーター慣らしのよくある 5 つの間違い](https://motorlab-tw.github.io/ja/guides/motor-break-in-mistakes/): 失敗しやすい点と正しいやり方
+- [モーター慣らしはどれくらい必要か](https://motorlab-tw.github.io/ja/guides/motor-break-in-resistance-curve/): 慣らしの進行にともなうモーターの変化
+- [モーター洗浄 vs モーター慣らし](https://motorlab-tw.github.io/ja/guides/motor-wash-vs-break-in/): 違いと使い分け
+- [導電オイルは慣らしに効くか](https://motorlab-tw.github.io/ja/guides/conductive-oil-motor-break-in/): 導電オイルで回転数が上がる理由と注意点
+- [回転数固定と電圧固定](https://motorlab-tw.github.io/ja/guides/motor-break-in-speed-vs-voltage/): 慣らしの 2 つの進め方
+- [モーター慣らしとレースの勝敗](https://motorlab-tw.github.io/ja/guides/racing-motor-break-in/): 慣らしが競技成績に与える影響
+
+## メンテナンスとトラブル対処
+
+- [ミニ四駆モーターが遅くなった？5 つの原因と対処](https://motorlab-tw.github.io/ja/guides/motor-slow-causes-fixes/): 遅くなる主な原因と対処法
+- [モーター寿命の 8 サイン](https://motorlab-tw.github.io/ja/guides/motor-degradation-signs/): 劣化のサインと交換の目安
+
+## モーター選びとレース
+
+- [コース分析とモーター選び](https://motorlab-tw.github.io/ja/guides/track-analysis-motor-selection/): 高速・テクニカル・立体コースに合うモーター
+- [ミニ四駆がコースアウトする原因](https://motorlab-tw.github.io/ja/guides/crash-risk-trigger-model/): コースアウトの原因の分類
+- [競技上級者の準備テクニック](https://motorlab-tw.github.io/ja/guides/racing-prep-techniques/): レース前の準備のポイント
+- [プラズマダッシュ・ウルトラダッシュと公認競技会規則](https://motorlab-tw.github.io/ja/guides/plasma-dash-ultra-dash-official-race-rules/): ミニ四駆公認競技会規則のモーターの項目（原文）と、15 種のうち使えるモーター
+
+## 実測記事
+
+- [ベンチマーク一覧](https://motorlab-tw.github.io/ja/benchmarks/): 規格対照表と実測記事の一覧
+- [モーター洗浄は効果があるか](https://motorlab-tw.github.io/ja/benchmarks/does-washing-a-motor-work/): 洗浄前後の実測結果
+- [慣らしはいつ止めるべきか](https://motorlab-tw.github.io/ja/benchmarks/when-to-stop-motor-break-in/): 長時間連続運転の実測結果
+- [死んだモーターは救えるか](https://motorlab-tw.github.io/ja/benchmarks/revive-dead-motor-electric-shock/): 修復を試みた実測結果
+- [AI スマート慣らし前後の実測](https://motorlab-tw.github.io/ja/benchmarks/ai-smart-break-in-before-after/): 慣らし前後の回転数とトルクの比較
+
+## 他の言語
+
+- [繁體中文](https://motorlab-tw.github.io/): 本サイトの繁体字中国語版
+- [English](https://motorlab-tw.github.io/en/): 本サイトの英語版

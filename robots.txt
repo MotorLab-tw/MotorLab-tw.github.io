@@ -17,6 +17,20 @@ User-agent: DuckDuckBot
 Allow: /
 Disallow: /counter/
 
+# AI 助理的「搜尋／引用」用爬蟲明確列出(規則與通則相同,只是點名)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: Applebot
+User-agent: Amzn-SearchBot
+User-agent: meta-webindexer
+Allow: /
+Disallow: /counter/
+
 # 其餘爬蟲通則
 User-agent: *
 Allow: /

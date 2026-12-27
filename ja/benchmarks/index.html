@@ -6,7 +6,7 @@
 <meta content="ja" http-equiv="Content-Language"/>
 <title>タミヤ Mini 4WD® モーター規格対照 | MotorLab</title>
 <meta content="タミヤ Mini 4WD® モーターの公式スペック速査と慣らし戦略対照表 — 主要 8 種モーター + 全 15 種 PRO・標準シリーズの RPM、トルク、電流、公式競技ルールを網羅。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="タミヤ ミニ四駆 モーター 規格, Mini 4WD PRO モーター, モーター ベンチマーク, ハイパーダッシュ PRO, プラズマダッシュ, スプリントダッシュ, Tamiya Mini 4WD motor specs, Mini 4WD PRO motors, motor benchmarks, Hyper-Dash PRO, Plasma-Dash, Sprint-Dash, Tamiya motor comparison" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/ja/benchmarks/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -1997,12 +2056,13 @@
   "url": "https://motorlab-tw.github.io/ja/benchmarks/",
   "isPartOf": {
     "@type": "WebSite",
+    "@id": "https://motorlab-tw.github.io/#website",
     "name": "MotorLab.tw",
     "url": "https://motorlab-tw.github.io/"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 6,
+    "numberOfItems": 8,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2019,24 +2079,36 @@
       {
         "@type": "ListItem",
         "position": 3,
+        "url": "https://motorlab-tw.github.io/ja/benchmarks/fastest-tamiya-mini-4wd-motor/",
+        "name": "ミニ四駆モーターの最強はどれ？公式スペックで見る速い順とおすすめの選び方"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://motorlab-tw.github.io/ja/benchmarks/tamiya-motor-vs-comparison/",
+        "name": "ミニ四駆モーター比較：よくある 7 組の違いを公式スペックで整理"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "url": "https://motorlab-tw.github.io/ja/benchmarks/when-to-stop-motor-break-in/",
         "name": "回すほど速くなるのは慣らし失敗のサイン?寿命まで 12 時間回してみた"
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 6,
         "url": "https://motorlab-tw.github.io/ja/benchmarks/does-washing-a-motor-work/",
         "name": "モーター洗浄は効果ある?11 時間の実測"
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 7,
         "url": "https://motorlab-tw.github.io/ja/benchmarks/revive-dead-motor-electric-shock/",
         "name": "引退して死んだモーターは救える?電気ショック修復実験"
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 8,
         "url": "https://motorlab-tw.github.io/ja/benchmarks/ai-smart-break-in-before-after/",
         "name": "AI スマート慣らしの前後で何が変わった?新品モーター 1 個の前後比較実測"
       }
@@ -2066,13 +2138,14 @@
     }
   ]
 }</script></head>
-<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/ja/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/ja/">← ホームへ戻る</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/ja/">ホーム</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/ja/#guides">ナレッジベース</a><span class="sep">/</span><span class="current">ベンチマーク</span></nav><div class="hub-header"><h1>ベンチマーク</h1><p class="hub-lead">タミヤ Mini 4WD モーターの公式仕様とベンチマーク対照。シャーシタイプとコース特性に応じたモーター選びに。</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g3.tag">REFERENCE · モーター速査</span><h3 data-i18n="g3.title">タミヤ主要モーター特性と慣らし戦略対照表</h3><p class="guide-lead" data-i18n="g3.lead">モーターによって設計用途・回転数・トルク特性が異なるため、慣らし方法も当然変わります。タミヤ主要 8 モーターの公式仕様と推奨慣らし戦略をまとめました。</p><a class="guide-card-link" href="/ja/guides/tamiya-motor-specs/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g9.tag">REFERENCE · 全モーター速査</span><h3 data-i18n="g9.title">タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)</h3><p class="guide-lead" data-i18n="g9.lead">タミヤ(TAMIYA, INC.)が現在展開している Mini 4WD® モーターは合計 15 種、<strong>Mini 4WD 標準シリーズ 9 種(片軸)</strong>と <strong>Mini 4WD PRO シリーズ 6 種(両軸)</strong>を網羅します。本対照表は公式公表の RPM、トルク(mN·m)、電流(A)スペックを整理し、競技ルールでの使用制限を注記。シャーシタイプとコース特性に応じたモーター選びにご活用ください。</p><a class="guide-card-link" href="/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g17.tag">BENCHMARK · 15 機種テスト序章</span><h3 data-i18n="g17.title">回すほど速くなるのは慣らし失敗のサイン?寿命まで 12 時間回してみた</h3><p class="guide-lead" data-i18n="g17.lead">ワンタップで、機械が自分で慣らし、自分で測り、<strong>仕上がったら自動停止</strong>。なぜ「ちょうどいい」と言い切れるのか?新品の Mach-Dash PRO 1 個を<strong>連続 12 時間・550 万回転以上</strong>、新品から引退までわざと回し続けて、止めるべき点を探したからです。このページに形容詞はありません。あの実験の実データだけ:慣らしの利得はどこで終わり、慣らしすぎの代償はどこから始まるのか——そしてスマート慣らしがその間でどう止めるのか。そして本記事は<strong>タミヤ 15 機種・同一条件実測</strong>シリーズの序章です:この実験で方法と測定軸を定め、ここから同じ条件で 15 機種を 1 つずつ測っていきます。</p><a class="guide-card-link" href="/ja/benchmarks/when-to-stop-motor-break-in/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g18.tag">BENCHMARK · 劣化の分解</span><h3 data-i18n="g18.title">モーター洗浄は効果ある?洗浄後 11 時間の実測</h3><p class="guide-lead" data-i18n="g18.lead">使い込んだモーターを溶剤で洗うと、回転数も数値も本当に良くなる——だがそれは若返りか、それとも一時的な回光返照か?寿命テストを終えて劣化した Mach-Dash PRO を、洗浄直後に測定し、同じ測定一式で <strong>11 時間</strong>連続運転しました。答えは明快:<strong>汚れは戻り、摩耗した部品は戻らない</strong>——この 2 つを初めてデータで分離しました。本記事は 12 時間慣らしすぎ実験 の後続テストです。</p><a class="guide-card-link" href="/ja/benchmarks/does-washing-a-motor-work/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g19.tag">BENCHMARK · 電気ショック修復</span><h3 data-i18n="g19.title">死んだミニ四駆モーターは救える?電気ショック修復実験</h3><p class="guide-lead" data-i18n="g19.lead">引退して磁力が抜けたマッハダッシュPRO は、まだ救えるのか?MotorLab ＋ 外部電源で一度「電気ショック修復」をかけた——産業用<strong>可変磁束メモリーモーター VFMM</strong>(電流パルスで再着磁する)の原理を、ミニ四駆モーターで実測。結果は面白い:<strong>磁力は充て直せる(可逆)、摩耗は戻せない(不可逆)</strong>。本記事は モーター洗浄実験 の続きで、同じ引退サンプルをさらに一歩進めたものです。</p><a class="guide-card-link" href="/ja/benchmarks/revive-dead-motor-electric-shock/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g20.tag">BENCHMARK · 慣らし前後の実測</span><h3 data-i18n="g20.title">AI スマート慣らしの前後で何が変わった?新品モーター 1 個の前後比較実測</h3><p class="guide-lead" data-i18n="g20.lead">新品 Mach-Dash PRO 1 個:慣らし前に一度測定 → <strong>AI スマート慣らし(46 分、完了で自動停止)</strong> → 冷ましてから再測定——<strong>同一個体の前後比較</strong>。</p><a class="guide-card-link" href="/ja/benchmarks/ai-smart-break-in-before-after/">全文を読む →</a></article></div></div></main><footer>
+<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/ja/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/ja/">← ホームへ戻る</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/ja/">ホーム</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/ja/#guides">ナレッジベース</a><span class="sep">/</span><span class="current">ベンチマーク</span></nav><div class="hub-header"><h1>ベンチマーク</h1><p class="hub-lead">タミヤ Mini 4WD モーターの公式仕様とベンチマーク対照。シャーシタイプとコース特性に応じたモーター選びに。</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g3.tag">REFERENCE · モーター速査</span><h3 data-i18n="g3.title">タミヤ主要モーター特性と慣らし戦略対照表</h3><p class="guide-lead" data-i18n="g3.lead">モーターによって設計用途・回転数・トルク特性が異なるため、慣らし方法も当然変わります。タミヤ主要 8 モーターの公式仕様と推奨慣らし戦略をまとめました。</p><a class="guide-card-link" href="/ja/guides/tamiya-motor-specs/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g9.tag">REFERENCE · 全モーター速査</span><h3 data-i18n="g9.title">タミヤ Mini 4WD® 全 15 種モーター規格対照表(PRO シリーズ含む)</h3><p class="guide-lead" data-i18n="g9.lead">タミヤ(TAMIYA, INC.)が現在展開している Mini 4WD® モーターは合計 15 種、<strong>Mini 4WD 標準シリーズ 9 種(片軸)</strong>と <strong>Mini 4WD PRO シリーズ 6 種(両軸)</strong>を網羅します。本対照表は公式公表の RPM、トルク(mN·m)、電流(A)スペックを整理し、競技ルールでの使用制限を注記。シャーシタイプとコース特性に応じたモーター選びにご活用ください。</p><a class="guide-card-link" href="/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g21.tag">BENCHMARK · 速い順</span><h3 data-i18n="g21.title">ミニ四駆モーターの最強はどれ？公式スペックで見る速い順とおすすめの選び方</h3><p class="guide-lead" data-i18n="g21.lead">タミヤが公表している回転数だけで見ると、<strong>片軸モーターで最も速いのはプラズマダッシュモーター（25,000～28,000r/min）</strong>です。ただし、タミヤの商品ページには公認レースでは使用できないと明記されています。公認競技会規則に名前が挙がっている片軸モーターの中で最も回転数が高いのは<strong>スプリントダッシュモーター（20,700～27,200r/min）</strong>、<strong>両軸（PRO）ではマッハダッシュモーターPRO（20,000～24,500r/min）</strong>です。</p><a class="guide-card-link" href="/ja/benchmarks/fastest-tamiya-mini-4wd-motor/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g22.tag">BENCHMARK · モーター比較</span><h3 data-i18n="g22.title">ミニ四駆モーター比較：よくある 7 組の違いを公式スペックで整理</h3><p class="guide-lead" data-i18n="g22.lead">2 つのタミヤ製モーターを比べるとき、いちばん確かな出発点はタミヤが公表している 3 つの数字、回転数・推奨負荷トルク・消費電流です。ここでは、よく聞かれる 7 組を 2 つずつ並べ、タミヤ自身の説明と、ひとことの結論を添えました。</p><a class="guide-card-link" href="/ja/benchmarks/tamiya-motor-vs-comparison/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g17.tag">BENCHMARK · 15 機種テスト序章</span><h3 data-i18n="g17.title">回すほど速くなるのは慣らし失敗のサイン?寿命まで 12 時間回してみた</h3><p class="guide-lead" data-i18n="g17.lead">ワンタップで、機械が自分で慣らし、自分で測り、<strong>仕上がったら自動停止</strong>。なぜ「ちょうどいい」と言い切れるのか?新品の Mach-Dash PRO 1 個を<strong>連続 12 時間・550 万回転以上</strong>、新品から引退までわざと回し続けて、止めるべき点を探したからです。このページに形容詞はありません。あの実験の実データだけ:慣らしの利得はどこで終わり、慣らしすぎの代償はどこから始まるのか——そしてスマート慣らしがその間でどう止めるのか。そして本記事は<strong>タミヤ 15 機種・同一条件実測</strong>シリーズの序章です:この実験で方法と測定軸を定め、ここから同じ条件で 15 機種を 1 つずつ測っていきます。</p><a class="guide-card-link" href="/ja/benchmarks/when-to-stop-motor-break-in/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g18.tag">BENCHMARK · 劣化の分解</span><h3 data-i18n="g18.title">モーター洗浄は効果ある?洗浄後 11 時間の実測</h3><p class="guide-lead" data-i18n="g18.lead">使い込んだモーターを溶剤で洗うと、回転数も数値も本当に良くなる——だがそれは若返りか、それとも一時的な回光返照か?寿命テストを終えて劣化した Mach-Dash PRO を、洗浄直後に測定し、同じ測定一式で <strong>11 時間</strong>連続運転しました。答えは明快:<strong>汚れは戻り、摩耗した部品は戻らない</strong>——この 2 つを初めてデータで分離しました。本記事は 12 時間慣らしすぎ実験 の後続テストです。</p><a class="guide-card-link" href="/ja/benchmarks/does-washing-a-motor-work/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g19.tag">BENCHMARK · 電気ショック修復</span><h3 data-i18n="g19.title">死んだミニ四駆モーターは救える?電気ショック修復実験</h3><p class="guide-lead" data-i18n="g19.lead">引退して磁力が抜けたマッハダッシュPRO は、まだ救えるのか?MotorLab ＋ 外部電源で一度「電気ショック修復」をかけた——産業用<strong>可変磁束メモリーモーター VFMM</strong>(電流パルスで再着磁する)の原理を、ミニ四駆モーターで実測。結果は面白い:<strong>磁力は充て直せる(可逆)、摩耗は戻せない(不可逆)</strong>。本記事は モーター洗浄実験 の続きで、同じ引退サンプルをさらに一歩進めたものです。</p><a class="guide-card-link" href="/ja/benchmarks/revive-dead-motor-electric-shock/">全文を読む →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g20.tag">BENCHMARK · 慣らし前後の実測</span><h3 data-i18n="g20.title">AI スマート慣らしの前後で何が変わった?新品モーター 1 個の前後比較実測</h3><p class="guide-lead" data-i18n="g20.lead">新品 Mach-Dash PRO 1 個:慣らし前に一度測定 → <strong>AI スマート慣らし(46 分、完了で自動停止)</strong> → 冷ましてから再測定——<strong>同一個体の前後比較</strong>。</p><a class="guide-card-link" href="/ja/benchmarks/ai-smart-break-in-before-after/">全文を読む →</a></article></div></div></main><footer>
 <div class="container">
 <div class="footer-trademark" data-i18n="footer.trademark">「Mini 4WD」<sup>®</sup> および「ミニ四駆」<sup>®</sup> は株式会社タミヤ（TAMIYA, INC.）の登録商標です（日本商標登録番号 第 2168392 号）。MotorLab は独立系スタジオであり、株式会社タミヤとは一切の関連がなく、その許諾・協賛・推奨も受けていません。本サイトでの当該名称への言及は、製品の適用範囲を示す目的のみで行われており、すべての商標権は各権利者に帰属します。測定データと方法論は、著者自身の経験と実機による実測に基づいて作成されています。多言語版は AI 支援による翻訳です。</div>
 <div class="footer-inner">
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/ja/verify/">正規品認証</a>
+        · <a data-i18n="footer.about" href="/ja/about/">MotorLab とは</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

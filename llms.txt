@@ -1,0 +1,92 @@
+# MotorLab
+
+> MotorLab is a precision motor break-in and diagnostic system built for Mini 4WD® enthusiasts, available in two editions, M1 and PRO. This is the official MotorLab website: product information, the user manual, Mini 4WD motor break-in guides, test articles and a Tamiya motor spec chart. The site is published in Traditional Chinese (site root), English (/en/) and Japanese (/ja/).
+
+MotorLab is an independent studio. It is not affiliated with, authorized by, or sponsored by TAMIYA, INC. "Mini 4WD"® and "ミニ四駆"® are registered trademarks of TAMIYA, INC.
+
+Key facts, as published on this site:
+
+- Who: MotorLab is an independent studio based in Taiwan, founded in 2026.
+- What it is: a desktop hardware device (160 × 81 × 90 mm) for breaking in and testing Mini 4WD motors. It is a compatible third-party testing device, not a Tamiya product.
+- Editions: M1 and PRO are the same hardware with two license tiers. Both include the motor break-in program, motor characterization, the single-stage motor test, the bearing resistance test and the brush contact stability test. AI Smart Break-In, AI Torque Prediction and the AI Motor Health Manager are PRO only.
+- Operation: the device hosts its own WiFi hotspot and web interface, so it is operated from a phone, tablet or laptop browser without installing any app. The interface is available in Traditional Chinese, English and Japanese.
+- Status: in final pre-release. A limited first batch is planned for the first half of 2027, and purchase-interest registration is open on the interest survey page.
+- Tamiya motor figures quoted on this site are Tamiya's published values; Tamiya's own official figures take precedence.
+
+This file covers the whole site and lists the Traditional Chinese pages in full. The English pages are indexed at /en/llms.txt and the Japanese pages at /ja/llms.txt; the most useful pages in those two languages are also listed at the end of this file.
+
+**繁體中文摘要**
+
+MotorLab 是為 Mini 4WD®（迷你四驅車）玩家打造的精密馬達磨合與測試系統，由位於台灣、2026 年成立的獨立工作室開發，與株式会社タミヤ（TAMIYA, INC.）無任何關聯。同一台機器分 M1 與 PRO 兩個版本；機器內建 WiFi 熱點與網頁操作介面，用手機、平板或筆電的瀏覽器操作，不必安裝 App。預計 2027 上半年限量首批發售。
+
+**日本語の概要**
+
+MotorLab は Mini 4WD®（ミニ四駆）プレイヤーのために設計された精密モーター慣らし・測定システムです。台湾に拠点を置く独立系スタジオ（2026 年設立）が開発しており、株式会社タミヤ（TAMIYA, INC.）とは一切関係ありません。同一の本体に M1 と PRO の 2 エディションがあり、本体内蔵の WiFi ホットスポットと Web 操作インターフェースを使って、スマホ・タブレット・ノート PC のブラウザから操作します（アプリのインストール不要）。2027 年上半期に限定初回ロットで発売予定です。
+
+## 產品
+
+- [MotorLab 首頁](https://motorlab-tw.github.io/): 產品是什麼、十八項功能、M1 與 PRO 版本對比、技術規格、韌體更新日誌、聯絡方式
+- [MotorLab 是什麼？品牌與產品基本資料](https://motorlab-tw.github.io/about/): 官方的品牌與產品說明、版本、發售時程、聯絡方式與官方帳號
+- [使用者手冊](https://motorlab-tw.github.io/docs/user-manual/): 圖解操作說明，含安全須知、連線、磨合、測試、歷史紀錄、系統設定、安全與保護、常見問題
+- [商品外觀](https://motorlab-tw.github.io/system/product-design/): 機身外觀與尺寸
+- [線上操作體驗](https://motorlab-tw.github.io/demo/): 在瀏覽器試用操作介面（資料為示意，非實測）
+- [意向調查・限量首批](https://motorlab-tw.github.io/presale/): 預計發售時間與購買意向登記
+- [全球馬達磨合資料庫](https://motorlab-tw.github.io/lab/): 使用者上傳的磨合紀錄，可瀏覽與下載
+
+## 田宮馬達規格
+
+- [田宮 Mini 4WD® 全 15 款馬達規格對照表](https://motorlab-tw.github.io/benchmarks/tamiya-mini-4wd-motor-specs-list/): 田宮官方公布的轉速、扭力、電流規格，含 PRO 雙軸 6 款與單軸 9 款，並標註官方比賽的使用限制
+- [田宮主流馬達規格與磨合策略對照表](https://motorlab-tw.github.io/guides/tamiya-motor-specs/): 常見型號的特性與玩家俗稱對照
+- [田宮四驅車馬達哪一顆最快](https://motorlab-tw.github.io/benchmarks/fastest-tamiya-mini-4wd-motor/): 單軸 9 款與雙軸 6 款，依田宮官方公布的轉速由高到低排列
+- [田宮四驅車馬達 A vs B：7 組常見比較](https://motorlab-tw.github.io/benchmarks/tamiya-motor-vs-comparison/): 七組常被拿來比較的馬達，用田宮官方數值並排對照
+
+## 馬達磨合教學
+
+- [教學總覽](https://motorlab-tw.github.io/guides/): 馬達磨合與調校教學系列的目錄
+- [四驅車馬達磨合完全指南](https://motorlab-tw.github.io/guides/motor-break-in-guide/): 磨合的原理與實作步驟
+- [磨合馬達的 5 個常見錯誤](https://motorlab-tw.github.io/guides/motor-break-in-mistakes/): 常見錯誤與正確做法
+- [磨馬達要磨多久](https://motorlab-tw.github.io/guides/motor-break-in-resistance-curve/): 磨合過程中馬達狀態的變化
+- [洗馬達 vs 磨合馬達](https://motorlab-tw.github.io/guides/motor-wash-vs-break-in/): 兩者的差別與使用時機
+- [導電油磨馬達真的有效嗎](https://motorlab-tw.github.io/guides/conductive-oil-motor-break-in/): 導電油讓轉速升高的原因與注意事項
+- [控速 vs 控壓](https://motorlab-tw.github.io/guides/motor-break-in-speed-vs-voltage/): 磨合時固定轉速與固定電壓的差別
+- [磨馬達與比賽勝負](https://motorlab-tw.github.io/guides/racing-motor-break-in/): 磨合對競賽表現的影響
+
+## 馬達保養與故障排除
+
+- [馬達變慢、沒力了？5 個原因與對策](https://motorlab-tw.github.io/guides/motor-slow-causes-fixes/): 馬達變慢的常見原因與處理方式
+- [四驅車馬達衰退的 8 個徵兆](https://motorlab-tw.github.io/guides/motor-degradation-signs/): 馬達老化的徵兆與何時該換
+
+## 選馬達與比賽
+
+- [四驅車軌道分析與馬達選型](https://motorlab-tw.github.io/guides/track-analysis-motor-selection/): 高速軌、技術軌、立體軌各適合哪種馬達
+- [四驅車為什麼會飛車](https://motorlab-tw.github.io/guides/crash-risk-trigger-model/): 飛車的成因分類
+- [四驅車競技進階技巧](https://motorlab-tw.github.io/guides/racing-prep-techniques/): 比賽前的準備細節
+- [Plasma-Dash、Ultra-Dash 與田宮官方賽規則](https://motorlab-tw.github.io/guides/plasma-dash-ultra-dash-official-race-rules/): 田宮公認競技會規則的馬達條文原文，以及 15 款馬達哪些能用
+
+## 實測文章
+
+- [效能對比總覽](https://motorlab-tw.github.io/benchmarks/): 規格對照與實測文章的目錄
+- [洗馬達有用嗎](https://motorlab-tw.github.io/benchmarks/does-washing-a-motor-work/): 洗馬達前後的實測結果
+- [磨合何時該停](https://motorlab-tw.github.io/benchmarks/when-to-stop-motor-break-in/): 長時間連續運轉的實測結果
+- [退役馬達還有救嗎](https://motorlab-tw.github.io/benchmarks/revive-dead-motor-electric-shock/): 修復嘗試的實測結果
+- [AI 智慧磨合前後實測](https://motorlab-tw.github.io/benchmarks/ai-smart-break-in-before-after/): 磨合前後的轉速與扭力對照
+
+## English
+
+- [MotorLab home (English)](https://motorlab-tw.github.io/en/): what the product is, its eighteen functions, M1 vs PRO comparison, specifications, firmware release notes, contact
+- [What Is MotorLab? Brand and Product Facts](https://motorlab-tw.github.io/en/about/): official brand and product facts, editions, release status, contact and official accounts
+- [User manual (English)](https://motorlab-tw.github.io/en/docs/user-manual/): illustrated operating guide
+- [Tamiya Mini 4WD motor chart: all 15 motors](https://motorlab-tw.github.io/en/benchmarks/tamiya-mini-4wd-motor-specs-list/): Tamiya's published RPM, torque and current figures
+- [How to break in a Tamiya Mini 4WD motor](https://motorlab-tw.github.io/en/guides/motor-break-in-guide/): principles and step-by-step practice
+- [Interactive Demo](https://motorlab-tw.github.io/en/demo/): try the operating interface in a browser (sample data, not real measurements)
+- [Interest survey · limited first batch](https://motorlab-tw.github.io/en/presale/): planned release window and purchase-interest registration
+
+## 日本語
+
+- [MotorLab ホーム（日本語）](https://motorlab-tw.github.io/ja/): 製品の概要、18 の機能、M1 と PRO の比較、技術仕様、ファームウェア更新履歴、お問い合わせ
+- [MotorLab とは？ブランドと製品の基本情報](https://motorlab-tw.github.io/ja/about/): 公式のブランド・製品情報、エディション、発売予定、連絡先、公式アカウント
+- [ユーザーマニュアル（日本語）](https://motorlab-tw.github.io/ja/docs/user-manual/): 図解の操作ガイド
+- [タミヤ Mini 4WD® 全 15 種モーター規格対照表](https://motorlab-tw.github.io/ja/benchmarks/tamiya-mini-4wd-motor-specs-list/): タミヤ公表の回転数・トルク・電流
+- [Mini 4WD モーター慣らし完全ガイド](https://motorlab-tw.github.io/ja/guides/motor-break-in-guide/): 慣らしの原理と実践手順
+- [オンライン操作体験](https://motorlab-tw.github.io/ja/demo/): ブラウザで操作画面を試せます（データは見本で、実測値ではありません）
+- [意向調査・限定初回ロット](https://motorlab-tw.github.io/ja/presale/): 発売予定時期と購入意向の登録

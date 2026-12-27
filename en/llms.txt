@@ -1,0 +1,69 @@
+# MotorLab
+
+> MotorLab is a precision motor break-in and diagnostic system built for Mini 4WD® enthusiasts, available in two editions, M1 and PRO. This is the English edition of the official MotorLab website: product information, the user manual, Mini 4WD motor break-in guides, test articles and a Tamiya motor spec chart.
+
+MotorLab is an independent studio. It is not affiliated with, authorized by, or sponsored by TAMIYA, INC. "Mini 4WD"® and "ミニ四駆"® are registered trademarks of TAMIYA, INC.
+
+Key facts, as published on this site:
+
+- Who: MotorLab is an independent studio based in Taiwan, founded in 2026.
+- What it is: a desktop hardware device (160 × 81 × 90 mm) for breaking in and testing Mini 4WD motors. It is a compatible third-party testing device, not a Tamiya product.
+- Editions: M1 and PRO are the same hardware with two license tiers. Both include the motor break-in program, motor characterization, the single-stage motor test, the bearing resistance test and the brush contact stability test. AI Smart Break-In, AI Torque Prediction and the AI Motor Health Manager are PRO only.
+- Operation: the device hosts its own WiFi hotspot and web interface, so it is operated from a phone, tablet or laptop browser without installing any app. The interface is available in Traditional Chinese, English and Japanese.
+- Status: in final pre-release. A limited first batch is planned for the first half of 2027, and purchase-interest registration is open on the interest survey page.
+- Tamiya motor figures quoted on this site are Tamiya's published values; Tamiya's own official figures take precedence.
+
+This file covers the English pages under /en/. The same content is published in Traditional Chinese at the site root and in Japanese under /ja/.
+
+## Product
+
+- [MotorLab home](https://motorlab-tw.github.io/en/): what the product is, its eighteen functions, M1 vs PRO comparison, specifications, firmware release notes, contact
+- [What Is MotorLab? Brand and Product Facts](https://motorlab-tw.github.io/en/about/): official brand and product facts, editions, release status, contact and official accounts
+- [User manual](https://motorlab-tw.github.io/en/docs/user-manual/): illustrated operating guide covering safety instructions, connection, break-in, testing, history, settings, safety and protection, and FAQ
+- [Hardware design](https://motorlab-tw.github.io/en/system/product-design/): exterior and dimensions
+- [Interactive Demo](https://motorlab-tw.github.io/en/demo/): try the operating interface in a browser (sample data, not real measurements)
+- [Interest survey · limited first batch](https://motorlab-tw.github.io/en/presale/): planned release window and purchase-interest registration
+- [Global motor break-in data library](https://motorlab-tw.github.io/en/lab/): break-in records uploaded by users, to browse and download
+
+## Tamiya motor specs
+
+- [Tamiya Mini 4WD motor chart: all 15 motors](https://motorlab-tw.github.io/en/benchmarks/tamiya-mini-4wd-motor-specs-list/): Tamiya's published RPM, torque and current figures for the 6 double-shaft PRO motors and 9 single-shaft motors, with race-compliance notes
+- [Which Tamiya Mini 4WD motor to use](https://motorlab-tw.github.io/en/guides/tamiya-motor-specs/): speed-type vs torque-type motors and what each suits
+- [What is the fastest Tamiya Mini 4WD motor?](https://motorlab-tw.github.io/en/benchmarks/fastest-tamiya-mini-4wd-motor/): the 9 single-shaft and 6 double-shaft motors ordered by Tamiya's published RPM
+- [7 Tamiya motor matchups by the official numbers](https://motorlab-tw.github.io/en/benchmarks/tamiya-motor-vs-comparison/): seven commonly compared pairs set side by side using Tamiya's published figures
+
+## Motor break-in guides
+
+- [Guides index](https://motorlab-tw.github.io/en/guides/): list of the motor break-in and tuning guides
+- [How to break in a Tamiya Mini 4WD motor](https://motorlab-tw.github.io/en/guides/motor-break-in-guide/): principles and step-by-step practice
+- [5 break-in mistakes](https://motorlab-tw.github.io/en/guides/motor-break-in-mistakes/): common mistakes and what to do instead
+- [How long to break in a motor](https://motorlab-tw.github.io/en/guides/motor-break-in-resistance-curve/): how a motor changes over the course of break-in
+- [Motor wash vs break-in](https://motorlab-tw.github.io/en/guides/motor-wash-vs-break-in/): the difference and when to do each
+- [Does conductive oil help break-in](https://motorlab-tw.github.io/en/guides/conductive-oil-motor-break-in/): why conductive oil raises RPM, and cautions
+- [Fixed speed vs fixed voltage](https://motorlab-tw.github.io/en/guides/motor-break-in-speed-vs-voltage/): two ways to run a break-in
+- [Break-in and race results](https://motorlab-tw.github.io/en/guides/racing-motor-break-in/): how break-in affects competitive performance
+
+## Motor care and troubleshooting
+
+- [Mini 4WD motor got slow: 5 causes and fixes](https://motorlab-tw.github.io/en/guides/motor-slow-causes-fixes/): common causes of a slow motor and how to deal with them
+- [8 signs a Mini 4WD motor is dying](https://motorlab-tw.github.io/en/guides/motor-degradation-signs/): signs of wear and when to wash or retire a motor
+
+## Motor choice and racing
+
+- [Track analysis and motor selection](https://motorlab-tw.github.io/en/guides/track-analysis-motor-selection/): which motor suits speed, technical and 3D tracks
+- [Why Mini 4WD cars crash](https://motorlab-tw.github.io/en/guides/crash-risk-trigger-model/): categories of causes for leaving the track
+- [Advanced racing preparation](https://motorlab-tw.github.io/en/guides/racing-prep-techniques/): preparation details before a race
+- [Plasma-Dash, Ultra-Dash and official Tamiya race rules](https://motorlab-tw.github.io/en/guides/plasma-dash-ultra-dash-official-race-rules/): the motor clause of Tamiya's Official Mini 4WD Race Regulations and which of the 15 motors it allows
+
+## Test articles
+
+- [Benchmarks index](https://motorlab-tw.github.io/en/benchmarks/): list of the spec chart and test articles
+- [Does washing a motor work](https://motorlab-tw.github.io/en/benchmarks/does-washing-a-motor-work/): results before and after washing
+- [When to stop break-in](https://motorlab-tw.github.io/en/benchmarks/when-to-stop-motor-break-in/): results of a long continuous run
+- [Can a dead motor be revived](https://motorlab-tw.github.io/en/benchmarks/revive-dead-motor-electric-shock/): results of a repair attempt
+- [AI Smart Break-In before and after](https://motorlab-tw.github.io/en/benchmarks/ai-smart-break-in-before-after/): RPM and torque before and after break-in
+
+## Other languages
+
+- [繁體中文](https://motorlab-tw.github.io/): Traditional Chinese edition of this site
+- [日本語](https://motorlab-tw.github.io/ja/): Japanese edition of this site

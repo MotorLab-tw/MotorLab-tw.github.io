@@ -6,7 +6,7 @@
 <meta content="zh-TW" http-equiv="Content-Language"/>
 <title>為什麼磨馬達決定四驅車比賽勝負?競賽水準的磨合差距 | MotorLab</title>
 <meta content="從競賽角度看磨馬達:為什麼業餘馬達磨合方式在比賽中行不通、JCO 等大型賽事的實戰場景、健康指紋與成對配對的競技價值。把四驅車馬達準備從「手感」升級成可量化的「數據」,以及競賽級磨合實際可落地的關鍵思維與做法。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="四驅車比賽磨馬達, 馬達磨合 比賽, JCO 馬達準備, 馬達成對配對, 馬達健康指紋, MotorLab, Mini 4WD race motor break-in, competition motor preparation, Japan Cup motor selection, motor pair matching, motor health fingerprint, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/guides/racing-motor-break-in/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/guides/racing-motor-break-in/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-07-14",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/">← 回首頁</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/">首頁</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/#guides">教學</a><span class="sep">/</span><span class="current">比賽磨合的重要性</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g5.tag">GUIDE · 競賽脈絡</span>
-<h1 data-i18n="g5.title">為什麼磨馬達決定四驅車比賽勝負?競賽水準的磨合差距</h1><p class="guide-byline">編輯者:MotorLab Team</p><p class="guide-dates">發表 2026-05-22　·　更新 2026-07-14</p>
+<h1 data-i18n="g5.title">為什麼磨馬達決定四驅車比賽勝負?競賽水準的磨合差距</h1><p class="guide-byline">編輯者:MotorLab Team</p><p class="guide-dates">發表 2026-05-22　·　更新 2026-12-27</p>
 <p class="guide-lead" data-i18n="g5.lead">迷你四驅車比賽看似只是讓車跑完一圈,實際上 0.1 秒的差距就決定誰能上台。在這個微秒級的競爭裡,「馬達磨合」是大多數車手忽略、卻決定性影響成績的環節。本文從競賽角度切入,解釋為什麼業餘磨合方式在比賽中行不通、職業選手如何看待馬達準備。</p>
 <h2 data-i18n="g5.h1">為什麼業餘磨合在比賽中行不通</h2>
 <p data-i18n="g5.p1">「在水裡跑、用乾電池正反向、磨個 30 分鐘」是大多數車手的標準作法。這套方法在練習賽尚可接受,但搬到正式比賽就會出問題:</p>
@@ -2079,7 +2139,7 @@
 </ul>
 <p data-i18n="g5.p6">頂尖車手不會在賽事當天才挑馬達—他們在賽季開始前就建好整批馬達的「健康履歷」。</p>
 <h2 data-i18n="g5.h4">競賽車手對馬達的真正需求</h2>
-<p data-i18n="g5.p7">頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升、振動頻譜。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。</p>
+<p data-i18n="g5.p7">頂尖車手會為每顆馬達建立<strong>健康指紋(Health Fingerprint)</strong>—在標準環境下記錄電流曲線、轉速、溫升。後續任何時候都可以比對,精準判斷馬達狀態,而不是憑「跑起來覺得不對勁」。</p>
 <p data-i18n="g5.p8">更進階的玩法是<strong>成對配對(Pair Matching)</strong>:從多顆馬達中找出特性最接近的兩顆做為主備車,讓比賽中可以隨時換車而不影響戰術。這在 JCO 等大型賽事是普遍做法,但只有具備量測能力才可能達成。</p>
 <h2 data-i18n="g5.h5">從業餘到競賽:量化測試的價值</h2>
 <p data-i18n="g5.p9">升級的關鍵不是「換更貴的馬達」,而是「能驗證馬達狀態」。沒有量測,連自己的馬達是否磨好都不知道,遑論談戰術。</p>
@@ -2094,6 +2154,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/verify/">正版查驗</a>
+        · <a data-i18n="footer.about" href="/about/">關於 MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

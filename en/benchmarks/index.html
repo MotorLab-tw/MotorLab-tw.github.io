@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>Tamiya Mini 4WD® Motor Specs &amp; Benchmarks | MotorLab</title>
 <meta content="Quick-reference specs and benchmarks for Tamiya Mini 4WD motors: 8 mainstream models plus the full 15-motor PRO + standard lineup with RPM, torque and current." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="Tamiya Mini 4WD motor specs, Mini 4WD PRO motors, motor benchmarks, Hyper-Dash PRO, Plasma-Dash, Sprint-Dash, Tamiya motor comparison" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/benchmarks/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -1997,12 +2056,13 @@
   "url": "https://motorlab-tw.github.io/en/benchmarks/",
   "isPartOf": {
     "@type": "WebSite",
+    "@id": "https://motorlab-tw.github.io/#website",
     "name": "MotorLab.tw",
     "url": "https://motorlab-tw.github.io/"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 6,
+    "numberOfItems": 8,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -2019,24 +2079,36 @@
       {
         "@type": "ListItem",
         "position": 3,
+        "url": "https://motorlab-tw.github.io/en/benchmarks/fastest-tamiya-mini-4wd-motor/",
+        "name": "What Is the Fastest Tamiya Mini 4WD Motor? Official RPM, Fastest to Slowest"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://motorlab-tw.github.io/en/benchmarks/tamiya-motor-vs-comparison/",
+        "name": "Power-Dash vs Sprint-Dash, Mach-Dash PRO vs Hyper-Dash PRO and More: 7 Tamiya Motor Matchups by the Official Numbers"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "url": "https://motorlab-tw.github.io/en/benchmarks/when-to-stop-motor-break-in/",
         "name": "Faster the Longer You Run It — Or Already Damaged? A 12-Hour Nonstop Break-In"
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 6,
         "url": "https://motorlab-tw.github.io/en/benchmarks/does-washing-a-motor-work/",
         "name": "Does Washing a Motor Work? An 11-Hour Test"
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 7,
         "url": "https://motorlab-tw.github.io/en/benchmarks/revive-dead-motor-electric-shock/",
         "name": "Can a Dead, Retired Motor Be Saved? An Electric-Shock Repair Experiment"
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 8,
         "url": "https://motorlab-tw.github.io/en/benchmarks/ai-smart-break-in-before-after/",
         "name": "AI Smart Break-in, Before & After: A Back-to-Back Test on One Brand-New Motor"
       }
@@ -2066,13 +2138,14 @@
     }
   ]
 }</script></head>
-<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Knowledge Base</a><span class="sep">/</span><span class="current">Benchmarks</span></nav><div class="hub-header"><h1>Benchmarks</h1><p class="hub-lead">Official specs and benchmarks for Mini 4WD motors. Pick the right motor for your chassis and course profile.</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g3.tag">REFERENCE · Motor Lookup</span><h3 data-i18n="g3.title">Which Tamiya Mini 4WD Motor to Use? Speed vs Torque &amp; Break-In</h3><p class="guide-lead" data-i18n="g3.lead">Different motors have different designs, RPMs, and torque characteristics — so break-in strategies should differ too. Quick reference for 8 mainstream Tamiya motors.</p><a class="guide-card-link" href="/en/guides/tamiya-motor-specs/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g9.tag">REFERENCE · Full Lineup</span><h3 data-i18n="g9.title">Tamiya Mini 4WD Motor Chart — All 15 Motors</h3><p class="guide-lead" data-i18n="g9.lead">Tamiya (TAMIYA, INC.) currently offers 15 Mini 4WD® motors total — <strong>9 standard single-shaft motors</strong> and <strong>6 Mini 4WD PRO double-shaft motors</strong>. This reference table compiles the official RPM, torque (mN·m) and current (A) specs, annotated with race-compliance notes, so you can pick the right motor for your chassis and course profile.</p><a class="guide-card-link" href="/en/benchmarks/tamiya-mini-4wd-motor-specs-list/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g17.tag">BENCHMARK · 15-Motor Test: Prologue</span><h3 data-i18n="g17.title">Faster the Longer You Run It — Or Already Damaged? A 12-Hour Nonstop Break-In</h3><p class="guide-lead" data-i18n="g17.lead">One tap and the machine breaks in, measures, and <strong>stops itself when the motor is done</strong>. How do we dare say "just right"? Because we took a brand-new Mach-Dash PRO and ground it for <strong>12 straight hours — over 5.5 million revolutions</strong> — from new all the way to retirement, just to find the point where you should stop. This page has no adjectives, only the real data from that experiment: where the gains of break-in end, where the cost of over-break-in begins — and how smart break-in stops you between the two. It is also the opening chapter of our <strong>15-motor, same-conditions test series</strong>: this experiment sets the method and the metrics; from here, we test all 15 Tamiya motors under identical conditions, one by one.</p><a class="guide-card-link" href="/en/benchmarks/when-to-stop-motor-break-in/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g18.tag">BENCHMARK · Decay Breakdown</span><h3 data-i18n="g18.title">Does Washing a Motor Work? An 11-Hour Test</h3><p class="guide-lead" data-i18n="g18.lead">Take a worn-out motor, clean it with solvent, and the RPM and readings really do improve — but is that youth restored, or just a last flicker? We took a decayed Mach-Dash PRO (fresh off a life test), measured it right after washing, then ran it <strong>11 hours</strong> straight on the same measurement suite. The answer is blunt: <strong>dirt comes back off, worn parts do not</strong> — and for the first time the two are split cleanly by data. This is a follow-up to the 12-hour over-break-in test.</p><a class="guide-card-link" href="/en/benchmarks/does-washing-a-motor-work/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g19.tag">BENCHMARK · Shock Repair</span><h3 data-i18n="g19.title">Can a Dead, Retired Motor Be Saved? An Electric-Shock Repair Experiment</h3><p class="guide-lead" data-i18n="g19.lead">Can a retired, magnet-drained Mach-Dash PRO be brought back? Using MotorLab + an external power supply, we gave it one "electric-shock repair" — borrowing the principle of the industrial <strong>Variable Flux Memory Motor (VFMM)</strong> (a current pulse re-magnetizes the magnet) and testing it on a Mini 4WD motor. The result is interesting: <strong>magnetism can be recharged (reversible), wear cannot (irreversible)</strong>. This is a follow-up to the motor-wash experiment, taking the same retired sample one step further.</p><a class="guide-card-link" href="/en/benchmarks/revive-dead-motor-electric-shock/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g20.tag">BENCHMARK · Break-in Before/After</span><h3 data-i18n="g20.title">AI Smart Break-in, Before &amp; After: A Back-to-Back Test on One Brand-New Motor</h3><p class="guide-lead" data-i18n="g20.lead">One brand-new Mach-Dash PRO: measured once before break-in → <strong>AI Smart Break-in (46 min, stops itself when done)</strong> → measured again once it had cooled down — <strong>same motor, back to back</strong>.</p><a class="guide-card-link" href="/en/benchmarks/ai-smart-break-in-before-after/">Read full article →</a></article></div></div></main><footer>
+<body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Knowledge Base</a><span class="sep">/</span><span class="current">Benchmarks</span></nav><div class="hub-header"><h1>Benchmarks</h1><p class="hub-lead">Official specs and benchmarks for Mini 4WD motors. Pick the right motor for your chassis and course profile.</p></div><div class="guides-grid"><article class="guide-article"><span class="guide-tag" data-i18n="g3.tag">REFERENCE · Motor Lookup</span><h3 data-i18n="g3.title">Which Tamiya Mini 4WD Motor to Use? Speed vs Torque &amp; Break-In</h3><p class="guide-lead" data-i18n="g3.lead">Different motors have different designs, RPMs, and torque characteristics — so break-in strategies should differ too. Quick reference for 8 mainstream Tamiya motors.</p><a class="guide-card-link" href="/en/guides/tamiya-motor-specs/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g9.tag">REFERENCE · Full Lineup</span><h3 data-i18n="g9.title">Tamiya Mini 4WD Motor Chart — All 15 Motors</h3><p class="guide-lead" data-i18n="g9.lead">Tamiya (TAMIYA, INC.) currently offers 15 Mini 4WD® motors total — <strong>9 standard single-shaft motors</strong> and <strong>6 Mini 4WD PRO double-shaft motors</strong>. This reference table compiles the official RPM, torque (mN·m) and current (A) specs, annotated with race-compliance notes, so you can pick the right motor for your chassis and course profile.</p><a class="guide-card-link" href="/en/benchmarks/tamiya-mini-4wd-motor-specs-list/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g21.tag">BENCHMARK · Fastest Motor</span><h3 data-i18n="g21.title">What Is the Fastest Tamiya Mini 4WD Motor? Official RPM, Fastest to Slowest</h3><p class="guide-lead" data-i18n="g21.lead">Going only by the RPM Tamiya publishes, <strong>the fastest single-shaft Mini 4WD motor is the Plasma-Dash (25,000–28,000 rpm)</strong>. Tamiya's own product page says it cannot be used in official races, though. Among the single-shaft motors named in the official race regulations, the fastest is the <strong>Sprint-Dash (20,700–27,200 rpm)</strong>, and <strong>the fastest double-shaft (PRO) motor is the Mach-Dash PRO (20,000–24,500 rpm)</strong>.</p><a class="guide-card-link" href="/en/benchmarks/fastest-tamiya-mini-4wd-motor/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g22.tag">BENCHMARK · Motor Matchups</span><h3 data-i18n="g22.title">Power-Dash vs Sprint-Dash, Mach-Dash PRO vs Hyper-Dash PRO and More: 7 Tamiya Motor Matchups by the Official Numbers</h3><p class="guide-lead" data-i18n="g22.lead">The most reliable starting point for comparing two Tamiya motors is the three figures Tamiya publishes: RPM, recommended load torque and current consumption. Below are the seven matchups racers ask about most. Each one lists the official numbers side by side, how Tamiya itself describes the motor, and a one-line verdict.</p><a class="guide-card-link" href="/en/benchmarks/tamiya-motor-vs-comparison/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g17.tag">BENCHMARK · 15-Motor Test: Prologue</span><h3 data-i18n="g17.title">Faster the Longer You Run It — Or Already Damaged? A 12-Hour Nonstop Break-In</h3><p class="guide-lead" data-i18n="g17.lead">One tap and the machine breaks in, measures, and <strong>stops itself when the motor is done</strong>. How do we dare say "just right"? Because we took a brand-new Mach-Dash PRO and ground it for <strong>12 straight hours — over 5.5 million revolutions</strong> — from new all the way to retirement, just to find the point where you should stop. This page has no adjectives, only the real data from that experiment: where the gains of break-in end, where the cost of over-break-in begins — and how smart break-in stops you between the two. It is also the opening chapter of our <strong>15-motor, same-conditions test series</strong>: this experiment sets the method and the metrics; from here, we test all 15 Tamiya motors under identical conditions, one by one.</p><a class="guide-card-link" href="/en/benchmarks/when-to-stop-motor-break-in/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g18.tag">BENCHMARK · Decay Breakdown</span><h3 data-i18n="g18.title">Does Washing a Motor Work? An 11-Hour Test</h3><p class="guide-lead" data-i18n="g18.lead">Take a worn-out motor, clean it with solvent, and the RPM and readings really do improve — but is that youth restored, or just a last flicker? We took a decayed Mach-Dash PRO (fresh off a life test), measured it right after washing, then ran it <strong>11 hours</strong> straight on the same measurement suite. The answer is blunt: <strong>dirt comes back off, worn parts do not</strong> — and for the first time the two are split cleanly by data. This is a follow-up to the 12-hour over-break-in test.</p><a class="guide-card-link" href="/en/benchmarks/does-washing-a-motor-work/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g19.tag">BENCHMARK · Shock Repair</span><h3 data-i18n="g19.title">Can a Dead, Retired Motor Be Saved? An Electric-Shock Repair Experiment</h3><p class="guide-lead" data-i18n="g19.lead">Can a retired, magnet-drained Mach-Dash PRO be brought back? Using MotorLab + an external power supply, we gave it one "electric-shock repair" — borrowing the principle of the industrial <strong>Variable Flux Memory Motor (VFMM)</strong> (a current pulse re-magnetizes the magnet) and testing it on a Mini 4WD motor. The result is interesting: <strong>magnetism can be recharged (reversible), wear cannot (irreversible)</strong>. This is a follow-up to the motor-wash experiment, taking the same retired sample one step further.</p><a class="guide-card-link" href="/en/benchmarks/revive-dead-motor-electric-shock/">Read full article →</a></article><article class="guide-article"><span class="guide-tag" data-i18n="g20.tag">BENCHMARK · Break-in Before/After</span><h3 data-i18n="g20.title">AI Smart Break-in, Before &amp; After: A Back-to-Back Test on One Brand-New Motor</h3><p class="guide-lead" data-i18n="g20.lead">One brand-new Mach-Dash PRO: measured once before break-in → <strong>AI Smart Break-in (46 min, stops itself when done)</strong> → measured again once it had cooled down — <strong>same motor, back to back</strong>.</p><a class="guide-card-link" href="/en/benchmarks/ai-smart-break-in-before-after/">Read full article →</a></article></div></div></main><footer>
 <div class="container">
 <div class="footer-trademark" data-i18n="footer.trademark">"Mini 4WD"<sup>®</sup> and "ミニ四駆"<sup>®</sup> are registered trademarks of TAMIYA, INC. (Japan Trademark Registration No. 2168392). MotorLab is an independent studio and has no affiliation with, authorization from, sponsorship by, or endorsement from TAMIYA, INC. References to these names on this site are made solely to indicate product compatibility. All trademark rights belong to their respective owners. Measurement data and methodology are produced by the author through hands-on experience and instrument testing; the multilingual versions are translated with AI assistance.</div>
 <div class="footer-inner">
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

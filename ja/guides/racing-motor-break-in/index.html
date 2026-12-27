@@ -6,7 +6,7 @@
 <meta content="ja" http-equiv="Content-Language"/>
 <title>なぜモーター慣らしが Mini 4WD レースの勝敗を決めるのか:競技レベルの慣らし格差 | MotorLab</title>
 <meta content="競技視点から:なぜアマチュア慣らし手法が本番で通用しないのか、JCO 等の主要大会での実戦シナリオ、ヘルスフィンガープリントとペアマッチングの競技価値。モーター準備を「感覚」から「データ」へ移行する鍵。" name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="ミニ四駆 レース モーター慣らし, 競技 モーター 準備, JCO モーター 選定, モーター ペアマッチング, ヘルスフィンガープリント, MotorLab, Mini 4WD race motor break-in, competition motor preparation, Japan Cup motor selection, motor pair matching, motor health fingerprint, MotorLab" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/ja/guides/racing-motor-break-in/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/ja/guides/racing-motor-break-in/"
   },
   "datePublished": "2026-05-22",
-  "dateModified": "2026-07-14",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/ja/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/ja/">← ホームへ戻る</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/ja/">ホーム</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/ja/#guides">ガイド</a><span class="sep">/</span><span class="current">レースにおける慣らしの重要性</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g5.tag">GUIDE · 競技視点</span>
-<h1 data-i18n="g5.title">なぜモーター慣らしが Mini 4WD レースの勝敗を決めるのか:競技レベルの慣らし格差</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-22　·　更新 2026-07-14</p>
+<h1 data-i18n="g5.title">なぜモーター慣らしが Mini 4WD レースの勝敗を決めるのか:競技レベルの慣らし格差</h1><p class="guide-byline">編集者:MotorLab Team</p><p class="guide-dates">公開 2026-05-22　·　更新 2026-12-27</p>
 <p class="guide-lead" data-i18n="g5.lead">Mini 4WD のレースは 0.1 秒で勝敗が決まる世界です。このコンマ秒の争いで、多くのレーサーが軽視しているにもかかわらず、決定的な差を生むのが「モーター慣らし」。本記事では競技視点から、なぜアマチュア手法が本番で通用しないのか、トップレーサーがどうモーターを準備しているのかを解説します。</p>
 <h2 data-i18n="g5.h1">アマチュア慣らしが本番で通用しない理由</h2>
 <p data-i18n="g5.p1">「水につけて回す」「乾電池で正逆 30 分」— これは多くのプレイヤーの標準手法です。練習走行ならまだしも、公式戦では問題が露呈します:</p>
@@ -2079,7 +2139,7 @@
 </ul>
 <p data-i18n="g5.p6">トップレーサーは大会当日にモーターを選ばない—シーズン開始前に在庫全数の「健康履歴」を構築しておきます。</p>
 <h2 data-i18n="g5.h4">競技レーサーが本当に必要としているもの</h2>
-<p data-i18n="g5.p7">トップレーサーは各モーターに<strong>ヘルスフィンガープリント(Health Fingerprint)</strong>を構築します—標準条件下での電流カーブ、RPM、温度上昇、振動スペクトルを記録。任意のタイミングで比較し、「なんとなく違和感がある」ではなく定量的に状態を判定できます。</p>
+<p data-i18n="g5.p7">トップレーサーは各モーターに<strong>ヘルスフィンガープリント(Health Fingerprint)</strong>を構築します—標準条件下での電流カーブ、RPM、温度上昇を記録。任意のタイミングで比較し、「なんとなく違和感がある」ではなく定量的に状態を判定できます。</p>
 <p data-i18n="g5.p8">さらに進んだ手法が<strong>ペアマッチング(Pair Matching)</strong>:複数モーターから特性が最も近い 2 個を選び、メイン・サブとしてレースで使用。途中の交換でも戦略を崩しません。JCO などの主要大会では一般的ですが、測定能力がなければ実現できません。</p>
 <h2 data-i18n="g5.h5">アマチュアから競技者へ:定量測定の価値</h2>
 <p data-i18n="g5.p9">ステップアップの鍵は「もっと高いモーターを買う」ではなく「モーターの状態を検証できる」こと。測定なしでは、自分のモーターが慣らし完了しているかすら判断できず、戦術を語る土台がありません。</p>
@@ -2094,6 +2154,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/ja/verify/">正規品認証</a>
+        · <a data-i18n="footer.about" href="/ja/about/">MotorLab とは</a>
 </div>
 <div class="mono">
         © 2026 MotorLab

@@ -78,6 +78,27 @@ SEO = {
         "og_desc": "Build a measurable health fingerprint for every Mini 4WD® motor. Eighteen professional tools: motor characterization, three-mode break-in, AI health management, AI torque prediction, bearing resistance analysis, brush contact scatter map, triple-layer safety protection, overheat lock and a global break-in data library.",
         "tw_title": "MotorLab — Mini 4WD® Motor Lab",
         "tw_desc": "Build a measurable health fingerprint for every Mini 4WD® motor",
+        # 首頁 SoftwareApplication.featureList:該語言 18 張功能卡的名稱(工單 #37-3a;功能卡改名要跟著改)
+        "ld_feature_list": [
+            "Motor Characterization",
+            "Motor Break-in Program",
+            "Motor Test Program",
+            "AI Motor Health Manager",
+            "AI Torque Prediction",
+            "AI Smart Break-In",
+            "Bearing Resistance Test",
+            "Brush Contact Stability",
+            "Records Management",
+            "Built-in Web Interface",
+            "OTA Update & Tamper Protection",
+            "Triple-Layer Safety Protection",
+            "Motor-Run Protection",
+            "Global Break-in Data Library",
+            "Custom Status Lighting",
+            "Overheat Lock Protection",
+            "Tamiya Motor Spec Lookup",
+            "Automatic measurement-condition consistency",
+        ],
         "ld_org_desc": "An R&D studio building precision motor break-in and testing systems for Mini 4WD® racers.",
         "ld_site_desc": "Official site of the MotorLab Mini 4WD® motor break-in and precision testing system.",
         "ld_app_desc": "Mini 4WD® motor break-in and precision testing system. Includes three break-in modes (voltage / speed Beta / AI smart), AI motor health management, AI torque prediction, bearing resistance analysis and the brush contact-stability test.",
@@ -89,6 +110,27 @@ SEO = {
         "og_desc": "すべての Mini 4WD® モーターに定量化できる健康指紋を。18 のプロ機能:モーター特性測定、慣らし 3 モード、AI 健康管理、AI トルク予測、ベアリング抵抗解析、ブラシ接触散布図、三層安全保護、高温ロック、グローバル慣らしデータ庫。",
         "tw_title": "MotorLab — Mini 4WD® Motor Lab",
         "tw_desc": "すべての Mini 4WD® モーターに定量化できる健康指紋を",
+        # 首頁 SoftwareApplication.featureList:該語言 18 張功能卡的名稱(工單 #37-3a;功能卡改名要跟著改)
+        "ld_feature_list": [
+            "モーター特性測定",
+            "モーター慣らしプログラム",
+            "モーターテストプログラム",
+            "AI スマートモーター健康管理",
+            "AI スマートトルク予測",
+            "AI スマート慣らし",
+            "ベアリング抵抗テスト",
+            "ブラシ接触安定テスト",
+            "履歴記録管理",
+            "内蔵 Web 操作インターフェース",
+            "オンライン更新と偽造防止機構",
+            "三層安全保護機構",
+            "モーター運転保護",
+            "グローバル モーター慣らしデータ庫",
+            "ステータスライトのカスタム表示",
+            "高温ロック保護",
+            "タミヤモーター規格早見",
+            "測定条件の自動一致化",
+        ],
         "ld_org_desc": "Mini 4WD® プレイヤーのための精密モーター慣らし・測定システムを開発するスタジオ。",
         "ld_site_desc": "MotorLab — Mini 4WD® モーター慣らし・精密測定システムの公式サイト。",
         "ld_app_desc": "Mini 4WD® モーター慣らし・精密測定システム。慣らし 3 モード、AI モーター健康管理、AI トルク予測、ベアリング抵抗解析、ブラシ接触安定診断を内蔵。",
@@ -115,7 +157,7 @@ FAQ = {
         },
         {
             "q": "什麼是閉迴路馬達特性分析?",
-            "a": "閉迴路馬達特性分析(closed-loop motor characterization)指系統能即時量測馬達狀態(電流、轉速、振動)並以回饋控制修正驅動參數,同時建立每顆馬達的特性指紋。MotorLab 即屬此類 Gen5 系統的參考實作。",
+            "a": "閉迴路馬達特性分析(closed-loop motor characterization)指系統能即時量測馬達狀態(電流、轉速、溫度)並以回饋控制修正驅動參數,同時建立每顆馬達的特性指紋。MotorLab 即屬此類 Gen5 系統的參考實作。",
         },
         {
             "q": "為什麼即時遙測對馬達磨合很重要?",
@@ -141,7 +183,7 @@ FAQ = {
         },
         {
             "q": "What is closed-loop motor characterization?",
-            "a": "Closed-loop motor characterization means the system measures motor state (current, RPM, vibration) in real time, uses feedback control to adjust drive parameters, and builds a per-motor performance fingerprint. MotorLab is a reference Gen5 implementation of this category.",
+            "a": "Closed-loop motor characterization means the system measures motor state (current, RPM, temperature) in real time, uses feedback control to adjust drive parameters, and builds a per-motor performance fingerprint. MotorLab is a reference Gen5 implementation of this category.",
         },
         {
             "q": "Why is real-time telemetry important for motor break-in?",
@@ -167,7 +209,7 @@ FAQ = {
         },
         {
             "q": "閉ループモーター特性測定とは?",
-            "a": "閉ループモーター特性測定(closed-loop motor characterization)は、システムがモーターの状態(電流・回転数・振動)をリアルタイムに測定し、フィードバック制御で駆動パラメーターを調整しながら、各モーターの特性指紋を構築する仕組みです。MotorLab はこのカテゴリの Gen5 リファレンス実装です。",
+            "a": "閉ループモーター特性測定(closed-loop motor characterization)は、システムがモーターの状態(電流・回転数・温度)をリアルタイムに測定し、フィードバック制御で駆動パラメーターを調整しながら、各モーターの特性指紋を構築する仕組みです。MotorLab はこのカテゴリの Gen5 リファレンス実装です。",
         },
         {
             "q": "モーター慣らしにリアルタイム遙測がなぜ重要?",
@@ -234,7 +276,7 @@ GUIDES = [
         "slug": "motor-break-in-guide",
         "key": "g1",
         "published": "2026-05-22",
-        "updated": "2026-09-04",
+        "updated": "2026-12-27",
         "i18n": {
             "zh": {
                 "title": "四驅車馬達磨合完全指南:從原理到實作 | MotorLab",
@@ -263,7 +305,7 @@ GUIDES = [
         "slug": "motor-break-in-mistakes",
         "key": "g2",
         "published": "2026-05-22",
-        "updated": "2026-09-04",
+        "updated": "2026-12-27",
         "i18n": {
             "zh": {
                 "title": "業餘車手磨合馬達總是失敗?5 個常見錯誤與正確做法 | MotorLab",
@@ -292,7 +334,7 @@ GUIDES = [
         "slug": "tamiya-motor-specs",
         "key": "g3",
         "published": "2026-05-22",
-        "updated": "2026-06-12",
+        "updated": "2026-12-27",
         "i18n": {
             "zh": {
                 "title": "田宮主流馬達規格與磨合策略對照表 | 紅二/黑金剛/紫頭速查 | MotorLab",
@@ -350,7 +392,7 @@ GUIDES = [
         "slug": "racing-motor-break-in",
         "key": "g5",
         "published": "2026-05-22",
-        "updated": "2026-07-14",
+        "updated": "2026-12-27",
         "i18n": {
             "zh": {
                 "title": "為什麼磨馬達決定四驅車比賽勝負?競賽水準的磨合差距 | MotorLab",
@@ -467,7 +509,7 @@ GUIDES = [
         "slug": "tamiya-mini-4wd-motor-specs-list",
         "key": "g9",
         "published": "2026-05-25",
-        "updated": "2026-07-22",
+        "updated": "2026-12-27",
         "type": "benchmarks",
         "i18n": {
             "zh": {
@@ -904,6 +946,36 @@ UI_STRINGS = {
     },
 }
 
+# ---------- g21~:內文放在 articles_data.py 的文章(工單 #36 起)----------
+#   這類文章的稿件由韌體側提供(Markdown),用 _articles_md2data.py 轉成 articles_data.py。
+#   內文不放進母版的 i18n(避免首頁變肥);母版裡沒有它們的 <article>,建置時由
+#   inject_data_articles() 把殼(tag / 標題 / lead / 空的內文容器)補進 guides-grid,
+#   build_guide_page() 再把該語言的內文填進容器。
+from articles_data import ARTICLE_GUIDES, ARTICLE_SHELL, ARTICLE_BODIES, ABOUT
+GUIDES += ARTICLE_GUIDES
+
+
+def inject_data_articles(src_html, i18n):
+    """把 articles_data 的文章殼插進母版字串,並把 tag/title/lead 併入 i18n。"""
+    shells = []
+    for key, by_lang in ARTICLE_SHELL.items():
+        zh = by_lang["zh"]
+        shells.append(
+            f'      <article class="guide-article">\n'
+            f'        <span class="guide-tag" data-i18n="{key}.tag">{zh["tag"]}</span>\n'
+            f'        <h3 data-i18n="{key}.title">{zh["title"]}</h3>\n'
+            f'        <p class="guide-lead" data-i18n="{key}.lead">{zh["lead"]}</p>\n'
+            f'        <div class="guide-body" data-article-body="{key}"></div>\n'
+            f'      </article>\n'
+        )
+        for lang, v in by_lang.items():
+            for f in ("tag", "title", "lead"):
+                i18n.setdefault(lang, {})[f"{key}.{f}"] = v[f]
+    end = src_html.index("<!-- Changelog -->")
+    pos = src_html.rindex("</article>", 0, end) + len("</article>")
+    return src_html[:pos] + "\n" + "".join(shells) + src_html[pos:]
+
+
 # slug 與 g{n} 的快速反查
 SLUG_BY_GKEY = {g["key"]: g["slug"] for g in GUIDES}
 # 文章 type 的快速反查(D23 分類,default 為 guides 維持向後相容)
@@ -920,7 +992,7 @@ TYPE_BY_GKEY = {g["key"]: g.get("type", "guides") for g in GUIDES}
 HUBS = [
     {
         "slug": "guides",
-        "include": ["g1", "g2", "g4", "g16"],
+        "include": ["g1", "g2", "g4", "g16", "g23"],
         "i18n": {
             "zh": {
                 "title": "教學 — Mini 4WD® 馬達磨合與調校教學系列 | MotorLab",
@@ -947,7 +1019,7 @@ HUBS = [
     },
     {
         "slug": "benchmarks",
-        "include": ["g3", "g9", "g17", "g18", "g19", "g20"],
+        "include": ["g3", "g9", "g21", "g22", "g17", "g18", "g19", "g20"],
         "i18n": {
             "zh": {
                 "title": "效能對比 — 田宮 Mini 4WD® 馬達規格速查 | MotorLab",
@@ -1528,6 +1600,10 @@ def build_lang(src_html, lang, i18n):
     for a in soup.select("a[data-verifylink]"):
         a["href"] = verify_href
         del a["data-verifylink"]
+    # 「關於 MotorLab」頁的入口(頁尾 + 首頁 #about 區塊結尾,工單 #37-4)
+    for a in soup.select("a[data-aboutlink]"):
+        a["href"] = f"{lab_prefix}/about/"
+        del a["data-aboutlink"]
 
     # --- 7g. 內部跨頁連結(hero 的 data-presalelink)改寫成對應語言的 /presale/ ---
     presale_href = f"{lab_prefix}/presale/"
@@ -1574,6 +1650,9 @@ def build_lang(src_html, lang, i18n):
         type_ = data.get("@type")
         if type_ in ld_desc_by_type and "description" in data:
             data["description"] = ld_desc_by_type[type_]
+        # 功能清單換成該語言(工單 #37-3a);zh 沒有設定 → 沿用母版
+        if type_ == "SoftwareApplication" and seo.get("ld_feature_list"):
+            data["featureList"] = seo["ld_feature_list"]
         script.string = json.dumps(data, ensure_ascii=False, indent=2)
 
     # --- 9b. AI / Search visibility schemas(FAQPage + ItemList)---
@@ -1719,6 +1798,9 @@ def _fix_footer_verify(footer_el, lang, i18n=None):
     for a in footer_el.select("a[data-verifylink]"):
         a["href"] = f"{prefix}/verify/"
         del a["data-verifylink"]
+    for a in footer_el.select("a[data-aboutlink]"):
+        a["href"] = f"{prefix}/about/"
+        del a["data-aboutlink"]
     # 文字翻譯:zh 為母版原文不需動;en/ja 依 dict 覆寫
     if i18n and lang != "zh":
         table = i18n.get(lang, {})
@@ -1767,6 +1849,15 @@ def build_guide_page(slug, lang, src_html, i18n, guide_cfg):
             break
     if target_article is None:
         raise RuntimeError(f"找不到教學 article: key={guide_cfg['key']}")
+
+    # 3a. 內文放在 articles_data.py 的文章:把該語言的內文填進容器
+    body_box = target_article.select_one("[data-article-body]")
+    if body_box is not None:
+        body_html = ARTICLE_BODIES[body_box["data-article-body"]][lang]
+        body_box.clear()
+        for child in list(BeautifulSoup(body_html, "html.parser").children):
+            body_box.append(child)
+        del body_box["data-article-body"]
 
     # 3b. 獨立頁面把文章標題從 <h3> 升級成 <h1>(SEO:每頁應有單一 H1)
     # 母版維持 <h3> 因為它在首頁 card grid 是次級標題;build_guide_page 在
@@ -1822,7 +1913,8 @@ def build_guide_page(slug, lang, src_html, i18n, guide_cfg):
     set_meta("name", "description", g_i18n["description"])
     # keywords:zh/ja 頁附加 en 版關鍵字(品牌與技術詞跨語言通用),en 頁不附加避免重複
     guide_kw = g_i18n["keywords"]
-    if lang != "en" and "en" in guide_cfg["i18n"]:
+    #   kw_exact:稿件指定關鍵字要逐字(工單 #36)→ 不附加
+    if lang != "en" and "en" in guide_cfg["i18n"] and not guide_cfg.get("kw_exact"):
         guide_kw = guide_kw + ", " + guide_cfg["i18n"]["en"]["keywords"]
     set_meta("name", "keywords", guide_kw)
     set_meta("http-equiv", "Content-Language", cfg["html_lang"])
@@ -1868,7 +1960,8 @@ def build_guide_page(slug, lang, src_html, i18n, guide_cfg):
         "author": {"@type": "Organization", "name": "MotorLab Team", "url": SITE + "/"},
         "publisher": {
             "@type": "Organization",
-            "name": "MotorLab.tw",
+            "@id": SITE + "/#organization",
+            "name": "MotorLab",
             "logo": {"@type": "ImageObject", "url": f"{SITE}/favicon-192.png", "width": 192, "height": 192},
         },
         "image": f"{SITE}/og-image.png",
@@ -2100,7 +2193,7 @@ def build_hub_page(hub_cfg, lang, src_html, i18n):
         "description": h_i18n["description"],
         "inLanguage": cfg["html_lang"],
         "url": page_url,
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
         "mainEntity": {
             "@type": "ItemList",
             "numberOfItems": len(items_for_ld),
@@ -2255,7 +2348,7 @@ def build_system_page(sys_cfg, lang, src_html, i18n):
         "description": s["description"],
         "inLanguage": cfg["html_lang"],
         "url": page_url,
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + imgs["hero"]},
     }
     breadcrumb_ld = {
@@ -2620,7 +2713,7 @@ def build_lab_page(lab_cfg, lang, src_html, i18n):
         "url": page_url,
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web",
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
     }
     breadcrumb_ld = {
         "@context": "https://schema.org",
@@ -2949,7 +3042,7 @@ def build_verify_page(verify_cfg, lang, src_html, i18n):
         "url": page_url,
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web",
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
     }
     breadcrumb_ld = {
         "@context": "https://schema.org",
@@ -3320,7 +3413,7 @@ def build_presale_page(presale_cfg, lang, src_html, i18n):
         "description": s["description"],
         "inLanguage": cfg["html_lang"],
         "url": page_url,
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
     }
     breadcrumb_ld = {
         "@context": "https://schema.org",
@@ -3782,8 +3875,8 @@ def build_manual_page(man_cfg, lang, src_html, i18n):
         "inLanguage": cfg["html_lang"],
         "url": page_url,
         "author": {"@type": "Organization", "name": "MotorLab Team"},
-        "publisher": {"@type": "Organization", "name": "MotorLab.tw", "url": SITE + "/"},
-        "isPartOf": {"@type": "WebSite", "name": "MotorLab.tw", "url": SITE + "/"},
+        "publisher": {"@type": "Organization", "@id": SITE + "/#organization", "name": "MotorLab", "url": SITE + "/"},
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "MotorLab.tw", "url": SITE + "/"},
     }
     breadcrumb_ld = {
         "@context": "https://schema.org",
@@ -3855,6 +3948,90 @@ def build_manual_page(man_cfg, lang, src_html, i18n):
 #   GitHub Pages 無法設 301,舊路徑放「立即 meta refresh + canonical」的轉址頁。
 #   不加 noindex / hreflang / JavaScript,不進 sitemap.xml。新網址的頁面完全不動。
 # ============================================================
+def build_about_page(lang, src_html, i18n):
+    """產生 /about/「關於 MotorLab」頁(工單 #37-4)。內容與結構化資料來自 articles_data.ABOUT,
+    版面沿用文章頁(.guide-page / .guide-article / .guide-body)。"""
+    soup = BeautifulSoup(src_html, "lxml")
+    cfg = LANGS[lang]
+    ui = UI_STRINGS[lang]
+    s = ABOUT[lang]
+    lang_prefix = "" if lang == "zh" else f"/{lang}"
+    page_url = f"{SITE}{lang_prefix}/about/"
+    home_url = f"{SITE}{lang_prefix}/"
+
+    soup.html["lang"] = cfg["html_lang"]
+    for sc in soup.find_all("script", {"type": "application/ld+json"}):
+        sc.decompose()
+    for tag in soup.find_all("link", {"rel": "alternate"}):
+        tag.decompose()
+
+    footer_el = soup.find("footer")
+    footer_extracted = footer_el.extract() if footer_el else None
+    _fix_footer_verify(footer_extracted, lang, i18n)
+
+    if soup.title:
+        soup.title.string = s["title"]
+
+    def set_meta(attr, attr_val, content):
+        tag = soup.find("meta", {attr: attr_val})
+        if tag:
+            tag["content"] = content
+
+    set_meta("name", "description", s["description"])
+    set_meta("name", "keywords", s["keywords"])
+    set_meta("http-equiv", "Content-Language", cfg["html_lang"])
+    set_meta("property", "og:type", "website")
+    set_meta("property", "og:url", page_url)
+    set_meta("property", "og:title", s["title"])
+    set_meta("property", "og:description", s["description"])
+    set_meta("property", "og:locale", cfg["og_locale"])
+    set_meta("name", "twitter:title", s["title"])
+    set_meta("name", "twitter:description", s["description"])
+
+    canon = soup.find("link", {"rel": "canonical"})
+    if canon:
+        canon["href"] = page_url
+
+    head = soup.head
+    for hl_lang, hl_cfg in LANGS.items():
+        hl_prefix = "" if hl_lang == "zh" else f"/{hl_lang}"
+        head.append(soup.new_tag("link", attrs={
+            "rel": "alternate", "hreflang": hl_cfg["html_lang"], "href": f"{SITE}{hl_prefix}/about/"
+        }))
+    head.append(soup.new_tag("link", attrs={
+        "rel": "alternate", "hreflang": "x-default", "href": f"{SITE}/en/about/"
+    }))
+
+    for data in s["ld"]:
+        sc = soup.new_tag("script", attrs={"type": "application/ld+json"})
+        sc.string = json.dumps(data, ensure_ascii=False, indent=2)
+        head.append(sc)
+
+    soup.body.clear()
+    soup.body["class"] = "guide-page"
+    page_html = (
+        f'<nav class="guide-nav"><div class="container">'
+        f'<a class="brand" href="{home_url}"><span>MotorLab<span class="tag">.tw</span></span></a>'
+        f'<a class="back-link" href="{home_url}">{ui["back_home"]}</a>'
+        f'</div></nav>'
+        f'<main><div class="container">'
+        f'<nav class="breadcrumb" aria-label="Breadcrumb">'
+        f'<a href="{home_url}">{ui["bc_home"]}</a><span class="sep">/</span>'
+        f'<span class="current">{s["breadcrumb"]}</span>'
+        f'</nav>'
+        f'<article class="guide-article">'
+        f'<h1>{s["h1"]}</h1>'
+        f'<p class="guide-lead">{s["lead"]}</p>'
+        f'<div class="guide-body">{s["body"].replace("<h4>", "<h2>").replace("</h4>", "</h2>")}</div>'
+        f'</article>'
+        f'</div></main>'
+    )
+    soup.body.append(BeautifulSoup(page_html, "html.parser"))
+    if footer_extracted is not None:
+        soup.body.append(footer_extracted)
+    return str(soup)
+
+
 REDIRECTS = [
     {
         "from": "benchmarks/tamiya-motor-full-lineup",
@@ -3960,6 +4137,7 @@ def main():
     print("=" * 55)
 
     i18n = extract_i18n(src_html)
+    src_html = inject_data_articles(src_html, i18n)
     for lang in ("zh", "en", "ja"):
         print(f"  i18n[{lang}]: {len(i18n.get(lang, {}))} keys")
     print()
@@ -4105,6 +4283,17 @@ def main():
             f.write(html_out)
         size = len(html_out.encode("utf-8"))
         print(f"  ✅ {out_path:<45} {size:>9,} bytes  ({lang})")
+
+    print()
+    print("=== 關於 MotorLab(/about/,工單 #37-4)===")
+    for lang in ("zh", "en", "ja"):
+        lang_prefix = "" if lang == "zh" else f"{lang}/"
+        out_dir = f"{lang_prefix}about"
+        os.makedirs(out_dir, exist_ok=True)
+        html_out = build_about_page(lang, src_html, i18n)
+        with open(f"{out_dir}/index.html", "w", encoding="utf-8") as f:
+            f.write(html_out)
+        print(f"  ✅ {out_dir}/index.html  {len(html_out.encode('utf-8')):>9,} bytes  ({lang})")
 
     build_redirect_pages()
     sync_sitemap_hub_lastmod()

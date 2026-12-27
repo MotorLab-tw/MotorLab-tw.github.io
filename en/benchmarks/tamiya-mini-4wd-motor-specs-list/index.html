@@ -6,7 +6,7 @@
 <meta content="en" http-equiv="Content-Language"/>
 <title>Tamiya Mini 4WD Motor Chart: All 15 Motors (RPM, Torque) | MotorLab</title>
 <meta content="The complete Tamiya Mini 4WD motor chart — all 15 motors (9 standard + 6 PRO) in one table: load RPM, torque, current and race legality at a glance." name="description"/>
-<meta content="MotorLab.tw" name="author"/>
+<meta content="MotorLab" name="author"/>
 <meta content="Tamiya Mini 4WD motor chart, Tamiya motor specs table, Tamiya motor specifications, list of Tamiya motors, Tamiya 15 motors, Mini 4WD PRO motors, double-shaft motor, single-shaft motor, Hyper-Dash PRO, Mach-Dash PRO, Plasma-Dash, Ultra-Dash, Power-Dash, Sprint-Dash, fastest Tamiya motor, Tamiya race compliance" name="keywords"/>
 <!-- 正規網址 (避免重複內容問題) -->
 <link href="https://motorlab-tw.github.io/en/benchmarks/tamiya-mini-4wd-motor-specs-list/" rel="canonical"/>
@@ -893,6 +893,65 @@
   .guide-article ul li strong {
     color: var(--text-primary);
     font-weight: 600;
+  }
+  /* 內文放在 articles_data.py 的文章(工單 #36):有序清單、規則引文、文末聲明。
+     只作用在 .guide-body 內,既有文章不受影響;配色與字級沿用 .guide-article 既有設定。 */
+  .guide-body ol {
+    margin: 10px 0 10px 4px;
+    padding-left: 22px;
+  }
+  .guide-body ol li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+  }
+  .guide-body ol li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+  .guide-body p strong {
+    color: var(--text-primary);
+  }
+  .guide-body .guide-quote {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: var(--bg-tertiary);
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  .guide-body a {
+    color: var(--accent-cyan);
+    overflow-wrap: anywhere;
+  }
+  /* 表格:窄螢幕橫向捲動,不把貨號、數值擠成斷字(工單 #36) */
+  .guide-body .guide-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 16px 0;
+  }
+  .guide-body .guide-table-wrap > .guide-table {
+    margin: 0;
+  }
+  @media (max-width: 720px) {
+    .guide-body .guide-table {
+      min-width: 560px;
+    }
+    .guide-body .guide-table th,
+    .guide-body .guide-table td {
+      word-break: normal;
+    }
+  }
+  .guide-body .guide-endnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 12.5px;
   }
   /* 延伸閱讀:文末站內導引 —— 標籤沿用 .guide-tag 的樣式,清單沿用 .guide-article ul li */
   .guide-related {
@@ -2001,7 +2060,7 @@
     "@id": "https://motorlab-tw.github.io/en/benchmarks/tamiya-mini-4wd-motor-specs-list/"
   },
   "datePublished": "2026-05-25",
-  "dateModified": "2026-07-22",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "MotorLab Team",
@@ -2009,7 +2068,8 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MotorLab.tw",
+    "@id": "https://motorlab-tw.github.io/#organization",
+    "name": "MotorLab",
     "logo": {
       "@type": "ImageObject",
       "url": "https://motorlab-tw.github.io/favicon-192.png",
@@ -2044,7 +2104,7 @@
 }</script></head>
 <body class="guide-page"><nav class="guide-nav"><div class="container"><a class="brand" href="https://motorlab-tw.github.io/en/"><span>MotorLab<span class="tag">.tw</span></span></a><a class="back-link" href="https://motorlab-tw.github.io/en/">← Back to home</a></div></nav><main><div class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="https://motorlab-tw.github.io/en/">Home</a><span class="sep">/</span><a href="https://motorlab-tw.github.io/en/#guides">Benchmarks</a><span class="sep">/</span><span class="current">Full Lineup (15 Motors)</span></nav><article class="guide-article">
 <span class="guide-tag" data-i18n="g9.tag">REFERENCE · Full Lineup</span>
-<h1 data-i18n="g9.title">Tamiya Mini 4WD Motor Chart — All 15 Motors</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-25　·　Updated 2026-07-22</p>
+<h1 data-i18n="g9.title">Tamiya Mini 4WD Motor Chart — All 15 Motors</h1><p class="guide-byline">Edited by MotorLab Team</p><p class="guide-dates">Published 2026-05-25　·　Updated 2026-12-27</p>
 <p class="guide-lead" data-i18n="g9.lead">Tamiya (TAMIYA, INC.) currently offers 15 Mini 4WD® motors total — <strong>9 standard single-shaft motors</strong> and <strong>6 Mini 4WD PRO double-shaft motors</strong>. This reference table compiles the official RPM, torque (mN·m) and current (A) specs, annotated with race-compliance notes, so you can pick the right motor for your chassis and course profile.</p>
 <figure data-i18n="g9.figchart"><img alt="Tamiya Mini 4WD all 15 motors spec chart: 6 PRO dual-shaft + 9 standard single-shaft, with load RPM, torque (mN·m), current (A) and speed/torque ratings" class="chart" loading="lazy" src="/images/tamiya-15-motor-spec-chart_e.png"/></figure>
 <div class="guide-tip">
@@ -2068,7 +2128,7 @@
 </tr>
 </thead>
 <tbody>
-<tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.6–1.8</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">Twisty courses and uphill sections — acceleration over top speed</td></tr>
+<tr><td>Torque-Tuned 2 PRO</td><td>15487</td><td>★</td><td>★★</td><td>2.4–3.0V</td><td>12,200–14,400</td><td>1.7–2.1</td><td>1.7–2.0</td><td data-i18n="g9.pro1.note">Twisty courses and uphill sections — acceleration over top speed</td></tr>
 <tr><td>Light-Dash PRO</td><td>15402</td><td>★★</td><td>★★</td><td>2.4–3.0V</td><td>14,600–17,800</td><td>1.3–1.9</td><td>1.5–2.2</td><td data-i18n="g9.pro2.note">Intermediate between Torque PRO and Hyper-Dash PRO (advanced racers)</td></tr>
 <tr><td>Atomic-Tuned 2 PRO</td><td>15489</td><td>★</td><td>★</td><td>2.4–3.0V</td><td>12,300–14,500</td><td>1.6–1.8</td><td>1.5–1.7</td><td data-i18n="g9.pro3.note">Balanced speed and torque — works on mixed courses</td></tr>
 <tr><td>Hyper-Dash PRO</td><td>15375</td><td>★★★</td><td>★</td><td>2.4–3.0V</td><td>17,200–21,200</td><td>1.4–1.9</td><td>1.6–3.0</td><td data-i18n="g9.pro4.note">Balanced high performance, unlocks advanced chassis setups</td></tr>
@@ -2107,7 +2167,7 @@
 <h2 data-i18n="g9.h4">Race Compliance and Use Cases</h2>
 <p data-i18n="g9.p4">Tamiya official races (Japan Cup / Tamiya official events) impose two layers of restriction: <strong>(1) chassis pairing</strong> — PRO chassis only takes PRO motors; standard chassis only takes standard motors. <strong>(2) Banned models</strong> — certain extreme-rev motors are banned in official Japanese events (see warning below). Overseas event rules vary; always consult the local race organizer.</p>
 <div class="guide-warning">
-<p data-i18n="g9.w1"><strong>Banned in official Tamiya races in Japan</strong>: Ultra-Dash and Plasma-Dash exceed the Japan Cup current and RPM limits, and are labelled by Tamiya as "not for use in official Tamiya races in Japan". They remain suitable for top-speed time trials and non-official events but cannot be registered in Japan-official competitions. Rules in Taiwan and other overseas races differ — check the local organizer announcement.</p>
+<p data-i18n="g9.w1"><strong>Not for use in official Tamiya races</strong>: Ultra-Dash and Plasma-Dash are not on the list of usable motors in Tamiya's Official Mini 4WD Race Regulations, and Tamiya's Japanese product pages for both carry the note "※タミヤの公認レースには使用できません。" (cannot be used in official Tamiya races). Neither the regulations nor the product pages give a reason. The regulations also state that other Tamiya motors may be permitted depending on the race category. Races run by regional distributors, shops, or clubs can set their own rules, so check with the organizer.</p>
 </div>
 <div class="guide-tip">
 <p data-i18n="g9.tip">For break-in physics and the 4 key control variables, see the <a href="/en/guides/motor-break-in-guide/">Motor Break-in Complete Guide</a>; for copper-brush vs carbon-brush strategy differences, see <a href="/en/guides/tamiya-motor-specs/">which Tamiya motor to use</a>. This table focuses on quick spec lookup — keep it as a desk-side reference.</p>
@@ -2119,6 +2179,7 @@
 <div>
 <strong>MotorLab.tw</strong> · <span data-i18n="footer.tagline">Mini 4WD Performance Lab</span>
         · <a data-i18n="footer.verify" href="/en/verify/">Verify genuine product</a>
+        · <a data-i18n="footer.about" href="/en/about/">About MotorLab</a>
 </div>
 <div class="mono">
         © 2026 MotorLab
