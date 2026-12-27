@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; frame-src 'self'; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="robots" content="index, follow">
 <meta name="description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
-<meta name="keywords" content="モーター慣らし機 デモ, MotorLab オンラインデモ, ミニ四駆 モーター慣らし機 操作画面, モーター慣らし機 体験, モーターテスター シミュレーター">
+<meta name="keywords" content="モーター慣らし機 操作体験, モーター慣らし機 デモ, MotorLab オンライン操作体験, MotorLab オンラインデモ, ミニ四駆 モーター慣らし機 操作画面, モーター慣らし機 体験, モーターテスター シミュレーター">
 <link rel="canonical" href="https://motorlab-tw.github.io/ja/demo/">
 <link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/">
 <link rel="alternate" hreflang="en" href="https://motorlab-tw.github.io/en/demo/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MotorLab.tw">
 <meta property="og:url" content="https://motorlab-tw.github.io/ja/demo/">
-<meta property="og:title" content="MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab">
+<meta property="og:title" content="MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab">
 <meta property="og:description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
 <meta property="og:image" content="https://motorlab-tw.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,13 +23,13 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab">
+<meta name="twitter:title" content="MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab">
 <meta name="twitter:description" content="インストール・登録不要。MotorLab Mini 4WD® モーター慣らし機の操作画面をブラウザでそのまま操作できます。モーター慣らし、AI スマート慣らし、モーターテスト、モーター特性測定、AI トルク予測を実際に操作して確認できます。データは見本で、実測値ではありません。">
 <meta name="twitter:image" content="https://motorlab-tw.github.io/og-image.png">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
-<title translate="no">MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab</title>
+<title translate="no">MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab</title>
 <style>
 :root {
   --bg: #1a1d23;
@@ -96,8 +96,8 @@ body {
 <body>
 <header id="dx-head">
   <div id="dx-intro">
-    <h1 id="dx-title">オンラインデモ</h1>
-    <p id="dx-desc">iPad の画面上で直接操作できます。データは見本で、実測値ではありません。</p>
+    <h1 id="dx-title">オンライン操作体験</h1>
+    <p id="dx-desc">データは見本で、実測値ではありません。</p>
   </div>
   <div id="dx-actions">
     <button type="button" id="dx-rotate">縦向きに切替</button>
@@ -116,7 +116,7 @@ body {
 <script>
 (function () {
   'use strict';
-  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"title":"線上體驗","desc":"在 iPad 畫面裡直接點選操作。資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）","pageTitle":"MotorLab 線上體驗:在瀏覽器試用馬達磨合機操作介面 | MotorLab"},"en":{"title":"Live Demo","desc":"Operate the interface directly on the iPad screen. Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)","pageTitle":"MotorLab Live Demo: Try the Motor Break-in Machine Interface in Your Browser"},"ja":{"title":"オンラインデモ","desc":"iPad の画面上で直接操作できます。データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）","pageTitle":"MotorLab オンラインデモ:ブラウザでモーター慣らし機の操作画面を体験 | MotorLab"}},"nav":{"self":"ja","app":"../../demo/app.html","home":{"zh-TW":"../../","en":"../../en/","ja":"../../ja/"}}};
+  var C = {"screen":{"w":1032,"h":1376},"bezel":44,"screenRadius":18,"maxScale":1,"text":{"zh-TW":{"title":"線上操作體驗","desc":"資料為示意，非實測。","toPortrait":"切換為直放","toLandscape":"切換為橫放","open":"全螢幕開啟","home":"回官網首頁","frameTitle":"MotorLab 操作介面（示範）","pageTitle":"MotorLab 線上操作體驗:在瀏覽器試用馬達磨合機操作介面 | MotorLab"},"en":{"title":"Interactive Demo","desc":"Sample data, not real measurements.","toPortrait":"Switch to portrait","toLandscape":"Switch to landscape","open":"Open full screen","home":"Back to website","frameTitle":"MotorLab interface (demo)","pageTitle":"MotorLab Interactive Demo: Try the Motor Break-in Machine Interface in Your Browser"},"ja":{"title":"オンライン操作体験","desc":"データは見本で、実測値ではありません。","toPortrait":"縦向きに切替","toLandscape":"横向きに切替","open":"全画面で開く","home":"公式サイトへ戻る","frameTitle":"MotorLab 操作画面（デモ）","pageTitle":"MotorLab オンライン操作体験:ブラウザでモーター慣らし機の操作画面を試せます | MotorLab"}},"nav":{"self":"ja","app":"../../demo/app.html","home":{"zh-TW":"../../","en":"../../en/","ja":"../../ja/"}}};
   var byId = function (id) { return document.getElementById(id); };
   var stage = byId('dx-stage'), fitBox = byId('dx-fit'), device = byId('dx-device'), cam = byId('dx-cam');
   var frame = byId('dx-frame'), rotate = byId('dx-rotate'), openLink = byId('dx-open'), homeLink = byId('dx-home');

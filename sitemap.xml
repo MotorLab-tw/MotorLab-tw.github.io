@@ -808,7 +808,7 @@
   <!-- 線上體驗(工單 #32;/demo/app.html 不收錄,不列) -->
   <url>
     <loc>https://motorlab-tw.github.io/demo/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
@@ -818,7 +818,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/en/demo/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
@@ -828,7 +828,7 @@
   </url>
   <url>
     <loc>https://motorlab-tw.github.io/ja/demo/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://motorlab-tw.github.io/demo/"/>
